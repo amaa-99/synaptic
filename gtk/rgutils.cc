@@ -28,32 +28,18 @@
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <format>
+#include <glib-unix.h>
 #include <gtk/gtk.h>
-#include <iostream>
 #include <memory>
 #include <pwd.h>
 #include <string>
-#include <vector>
 
 void RGFlushInterface()
 {
    while (gtk_events_pending()) {
       gtk_main_iteration();
    }
-}
-
-static void AddRun0Environment(std::vector<const gchar *> &prefix)
-{
-   if (getenv("DISPLAY") != NULL)
-      prefix.push_back("--setenv=DISPLAY");
-   if (getenv("WAYLAND_DISPLAY") != NULL)
-      prefix.push_back("--setenv=WAYLAND_DISPLAY");
-   if (getenv("XAUTHORITY") != NULL)
-      prefix.push_back("--setenv=XAUTHORITY");
-   if (getenv("XDG_RUNTIME_DIR") != NULL)
-      prefix.push_back("--setenv=XDG_RUNTIME_DIR");
-   if (getenv("DBUS_SESSION_BUS_ADDRESS") != NULL)
-      prefix.push_back("--setenv=DBUS_SESSION_BUS_ADDRESS");
 }
 
 /*
@@ -97,82 +83,106 @@ std::string SizeToStr(double Size)
    return S;
 }
 
-bool RunAsSudoUserCommand(std::vector<const gchar *> cmd)
+bool OpenUriInDefaultApplication(const string &uri)
 {
-   std::vector<const gchar *> prefix;
-   gchar *sudo_user;
-   passwd *pwd;
-   if (cmd.empty()) {
-      std::cerr << "Empty command for RunAsSudoUserCommand" << std::endl;
+   const auto spawnGioAsUser = [](const string &uri, const char *name, uid_t uid) -> bool
+   {
+      const std::string runtimeDirEnv = std::format("XDG_RUNTIME_DIR=/run/user/{}", uid);
+      const std::string busAddressEnv = std::format("DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/{}/bus", uid);
+
+      gchar *argv[] =
+      {
+         const_cast<gchar *>("sudo"),
+         const_cast<gchar *>("-u"),
+         const_cast<gchar *>(name),
+         const_cast<gchar *>("env"),
+         const_cast<gchar *>(runtimeDirEnv.c_str()),
+         const_cast<gchar *>(busAddressEnv.c_str()),
+         const_cast<gchar *>("gio"),
+         const_cast<gchar *>("open"),
+         const_cast<gchar *>(uri.c_str()),
+         nullptr
+      };
+
+      gint exitStatus = 0;
+
+      if (!g_spawn_sync(nullptr, argv, nullptr, G_SPAWN_SEARCH_PATH, nullptr, nullptr, nullptr, nullptr, &exitStatus, nullptr))
+      {
+         return false;
+      }
+
+      if (!g_spawn_check_wait_status(exitStatus, nullptr))
+      {
+         return false;
+      }
+
       return true;
-   }
-   bool getuidbyname = false;
-   // try pkexec first, then sudo, then run0
-   sudo_user = getenv("PKEXEC_UID");
+   };
 
-   if (sudo_user == NULL) {
-      sudo_user = getenv("SUDO_UID");
-   }
-   if (sudo_user == NULL) {
-      sudo_user = getenv("USER");
-      getuidbyname = true;
-   }
-   if (sudo_user == NULL) {
-      return false;
-   }
-   if (strncmp("root", sudo_user, strlen("root")) == 0) {
-      return false;
-   }
-   if (!getuidbyname) {
-      pwd = getpwuid(atoi(sudo_user));
-   } else {
-      pwd = getpwnam(sudo_user);
-   }
-   sudo_user = pwd->pw_name;
-#if 0 // does not work for some reason
-    if(FileExists("/usr/bin/pkexec") && sudo_user != NULL)
-    {
-       prefix.push_back("/usr/bin/pkexec");
-       prefix.push_back("--user");
-       prefix.push_back(sudo_user);
-    }
-#endif
-   if (FileExists("/usr/bin/sudo") && sudo_user != NULL) {
-      prefix.push_back("/usr/bin/sudo");
-      prefix.push_back("-u");
-      prefix.push_back(sudo_user);
-   } else if (FileExists("/usr/bin/run0") && sudo_user != NULL) {
-      prefix.push_back("/usr/bin/run0");
-      AddRun0Environment(prefix);
-      prefix.push_back("-u");
-      prefix.push_back(sudo_user);
-   }
-   // insert the prefix string
-   cmd.insert(cmd.begin(), prefix.begin(), prefix.end());
+   if (const gchar *uidText = g_getenv("PKEXEC_UID"); uidText != nullptr)
+   {
+      // The application was started by pkexec.
+      // Spawn as the original user (browsers shouldn't/can't be executed as sudo).
 
-#if 0
-    for(std::vector<const gchar*>::iterator it = cmd.begin();
-        it != cmd.end(); it++)
-       printf("cmd '%s'\n", *it);
-#endif
+      uid_t uid {};
+      const string_view uidView { uidText };
+      const from_chars_result parsedUid = from_chars(uidView.data(), uidView.end(), uid);
 
-   // build the c way to make g_spawn_async happy
-   char **c_cmd = new char *[cmd.size() + 1];
-   int i;
-   for (i = 0; i < cmd.size(); i++)
-      c_cmd[i] = (gchar *)cmd[i];
-   c_cmd[i] = NULL;
+      if ((parsedUid.ec != errc {}) || (parsedUid.ptr != uidView.end()))
+      {
+         return false;
+      }
 
-   GError *error = NULL;
-   g_spawn_async("/", c_cmd, NULL, (GSpawnFlags)0, NULL, NULL, NULL, &error);
-   if (error != NULL) {
-      std::cerr << "Failed to run cmd: " << cmd[0] << std::endl;
+      // Get the original user's UID.
+
+      constexpr std::size_t maxBufferSize = 16 * 1024;
+      long hint = sysconf(_SC_GETPW_R_SIZE_MAX);
+      size_t bufferSize = (hint > 0) ? static_cast<size_t>(hint) : maxBufferSize;
+
+      while (true)
+      {
+         vector<char> buffer(bufferSize);
+         struct passwd pw {};
+         struct passwd *result;
+         const int error = getpwuid_r(uid, &pw, buffer.data(), buffer.size(), &result);
+
+         if (error == 0)
+         {
+            if (result == nullptr)
+            {
+               return false;
+            }
+
+            return spawnGioAsUser(uri, result->pw_name, result->pw_uid);
+         }
+
+         if ((error != ERANGE) || (bufferSize >= maxBufferSize))
+         {
+            return false;
+         }
+
+         bufferSize *= 2;  // Increase the buffer size and try again.
+      }
    }
 
-   // and free the memory again
-   delete[] c_cmd;
+   if (const gchar *user = g_getenv("SUDO_USER"); user != nullptr)
+   {
+      // The application was started by sudo.
+      // Spawn as the original user (browsers shouldn't/can't be executed as sudo).
 
-   return true;
+      std::unique_ptr<passwd, decltype(&g_free)> pw(g_unix_get_passwd_entry(user, nullptr), &g_free);
+
+      if (pw == nullptr)
+      {  // The lookup for the user failed.
+         return false;
+      }
+
+      return spawnGioAsUser(uri, pw->pw_name, pw->pw_uid);
+   }
+
+   // Running as 'standard' user.
+
+   return g_app_info_launch_default_for_uri(uri.c_str(), nullptr, nullptr);
 }
 
 bool is_binary_in_path(const char *program)
