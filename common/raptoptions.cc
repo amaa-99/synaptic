@@ -77,63 +77,75 @@ bool RAPTOptions::store() const
 
 bool RAPTOptions::restore()
 {
-   string pkg, line;
-   packageOptions o;
-
-   // cout << "bool RAPTOptions::restore()" << endl;
-
    ifstream in;
-   if (!RPackageOptionsFile(in))
+   if (!RPackageOptionsFile(in)) {
       return false;
-
-   // new stuff
-   while (!in.eof()) {
-      getline(in, line);
-      istringstream strstr(line.c_str());
-      strstr >> pkg >> o >> ws;
-      _packageOptions[pkg] = o;
    }
 
-   // upgrade code for older synaptic versions, can go away in the future
-   if (FileExists(RConfDir() + "/preferences"))
-      rename(string(RConfDir() + "/preferences").c_str(),
-             string(RStateDir() + "/preferences").c_str());
+   string line;
+   while (getline(in, line))
+   {
+      istringstream strstr(line);
+      string pkg;
+      packageOptions o;
+      if (strstr >> pkg >> o) {
+         _packageOptions[pkg] = o;
+      }
+   }
 
+   if (in.bad()) {
+      return false;
+   }
 
-   // pining stuff
-   string File = RStateDir() + "/preferences";
+   string oldFilename = RConfDir() + "/preferences";
+   string newFilename = RStateDir() + "/preferences";
 
-   if (!FileExists(File))
+   // Upgrade code for older synaptic versions (can go away in the future).
+   if (FileExists(oldFilename)) {
+      rename(oldFilename.c_str(), newFilename.c_str());
+   }
+
+   if (!FileExists(newFilename)) {
       return true;
+   }
 
-   FileFd Fd(File, FileFd::ReadOnly);
+   FileFd Fd(newFilename, FileFd::ReadOnly);
    pkgTagFile TF(&Fd);
    if (_error->PendingError() == true) {
       return false;
    }
+
    pkgTagSection Tags;
-   while (TF.Step(Tags) == true) {
+   while (TF.Step(Tags) == true)
+   {
       string Name = Tags.FindS("Package");
-      if (Name.empty() == true)
-         return _error->Error(
-            _("Invalid record in the preferences file, no Package header"));
-      if (Name == "*")
-         Name = string();
+
+      if (Name.empty() == true) {
+         return _error->Error(_("Invalid record in the preferences file, no Package header"));
+      }
+
+      if (Name == "*") {
+         Name.clear();
+      }
 
       const char *Start;
       const char *End;
-      if (Tags.Find("Pin", Start, End) == false)
+      if (Tags.Find("Pin", Start, End) == false) {
          continue;
+      }
 
       const char *Word = Start;
-      for (; Word != End && isspace(*Word) == 0; Word++)
-         ;
+
+      // Skip spaces.
+      for (; Word != End && isspace(*Word) == 0; Word++);
 
       // Parse the type, we are only interesseted in "version" for now
-      if (stringcasecmp(Start, Word, "version") != 0 || Name.empty())
+      if (Name.empty() || (stringcasecmp(Start, Word, "version") != 0)) {
          continue;
-      for (; Word != End && isspace(*Word) != 0; Word++)
-         ;
+      }
+
+      // Skip spaces.
+      for (; Word != End && isspace(*Word) != 0; Word++);
 
       setPackageLock(Name.c_str(), true);
    }
