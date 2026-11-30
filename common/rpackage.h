@@ -82,15 +82,15 @@ class RPackage
 {
  public:
 
-   RPackageLister *_lister;
+   RPackageLister *const _lister;
 
  protected:
 
    #ifdef WITH_APT_MULTIARCH_SUPPORT
       std::string fullname;
    #endif
-   pkgDepCache *_depcache;
-   pkgRecords *_records;
+   pkgDepCache *const _depcache;
+   pkgRecords *const _records;
    std::unique_ptr<pkgCache::PkgIterator> _package;
 
    // save the default candidate version to undo version selection
@@ -264,7 +264,7 @@ class RPackage
    std::string showWhyInstBroken();
 
    // Custom sort comparator to be used with std::sort.
-   inline static bool byNameAscending(RPackage *a, RPackage *b)
+   inline static bool byNameAscending(const RPackage *a, const RPackage *b)
    {
       return strcmp(a->name(), b->name()) < 0;
    };
