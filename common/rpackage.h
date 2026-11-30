@@ -89,8 +89,8 @@ class RPackage
    #ifdef WITH_APT_MULTIARCH_SUPPORT
       std::string fullname;
    #endif
-   pkgRecords *_records;
    pkgDepCache *_depcache;
+   pkgRecords *_records;
    pkgCache::PkgIterator *_package;
 
    // save the default candidate version to undo version selection
@@ -269,7 +269,20 @@ class RPackage
       return strcmp(a->name(), b->name()) < 0;
    };
 
-   RPackage(RPackageLister *lister, pkgDepCache *depcache, pkgRecords *records, pkgCache::PkgIterator &pkg);
+   RPackage(RPackageLister *lister, pkgDepCache *depcache, pkgRecords *records, pkgCache::PkgIterator &pkg)
+      : _lister(lister), _depcache(depcache), _records(records), _package(new pkgCache::PkgIterator(pkg)), _notify(true), _boolFlags(0)
+   {
+      #ifdef WITH_APT_MULTIARCH_SUPPORT
+         fullname = _package->FullName(true);
+      #endif
+
+      const pkgDepCache::StateCache &State = (*_depcache)[*_package];
+
+      if (State.CandVersion != NULL)
+      {
+         _defaultCandVer = State.CandVersion;
+      }
+   }
 
    ~RPackage()
    {
