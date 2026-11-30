@@ -91,7 +91,7 @@ class RPackage
    #endif
    pkgDepCache *_depcache;
    pkgRecords *_records;
-   pkgCache::PkgIterator *_package;
+   std::unique_ptr<pkgCache::PkgIterator> _package;
 
    // save the default candidate version to undo version selection
    std::string _defaultCandVer;
@@ -132,7 +132,7 @@ class RPackage
 
    pkgCache::PkgIterator *package() const
    {
-      return _package;
+      return _package.get();
    }
 
    const char *name() const
@@ -270,7 +270,7 @@ class RPackage
    };
 
    RPackage(RPackageLister *lister, pkgDepCache *depcache, pkgRecords *records, pkgCache::PkgIterator &pkg)
-      : _lister(lister), _depcache(depcache), _records(records), _package(new pkgCache::PkgIterator(pkg)), _notify(true), _boolFlags(0)
+      : _lister(lister), _depcache(depcache), _records(records), _package(std::make_unique<pkgCache::PkgIterator>(pkg)), _notify(true), _boolFlags(0)
    {
       #ifdef WITH_APT_MULTIARCH_SUPPORT
          fullname = _package->FullName(true);
@@ -284,10 +284,7 @@ class RPackage
       }
    }
 
-   ~RPackage()
-   {
-      delete _package;
-   }
+   ~RPackage() = default;
 
  private:
 
