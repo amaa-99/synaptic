@@ -57,20 +57,22 @@ istream &operator>>(istream &is, RAPTOptions::packageOptions &o)
    return is;
 }
 
-bool RAPTOptions::store()
+bool RAPTOptions::store() const
 {
    ofstream out;
-   if (!RPackageOptionsFile(out))
+   if (!RPackageOptionsFile(out)) {
       return false;
-
-   for (packageOptionsIter it = _roptions->_packageOptions.begin();
-        it != _roptions->_packageOptions.end();
-        it++) {
-      // we only write out if it's new and the pkgname is not empty
-      if ((*it).second.isNew && !(*it).first.empty())
-         out << (*it).first << " " << (*it).second << endl;
    }
-   return true;
+
+   for (packageOptionsIter it = _roptions->_packageOptions.begin(); it != _roptions->_packageOptions.end(); ++it) {
+      // we only write out if it's new and the pkgname is not empty
+      if (it->second.isNew && !it->first.empty()) {
+         out << it->first << " " << it->second << '\n';
+      }
+   }
+
+   out.close(); // Flush and close before returning, so that the error state can be checked.
+   return static_cast<bool>(out);   // Return false in case an error occurred.
 }
 
 bool RAPTOptions::restore()

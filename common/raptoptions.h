@@ -42,7 +42,7 @@ class RAPTOptions
       bool isNew;
    };
 
-   bool store();
+   bool store() const;
    bool restore();
 
    bool getPackageLock(const char *package);
