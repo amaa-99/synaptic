@@ -86,7 +86,9 @@ class RPackage
 
  protected:
 
-   std::string fullname;
+   #ifdef WITH_APT_MULTIARCH_SUPPORT
+      std::string fullname;
+   #endif
    pkgRecords *_records;
    pkgDepCache *_depcache;
    pkgCache::PkgIterator *_package;
