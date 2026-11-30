@@ -28,43 +28,71 @@
 #include <iostream>
 #include <string>
 
+class RAPTOptions;
+
+extern RAPTOptions *_roptions;
+
 class RAPTOptions
 {
  public:
-   class packageOptions
+
+   struct packageOptions
    {
-    public:
-      packageOptions()
-         : isLocked(false), isOrphaned(false), isNew(false)
-      {}
-      bool isLocked;
-      bool isOrphaned;
-      bool isNew;
+      bool isLocked = false;
+      bool isOrphaned = false;
+      bool isNew = false;
    };
 
    bool store() const;
    bool restore();
 
-   bool getPackageLock(const char *package);
-   void setPackageLock(const char *package, bool lock);
+   bool getPackageLock(const char *package) const
+   {
+      const auto it = _packageOptions.find(package);
+      return (it != _packageOptions.end()) && it->second.isLocked;
+   }
 
-   bool getPackageOrphaned(const char *package);
-   void setPackageOrphaned(const char *package, bool flag = true);
+   void setPackageLock(const char *package, bool lock)
+   {
+      _packageOptions[package].isLocked = lock;
+   }
+
+   bool getPackageOrphaned(const char *package) const
+   {
+      const auto it = _packageOptions.find(package);
+      return (it != _packageOptions.end()) && it->second.isOrphaned;
+   }
+
+   void setPackageOrphaned(const char *package, bool flag = true)
+   {
+      _packageOptions[package].isOrphaned = flag;
+   }
+
    void rereadOrphaned();
 
-   bool getPackageNew(const char *package);
-   void setPackageNew(const char *package, bool flag = true);
-   void forgetNewPackages();
+   bool getPackageNew(const char *package) const
+   {
+      const auto it = _packageOptions.find(package);
+      return (it != _packageOptions.end()) && it->second.isNew;
+   }
+
+   void setPackageNew(const char *package, bool flag = true)
+   {
+      _packageOptions[package].isNew = flag;
+   }
+
+   void forgetNewPackages()
+   {
+      for (packageOptionsIter it = _roptions->_packageOptions.begin(); it != _roptions->_packageOptions.end(); ++it) {
+         it->second.isNew = false;
+      }
+   }
 
  private:
+
+   using packageOptionsIter = std::map<std::string, RAPTOptions::packageOptions>::iterator;
    std::map<std::string, packageOptions> _packageOptions;
-   std::map<std::string, std::string> _options;
 };
-
-extern RAPTOptions *_roptions;
-
-typedef std::map<std::string, RAPTOptions::packageOptions>::iterator
-   packageOptionsIter;
 
 std::ostream &operator<<(std::ostream &os, const RAPTOptions::packageOptions &);
 std::istream &operator>>(std::istream &is, RAPTOptions::packageOptions &o);

@@ -159,10 +159,8 @@ bool RAPTOptions::restore()
 void RAPTOptions::rereadOrphaned()
 {
    // forget about any previously orphaned packages
-   for (packageOptionsIter it = _roptions->_packageOptions.begin();
-        it != _roptions->_packageOptions.end();
-        it++) {
-      (*it).second.isOrphaned = false;
+   for (packageOptionsIter it = _roptions->_packageOptions.begin(); it != _roptions->_packageOptions.end(); ++it) {
+      it->second.isOrphaned = false;
    }
 
    // mvo: call deborphan and read package list from it
@@ -185,60 +183,4 @@ void RAPTOptions::rereadOrphaned()
       setPackageOrphaned(buf, true);
    }
    pclose(fp);
-}
-
-bool RAPTOptions::getPackageOrphaned(const char *package)
-{
-   string tmp = string(package);
-
-   if (_packageOptions.find(tmp) == _packageOptions.end())
-      return false;
-
-   // cout << "getPackageOrphaned("<<package<<") called"<<endl;
-   return _packageOptions[tmp].isOrphaned;
-}
-
-void RAPTOptions::setPackageOrphaned(const char *package, bool flag)
-{
-   // cout << "orphaned called pkg: " << package << endl;
-   _packageOptions[string(package)].isOrphaned = flag;
-}
-
-bool RAPTOptions::getPackageLock(const char *package)
-{
-   string tmp = string(package);
-
-   if (_packageOptions.find(tmp) == _packageOptions.end())
-      return false;
-
-   return _packageOptions[tmp].isLocked;
-}
-
-void RAPTOptions::setPackageLock(const char *package, bool lock)
-{
-   _packageOptions[string(package)].isLocked = lock;
-}
-
-bool RAPTOptions::getPackageNew(const char *package)
-{
-   string tmp = string(package);
-
-   if (_packageOptions.find(tmp) == _packageOptions.end())
-      return false;
-
-   return _packageOptions[tmp].isNew;
-}
-
-void RAPTOptions::setPackageNew(const char *package, bool lock)
-{
-   _packageOptions[string(package)].isNew = lock;
-}
-
-void RAPTOptions::forgetNewPackages()
-{
-   for (packageOptionsIter it = _roptions->_packageOptions.begin();
-        it != _roptions->_packageOptions.end();
-        it++) {
-      (*it).second.isNew = false;
-   }
 }
