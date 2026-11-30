@@ -72,24 +72,6 @@
 
 using namespace std;
 
-RPackage::RPackage(RPackageLister *lister,
-                   pkgDepCache *depcache,
-                   pkgRecords *records,
-                   pkgCache::PkgIterator &pkg)
-   : _lister(lister), _records(records), _depcache(depcache), _notify(true),
-     _boolFlags(0)
-{
-   _package = new pkgCache::PkgIterator(pkg);
-
-#ifdef WITH_APT_MULTIARCH_SUPPORT
-   fullname = _package->FullName(true);
-#endif
-
-   pkgDepCache::StateCache &State = (*_depcache)[*_package];
-   if (State.CandVersion != NULL)
-      _defaultCandVer = State.CandVersion;
-}
-
 
 
 std::string RPackage::section() const
