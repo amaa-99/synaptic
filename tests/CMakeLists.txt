@@ -102,3 +102,9 @@ target_link_libraries(gtest_rgutils PRIVATE GTest::gtest_main)
 gtest_discover_tests(gtest_rgutils)
 
 ####################
+
+add_executable(gtest_sections_trans gtest_sections_trans.cc ${CONFIG_H} ${CMAKE_SOURCE_DIR}/common/sections_trans.cc ${CMAKE_SOURCE_DIR}/common/sections_trans.h)
+target_link_libraries(gtest_sections_trans PRIVATE GTest::gtest_main)
+gtest_discover_tests(gtest_sections_trans)
+
+####################
