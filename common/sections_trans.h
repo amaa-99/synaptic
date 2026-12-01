@@ -7,5 +7,6 @@
 #include "config.h" // IWYU pragma: associated
 
 #include <string>
+#include <string_view>
 
-std::string trans_section(std::string sec);
+std::string trans_section(std::string_view sec);
