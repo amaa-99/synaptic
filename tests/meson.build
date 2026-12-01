@@ -82,6 +82,18 @@ if gtest_dep.found()
 
   ####################
 
+  gtest_sections_trans = executable(
+    'gtest_sections_trans',
+    ['gtest_sections_trans.cc'] + '../common/sections_trans.cc' + '../common/sections_trans.h',
+    cpp_args: gtk_cpp_args + ['-g3'],
+    dependencies: [glib_dep, gui_deps, gtest_main_dep],
+    include_directories: [root_inc, common_inc, gui_inc],
+  )
+
+  test('gtest_sections_trans', gtest_sections_trans, env: test_env)
+
+  ####################
+
 endif
 
 ####################
