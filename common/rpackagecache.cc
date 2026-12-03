@@ -54,9 +54,6 @@ bool RPackageCache::open(OpProgress *progress, bool locking)
    if (!cache.Open(progress, false))
       return false;
 
-   if (ReadPinFile(*cache.GetPolicy(), RStateDir() + "/preferences") == false)
-      return false;
-
    _trust_cache.clear();
 
    // progress.Done();

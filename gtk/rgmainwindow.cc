@@ -69,6 +69,8 @@
 #include <apt-pkg/error.h>
 #include <apt-pkg/fileutl.h>
 #include <apt-pkg/pkgcache.h>
+#include <apt-pkg/pkgsystem.h>
+#include <apt-pkg/statechanges.h>
 #include <cassert>
 #include <cstring>
 #include <ctime>
@@ -2946,18 +2948,13 @@ void RGMainWindow::cbUpgradeClicked(GSimpleAction *action,
    me->showErrors();
 }
 
-void RGMainWindow::cbMenuPinClicked(GSimpleAction *action,
-                                    GVariant *parameter,
-                                    gpointer data)
+void RGMainWindow::cbMenuPinClicked(GSimpleAction *action, GVariant *parameter, gpointer data)
 {
-   RGMainWindow *me = (RGMainWindow *)data;
+   RGMainWindow *me = (RGMainWindow *) data;
 
-   GtkTreeSelection *selection;
-   GtkTreeIter iter;
-   RPackage *pkg;
-
-   if (me->_blockActions)
+   if (me->_blockActions) {
       return;
+   }
 
    // activating a stateful action without parameter type passes
    // parameter == NULL, so toggle the current state ourselves
@@ -2966,19 +2963,18 @@ void RGMainWindow::cbMenuPinClicked(GSimpleAction *action,
    g_variant_unref(state);
    g_simple_action_set_state(action, g_variant_new_boolean(active));
 
-   selection = gtk_tree_view_get_selection(GTK_TREE_VIEW(me->_treeView));
-   GList *li, *list;
+   GtkTreeSelection *selection = gtk_tree_view_get_selection(GTK_TREE_VIEW(me->_treeView));
 
-   list = li = gtk_tree_selection_get_selected_rows(selection, &me->_pkgList);
-   if (li == NULL)
+   GList *list = gtk_tree_selection_get_selected_rows(selection, &me->_pkgList);
+   if (list == NULL) {
       return;
+   }
 
    me->setInterfaceLocked(TRUE);
    me->_lister->unregisterObserver(me);
 
    // save to temporary file
-   const gchar *file =
-      g_strdup_printf("%s/selections.hold", RConfDir().c_str());
+   const gchar *file = g_strdup_printf("%s/selections.hold", RConfDir().c_str());
    ofstream out(file);
    if (!out != 0) {
       _error->Error(_("Can't write %s"), file);
@@ -2987,18 +2983,80 @@ void RGMainWindow::cbMenuPinClicked(GSimpleAction *action,
    }
    me->_lister->writeSelections(out, false);
 
-   while (li != NULL) {
-      gtk_tree_model_get_iter(me->_pkgList, &iter, (GtkTreePath *)(li->data));
-      gtk_tree_model_get(me->_pkgList, &iter, PKG_COLUMN, &pkg, -1);
-      if (pkg == NULL) {
-         li = g_list_next(li);
-         continue;
+   {
+      std::vector<RPackage *> toHold;  // The list of packages to be held/unheld.
+
+      for (const GList *li = list; li != NULL; li = g_list_next(li))
+      {
+         GtkTreeIter iter;
+         gtk_tree_model_get_iter(me->_pkgList, &iter, (GtkTreePath *)(li->data));
+
+         RPackage *pkg;
+         gtk_tree_model_get(me->_pkgList, &iter, PKG_COLUMN, &pkg, -1);
+
+         if (pkg != NULL)
+         {
+            toHold.push_back(pkg);
+         }
       }
 
-      pkg->setPinned(active);
-      _roptions->setPackageLock(pkg->name(), active);
-      li = g_list_next(li);
+      // Returns true in case of success.
+      auto setHold = [](std::vector<RPackage *> &packages, bool hold) -> bool
+      {
+         APT::StateChanges changes;
+
+         for (RPackage *pkg : packages)
+         {
+            pkgCache::VerIterator version = pkg->package()->CurrentVer();  // The version identifies the package to APT::StateChanges.
+
+            if (version.end())
+            {  // The package is not installed.
+               version = pkg->availableVersionIter();
+               if (version.end())
+               {  // No candidate version available
+                  const char *name = pkg->name();
+                  string msg = vformat(_("An error occurred while setting the hold state of the {0} package."), make_format_args(name));
+                  _error->Error("%s", msg.c_str());
+                  return false;
+               }
+            }
+
+            if (hold)
+            {
+               changes.Hold(version);
+            }
+            else
+            {
+               changes.Unhold(version);
+            }
+         }
+
+         if (!_system->UnLockInner())
+         {
+            _error->Warning(_("Failed to release the inner lock."));
+         }
+
+         bool success = changes.Save(true);  // Note: The inner locks need to be released before calling this.
+
+         if (!_system->LockInner())
+         {
+            _error->Warning(_("Failed to acquire the inner lock."));
+         }
+
+         return success;
+      };
+
+      if (!setHold(toHold, active))
+      {
+         _error->Error(_("An error occurred while setting the hold state of the selected packages."));
+      }
+
+      if (!_error->empty())
+      {
+         me->_userDialog->showErrors();
+      }
    }
+
    me->setTreeLocked(TRUE);
    if (!me->_lister->openCache()) {
       me->showErrors();
