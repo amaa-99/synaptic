@@ -45,9 +45,13 @@
 #include <apt-pkg/fileutl.h>
 #include <apt-pkg/hashes.h>
 #include <apt-pkg/indexfile.h>
+#ifdef WITH_LUA
+   #include <apt-pkg/luaiface.h>
+#endif
 #include <apt-pkg/metaindex.h>
 #include <apt-pkg/pkgcache.h>
 #include <apt-pkg/pkgrecords.h>
+#include <apt-pkg/pkgsystem.h>
 #include <apt-pkg/sourcelist.h>
 #include <apt-pkg/strutl.h>
 #include <apt-pkg/tagfile.h>
@@ -61,18 +65,9 @@
 #include <string>
 #include <sys/stat.h>
 #include <unistd.h>
-#include <utility>
 #include <vector>
 
-#ifdef WITH_LUA
-#include <apt-pkg/luaiface.h>
-#endif
-
-#include "raptoptions.h"
-
 using namespace std;
-
-
 
 std::string RPackage::section() const
 {
@@ -738,79 +733,6 @@ vector<string> RPackage::getCandidateOriginSiteUrls() const
       }
    }
    return res;
-}
-
-// "Lock Version" only recorded the pin in synaptic's own private
-// preferences file (RStateDir()/preferences), which apt-get/apt on the
-// command line never reads. Also set a real dpkg hold so the lock is
-// honoured outside synaptic too (Debian #276655).
-static void setDpkgHold(const string &pkgname, bool flag)
-{
-   FILE *dpkg = popen("dpkg --set-selections", "w");
-   if (dpkg == NULL)
-      return;
-   fprintf(dpkg, "%s %s\n", pkgname.c_str(), flag ? "hold" : "install");
-   pclose(dpkg);
-}
-
-void RPackage::setPinned(bool flag)
-{
-   struct stat stat_buf;
-
-   string File = RStateDir() + "/preferences";
-
-   _boolFlags = flag ? (_boolFlags | FPinned) : (_boolFlags & FPinned);
-
-   setDpkgHold(name(), flag);
-
-   if (flag) {
-      // pkg already in pin-file
-      if (_roptions->getPackageLock(name()))
-         return;
-
-      // write to pin-file
-      ofstream out(File.c_str(), ios::app);
-      out << "Package: " << name() << endl;
-      // if the package is not installed, we pin it to the available version
-      // and prevent installation of this package this way
-      if (installedVersion() != NULL)
-         out << "Pin: version " << installedVersion() << endl;
-      else
-         out << "Pin: version " << " 0.0 " << endl;
-      out << "Pin-Priority: "
-          << _config->FindI("Synaptic::DefaultPinPriority", 1001) << endl
-          << endl;
-   } else {
-      // delete package from pinning file
-      stat(File.c_str(), &stat_buf);
-      // create a tmp_pin file in the internal dir
-      string filename = RStateDir() + "/.tmp_preferences";
-      FileFd out(filename, FileFd::WriteOnly | FileFd::Create | FileFd::Empty);
-      if (!out.IsOpen()) {
-         _error->DumpErrors();
-      }
-      FileFd Fd(File, FileFd::ReadOnly);
-      pkgTagFile TF(&Fd);
-      if (_error->PendingError() == true) {
-         return;
-      }
-      pkgTagSection Tags;
-      while (TF.Step(Tags) == true) {
-         string Name = Tags.FindS("Package");
-         if (Name.empty() == true) {
-            _error->Error(
-               _("Invalid record in the preferences file, no Package header"));
-            return;
-         }
-         if (Name != name())
-            Tags.Write(out, TFRewritePackageOrder, {});
-         out.Write("\n", 1);
-      }
-      out.Flush();
-      rename(filename.c_str(), File.c_str());
-      chmod(File.c_str(), stat_buf.st_mode);
-      out.Close();
-   }
 }
 
 // format: first version, second archives

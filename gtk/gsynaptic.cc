@@ -35,6 +35,8 @@
 #include <apt-pkg/configuration.h>
 #include <apt-pkg/error.h>
 #include <apt-pkg/fileutl.h>
+#include <apt-pkg/pkgsystem.h>
+#include <apt-pkg/statechanges.h>
 #include <cassert>
 #include <cerrno>
 #include <clocale>
@@ -43,6 +45,8 @@
 #include <cstdlib>
 #include <cstring>
 #include <fcntl.h>
+#include <filesystem>
+#include <format>
 #include <fstream>
 #include <gtk/gtk.h>
 #include <iostream>
@@ -628,6 +632,123 @@ static void applicationActivate(GApplication *app, gpointer user_data)
       mainWindow->setTreeLocked(false);
       mainWindow->showErrors();
       mainWindow->changeView(PACKAGE_VIEW_STATUS, _("Installed (upgradable)"));
+   }
+
+   {
+      // Upgrade scenario: Read the old preferences file, apply the hold status to those packages (system-wide)
+      // and, in case of success, delete the (no longer used) preference files.
+
+      // TODO: Delete this code block once this upgrade path is no longer needed (e.g. after a few releases).
+
+      // Read the old preferences files (if any exists) and return the names of the packages to be held.
+      auto parsePreferences = [](const string &oldFileName, const string &newFileName) -> vector<string>
+      {
+         // Parse the given preferences file and return the list of pinned package names.
+         auto parsePreferences = [](const string &fileName) -> vector<string>
+         {
+            ifstream in(fileName);
+            if (!in.is_open())
+            {
+               string msg = _("An error occurred while upgrading the preferences.");
+               msg += '\n' + vformat(_("Could not read '{0}'"), make_format_args(fileName));
+               _error->Warning("%s", msg.c_str());
+               return {};
+            }
+
+            vector<string> packageNames;
+            string packageName;
+            string line;
+
+            while (getline(in, line))
+            {
+               if (line.starts_with("Package: "))
+               {
+                  packageName = line.substr(9);
+               }
+               else if (line.starts_with("Pin: version "))
+               {
+                  packageNames.push_back(packageName);
+                  packageName.clear();
+               }
+            }
+
+            return packageNames;
+         };
+
+         if (filesystem::exists(newFileName))
+         {  // The new preferences file exists.
+            return parsePreferences(newFileName);
+         }
+
+         if (filesystem::exists(oldFileName))
+         {  // The old preferences file exits.
+            return parsePreferences(oldFileName);
+         }
+
+         return {};  // No preferences file found: Return an empty list.
+      };
+
+      string newFileName = RStateDir() + "/preferences"; // Newer versions of Synaptic store the preferences file here.
+      string oldFileName = RConfDir() + "/preferences";  // Older versions of Synaptic store the preferences file here.
+
+      vector<string> pinnedPkgNames = parsePreferences(newFileName, oldFileName);
+
+      if (!pinnedPkgNames.empty())
+      {
+         APT::StateChanges changes;
+
+         for (const string &pkgName: pinnedPkgNames)
+         {
+            const RPackage *pkg = packageLister->getPackage(pkgName);
+
+            if (pkg == nullptr)
+            {
+               continue; // Silently ignore.
+            }
+
+            pkgCache::VerIterator version = pkg->package()->CurrentVer();  // The version identifies the package to APT::StateChanges.
+
+            if (version.end())
+            {  // The package is not installed.
+               version = pkg->availableVersionIter();
+               if (version.end())
+               {  // No candidate version available.
+                  continue; // Silently ignore.
+               }
+            }
+
+            changes.Hold(version);
+         }
+
+         if (!changes.empty())
+         {
+            if (!_system->UnLockInner())
+            {
+               _error->Warning(_("Failed to release the inner lock."));
+            }
+
+            // Note: The inner locks need to be released before calling Save().
+            if (changes.Save(true))
+            {  // Successfuly applied the changes. Delete the obsolete preferences files!
+               filesystem::remove(RStateDir() + "/preferences");
+               filesystem::remove(RConfDir() + "/preferences");
+            }
+            else
+            {
+               _error->Warning(_("An error occurred while setting the hold state of the selected packages."));
+            }
+
+            if (!_system->LockInner())
+            {
+               _error->Warning(_("Failed to acquire the inner lock."));
+            }
+         }
+      }
+
+      if (!_error->empty())
+      {
+         mainWindow->showErrors();
+      }
    }
 
    if (_config->FindB("Volatile::TestMeHarder", false)) {

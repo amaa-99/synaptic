@@ -225,6 +225,11 @@ class RPackage
       return ((_boolFlags & FPinned) != 0);
    }
 
+   void setPinned(bool pinned)
+   {
+      _boolFlags = pinned ? (_boolFlags | FPinned) : (_boolFlags & ~FPinned);
+   }
+
    bool wouldBreak() const;
 
    bool isTrusted() const;
@@ -233,7 +238,6 @@ class RPackage
    void setInstall();
    void setReInstall(bool flag);
    void setRemove(bool purge = false);
-   void setPinned(bool flag);
 
    void setNew(bool flag = true)
    {
