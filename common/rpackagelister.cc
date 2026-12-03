@@ -367,7 +367,8 @@ bool RPackageLister::openCache()
          pkg->setNew(true);
       }
 
-      if (_roptions->getPackageLock(pkgName.c_str())) {
+      if (I->SelectedState == pkgCache::State::Hold)
+      {
          pkg->setPinned(true);
       }
 

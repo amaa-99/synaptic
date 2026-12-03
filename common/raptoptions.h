@@ -38,24 +38,12 @@ class RAPTOptions
 
    struct packageOptions
    {
-      bool isLocked = false;
       bool isOrphaned = false;
       bool isNew = false;
    };
 
    bool store() const;
    bool restore();
-
-   bool getPackageLock(const char *package) const
-   {
-      const auto it = _packageOptions.find(package);
-      return (it != _packageOptions.end()) && it->second.isLocked;
-   }
-
-   void setPackageLock(const char *package, bool lock)
-   {
-      _packageOptions[package].isLocked = lock;
-   }
 
    bool getPackageOrphaned(const char *package) const
    {
