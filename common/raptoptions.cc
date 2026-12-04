@@ -35,6 +35,7 @@
 #include <cstdio>
 #include <cstring>
 #include <dirent.h>
+#include <filesystem>
 #include <fstream>
 #include <iostream>
 #include <sstream>
@@ -97,58 +98,9 @@ bool RAPTOptions::restore()
       return false;
    }
 
-   string oldFilename = RConfDir() + "/preferences";
-   string newFilename = RStateDir() + "/preferences";
-
-   // Upgrade code for older synaptic versions (can go away in the future).
-   if (FileExists(oldFilename)) {
-      rename(oldFilename.c_str(), newFilename.c_str());
-   }
-
-   if (!FileExists(newFilename)) {
-      return true;
-   }
-
-   FileFd Fd(newFilename, FileFd::ReadOnly);
-   pkgTagFile TF(&Fd);
-   if (_error->PendingError() == true) {
-      return false;
-   }
-
-   pkgTagSection Tags;
-   while (TF.Step(Tags) == true)
-   {
-      string Name = Tags.FindS("Package");
-
-      if (Name.empty() == true) {
-         return _error->Error(_("Invalid record in the preferences file, no Package header"));
-      }
-
-      if (Name == "*") {
-         Name.clear();
-      }
-
-      const char *Start;
-      const char *End;
-      if (Tags.Find("Pin", Start, End) == false) {
-         continue;
-      }
-
-      const char *Word = Start;
-
-      // Skip spaces.
-      for (; Word != End && isspace(*Word) == 0; Word++);
-
-      // Parse the type, we are only interesseted in "version" for now
-      if (Name.empty() || (stringcasecmp(Start, Word, "version") != 0)) {
-         continue;
-      }
-
-      // Skip spaces.
-      for (; Word != End && isspace(*Word) != 0; Word++);
-
-      setPackageLock(Name.c_str(), true);
-   }
+   // Delete the old 'preferences' files (which are no longer used).
+   filesystem::remove(RConfDir() + "/preferences");
+   filesystem::remove(RStateDir() + "/preferences");
 
    // deborphan stuff
    rereadOrphaned();
