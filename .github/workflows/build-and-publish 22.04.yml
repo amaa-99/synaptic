@@ -60,12 +60,18 @@ jobs:
       - name: Set the version
         id: version
         run: |
+          # Get the OS version info (GitHub's ImageOS is not provided inside Docker containers).
+          OS_ID=$(sed -n 's/^ID=//p' /etc/os-release | tr -d '"')
+          OS_VERSION_ID=$(sed -n 's/^VERSION_ID=//p' /etc/os-release | tr -d '"')
+          ImageOS="${OS_ID}${OS_VERSION_ID}"
+          # Use the version set on the meson build script as a base.
           VERSION=$(sed -nE "s/^[[:space:]]*version[[:space:]]*:[[:space:]]*['\"]([^'\"]+)['\"].*/\1/p" source/meson.build | head -n1)
           if [ -z "$VERSION" ]; then
             echo "Could not find the version in meson.build" >&2
             exit 1
           fi
-          VERSION="${VERSION}+git${GITHUB_SHA::7}"
+          # Create the CI build version.
+          VERSION="${VERSION}+git${GITHUB_SHA::7}+${ImageOS}"
           echo "PACKAGE=[${PACKAGE}] VERSION=[${VERSION}]"
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
 
@@ -144,13 +150,7 @@ jobs:
             git log -n 20 --pretty=format:"%h: %B" > "$NOTES_FILE"
           fi
           cd ..
-          OS_ID=$(sed -n 's/^ID=//p' /etc/os-release | tr -d '"')
-          OS_VERSION_ID=$(sed -n 's/^VERSION_ID=//p' /etc/os-release | tr -d '"')
-          VERSION="${VERSION}-${OS_ID}${OS_VERSION_ID}"
           gh release view "v${VERSION}" >/dev/null 2>&1 || gh release create "v${VERSION}" --notes-file "$NOTES_FILE"
-          for f in *.deb; do
-            mv -- "$f" "${f%.deb}-${ImageOS}.deb"
-          done
           gh release upload "v${VERSION}" *.deb --clobber
 
       - name: Update Packages index
