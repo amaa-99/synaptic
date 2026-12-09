@@ -1,0 +1,220 @@
+name: Build and Publish Debian Package (Debian 12)
+
+on:
+  push:
+    tags: [ 'v*.*' ]
+  workflow_dispatch: {} # allow manual runs
+
+jobs:
+
+  build:
+
+    permissions:
+      contents: write
+
+    runs-on: ubuntu-latest
+
+    container:
+      image: debian:12-slim
+
+    defaults:
+      run:
+        shell: bash
+
+    env:
+      PACKAGE: synaptic
+      GCC_VERSION: 14.4.0
+
+    steps:
+
+      - name: Install git
+        # Git and the certificates are required by actions/checkout.
+        # The Docker container doesn't have these pre-installed.
+        run: |
+          apt update
+          apt -o Acquire::Languages=none -o APT::Install-Recommends=false install -y git ca-certificates
+
+      - name: Checkout source
+        uses: actions/checkout@v7
+        with:
+          path: source
+          fetch-depth: 0
+
+      - name: Restore the APT cache
+        id: restore-apt-cache
+        uses: actions/cache/restore@v6
+        with:
+          path: apt-cache
+          key: apt-publish-debian12-
+
+      - name: Install build dependencies
+        run: |
+          mkdir -p "$GITHUB_WORKSPACE/apt-cache/archives/partial"
+          ls $GITHUB_WORKSPACE/apt-cache/*
+          apt -o Dir::Cache="$GITHUB_WORKSPACE/apt-cache" -o APT::Keep-Downloaded-Packages=true -o Acquire::Languages=none -o APT::Install-Recommends=false build-dep -y ./source
+          apt -o Dir::Cache="$GITHUB_WORKSPACE/apt-cache" -o APT::Keep-Downloaded-Packages=true -o Acquire::Languages=none -o APT::Install-Recommends=false autoclean -y
+          apt -o Dir::Cache="$GITHUB_WORKSPACE/apt-cache" -o APT::Keep-Downloaded-Packages=true -o Acquire::Languages=none -o APT::Install-Recommends=false upgrade -y
+          apt -o Dir::Cache="$GITHUB_WORKSPACE/apt-cache" -o APT::Keep-Downloaded-Packages=true -o Acquire::Languages=none -o APT::Install-Recommends=false install -y gh appstream gettext libpolkit-gobject-1-dev polkitd pkexec
+          # Dependencies required for building gcc from the sources.
+          apt -o Dir::Cache="$GITHUB_WORKSPACE/apt-cache" -o APT::Keep-Downloaded-Packages=true -o Acquire::Languages=none -o APT::Install-Recommends=false install -y wget xz-utils binutils libc6-dev libgmp-dev libmpfr-dev libmpc-dev libisl-dev zlib1g-dev
+
+      - name: Save the APT cache
+        if: ${{ env.CACHE_KEY != 'apt-publish-debian12-' && steps.restore-apt-cache.outputs.cache-matched-key != env.CACHE_KEY }}
+        uses: actions/cache/save@v6
+        env:
+          CACHE_KEY: apt-publish-debian12-${{ hashFiles('apt-cache/archives/*.deb') }}
+        with:
+          path: apt-cache
+          key: ${{ env.CACHE_KEY }}
+
+      - name: Restore the GCC cache
+        id: restore-gcc-cache
+        uses: actions/cache/restore@v6
+        with:
+          path: /opt/gcc-13
+          key: gcc-${{ env.GCC_VERSION }}-debian12
+
+      - name: Build GCC from source
+        if: steps.restore-gcc-cache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          cd /tmp
+          wget -q "https://ftp.gnu.org/gnu/gcc/gcc-${GCC_VERSION}/gcc-${GCC_VERSION}.tar.xz"
+          tar -xf "gcc-${GCC_VERSION}.tar.xz"
+          mkdir build && cd build
+          "../gcc-${GCC_VERSION}/configure" --prefix=/opt/gcc-13 --enable-languages=c,c++ --disable-multilib --enable-checking=release --with-system-zlib
+          make -j"$(nproc)"
+          make install-strip
+          cd /tmp
+          rm -rf /tmp/build "/tmp/gcc-${GCC_VERSION}" "/tmp/gcc-${GCC_VERSION}.tar.xz"
+
+      - name: Save the GCC cache
+        if: steps.restore-gcc-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v6
+        with:
+          path: /opt/gcc-13
+          key: gcc-${{ env.GCC_VERSION }}-debian12
+
+      - name: Configure linker and PATH
+        run: |
+          echo /opt/gcc-13/lib64 > /etc/ld.so.conf.d/gcc-13.conf
+          echo /opt/gcc-13/lib >> /etc/ld.so.conf.d/gcc-13.conf
+          ldconfig
+          echo "/opt/gcc-13/bin" >> "$GITHUB_PATH"
+          echo "CC=/opt/gcc-13/bin/gcc" >> "$GITHUB_ENV"
+          echo "CXX=/opt/gcc-13/bin/g++" >> "$GITHUB_ENV"
+
+      - name: Verify compiler
+        run: |
+          gcc --version
+          g++ --version
+
+      - name: Set the version
+        id: version
+        run: |
+          # Get the OS version info (GitHub's ImageOS is not provided inside Docker containers).
+          OS_ID=$(sed -n 's/^ID=//p' /etc/os-release | tr -d '"')
+          OS_VERSION_ID=$(sed -n 's/^VERSION_ID=//p' /etc/os-release | tr -d '"')
+          ImageOS="${OS_ID}${OS_VERSION_ID}"
+          # Use the version set on the meson build script as a base.
+          VERSION=$(sed -nE "s/^[[:space:]]*version[[:space:]]*:[[:space:]]*['\"]([^'\"]+)['\"].*/\1/p" source/meson.build | head -n1)
+          if [ -z "$VERSION" ]; then
+            echo "Could not find the version in meson.build" >&2
+            exit 1
+          fi
+          # Create the CI build version.
+          VERSION="${VERSION}+git${GITHUB_SHA::7}+${ImageOS}"
+          echo "PACKAGE=[${PACKAGE}] VERSION=[${VERSION}]"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+      - name: Build the packages
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          echo "PACKAGE=[${PACKAGE}] VERSION=[${VERSION}]"
+          cd source
+          # Update the changelog version to match tag
+          dch -v "${VERSION}" "Release ${VERSION}"
+          # Build
+          STATIC_GCCLIBS="true" dpkg-buildpackage -G -us -uc --jobs=auto -z9 -I.* -ICMakeLists.txt -ICMakePresets.json
+
+      - name: Import GPG key
+        env:
+          GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
+          GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
+        run: |
+          echo "$GPG_PRIVATE_KEY" | gpg --batch --no-tty --import
+          if [ -n "$GPG_PASSPHRASE" ]; then
+            echo "allow-loopback-pinentry" >> ~/.gnupg/gpg-agent.conf
+            echo "pinentry-mode loopback" >> ~/.gnupg/gpg.conf
+            gpg-connect-agent reloadagent /bye
+          fi
+
+      - name: Sign the packages
+        env:
+          GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
+        if: env.KEY_ID != ''
+        run: |
+          cd source
+          KEY_ID=$(gpg --list-secret-keys --with-colons | cut -d: -f5 | head -n1)
+          debsign -k${KEY_ID} -p'gpg --batch --passphrase $GPG_PASSPHRASE'
+
+      - name: Upload packages archive to the workflow's artifacts
+
+        # Example generated files:
+        #  synaptic_0.92+gitc36cf57.dsc
+        #  synaptic_0.92+gitc36cf57_amd64.buildinfo
+        #  synaptic_0.92+gitc36cf57_amd64.changes
+        #  synaptic_0.92+gitc36cf57_amd64.deb
+        #  synaptic_0.92+gitc36cf57.tar.xz
+        #  synaptic-dbgsym_0.92+gitc36cf57_amd64.ddeb
+
+        uses: actions/upload-artifact@v7
+        with:
+          archive: true
+          name: package-files
+          path: |
+            **/synaptic-dbgsym_*
+            **/synaptic_*
+
+      - name: Upload .deb packages to the workflow's artifacts
+        uses: actions/upload-artifact@v7
+        with:
+          archive: false
+          #name: deb-file
+          path: |
+            **/synaptic_*.deb
+
+      - name: Publish to GitHub Release
+        #if: startsWith(github.ref, 'refs/tags/')
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cd source
+          NOTES_FILE="$GITHUB_WORKSPACE/release-notes.txt"
+          PREV_TAG=$(git describe --tags --abbrev=0 HEAD^ 2>/dev/null || true)
+          if [ -n "$PREV_TAG" ]; then
+            RANGE="$PREV_TAG..HEAD"
+            git log "$RANGE" --pretty=format:"%h: %B" > "$NOTES_FILE"
+          else
+            git log -n 20 --pretty=format:"%h: %B" > "$NOTES_FILE"
+          fi
+          cd ..
+          gh release view "v${VERSION}" >/dev/null 2>&1 || gh release create "v${VERSION}" --notes-file "$NOTES_FILE"
+          gh release upload "v${VERSION}" *.deb --clobber
+
+      - name: Update Packages index
+        if: false
+        run: |
+          mkdir -p repo
+          cp ../*.deb repo/
+          cd repo
+          dpkg-scanpackages . /dev/null | gzip -9c > Packages.gz
+          git config --global user.email "ci@github.com"
+          git config --global user.name "GitHub CI"
+          git checkout -b packages-index
+          git add Packages.gz
+          git commit -m "Update Packages index for ${{ steps.source.outputs.version }}"
+          git push origin packages-index

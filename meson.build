@@ -15,6 +15,12 @@ project(
 add_global_arguments('-O3', '-march=x86-64', '-flto=auto', '-fuse-linker-plugin', '-pipe', language : 'cpp')
 add_global_link_arguments('-O3', '-march=x86-64', '-flto=auto', '-fuse-linker-plugin', '-pipe', language : 'cpp')
 
+static_gcclibs = run_command('printenv', 'STATIC_GCCLIBS').stdout().strip().to_lower()
+if static_gcclibs in ['1', 'true', 'yes']
+  # Statically link these dependencies (for builds for older releases where gcc 13 or newer is not available).
+  add_project_link_arguments(['-static-libstdc++', '-static-libgcc'], language: ['c', 'cpp'])
+endif
+
 i18n = import('i18n')
 gnome = import('gnome')
 
