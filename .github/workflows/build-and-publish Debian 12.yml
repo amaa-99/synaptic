@@ -67,7 +67,7 @@ jobs:
         uses: actions/cache/save@v6
         with:
           path: apt-cache
-          key: apt-publish-debian12-${{ hashFiles('apt-cache/**') }}
+          key: apt-publish-debian12-${{ hashFiles('/apt-cache/**') }}
 
       - name: Restore the GCC cache
         id: gcc-cache
