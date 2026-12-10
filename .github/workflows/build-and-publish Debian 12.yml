@@ -46,8 +46,6 @@ jobs:
         with:
           path: apt-cache
           key: apt-publish-debian12-
-          restore-keys: |
-            apt-publish-debian12-
 
       - name: Install build dependencies
         run: |
