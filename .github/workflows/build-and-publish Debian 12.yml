@@ -23,7 +23,7 @@ jobs:
 
     env:
       PACKAGE: synaptic
-      GCC_VERSION: 13.5.0
+      GCC_VERSION: 14.4.0
 
     steps:
 
