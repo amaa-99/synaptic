@@ -1217,24 +1217,42 @@ void RGMainWindow::buildInterface()
    gtk_paned_set_position(GTK_PANED(hpaned),
                           _config->FindI("Synaptic::hpanedPos", 200));
 
-
    // build the treeview
    buildTreeView();
 
-   g_signal_connect(G_OBJECT(_treeView),
-                    "button-press-event",
-                    (GCallback)cbPackageListClicked,
-                    this);
+   g_signal_connect(_treeView, "button-press-event", G_CALLBACK(cbPackageListClicked), this);
 
-   GtkTreeSelection *select;
-   select = gtk_tree_view_get_selection(GTK_TREE_VIEW(_treeView));
+   auto onKeyPress = +[](GtkWidget *widget, GdkEventKey *event, gpointer) -> gboolean
+   {
+      switch (event->keyval)
+      {
+         case GDK_KEY_Left:
+         {
+            GtkAdjustment *adjustment = gtk_scrollable_get_hadjustment(GTK_SCROLLABLE(widget));
+            gtk_adjustment_set_value(adjustment, gtk_adjustment_get_value(adjustment) - gtk_adjustment_get_step_increment(adjustment));
+            return TRUE;
+         }
+
+         case GDK_KEY_Right:
+         {
+            GtkAdjustment *adjustment = gtk_scrollable_get_hadjustment(GTK_SCROLLABLE(widget));
+            gtk_adjustment_set_value(adjustment, gtk_adjustment_get_value(adjustment) + gtk_adjustment_get_step_increment(adjustment));
+            return TRUE;
+         }
+
+         default:
+         {
+            return false;
+         }
+      }
+   };
+
+   g_signal_connect(_treeView, "key-press-event", G_CALLBACK(onKeyPress), nullptr);
+
+   GtkTreeSelection *select = gtk_tree_view_get_selection(GTK_TREE_VIEW(_treeView));
    // gtk_tree_selection_set_mode (select, GTK_SELECTION_MULTIPLE);
-   g_signal_connect(
-      G_OBJECT(select), "changed", G_CALLBACK(cbSelectedRow), this);
-   g_signal_connect(G_OBJECT(_treeView),
-                    "row-activated",
-                    G_CALLBACK(cbPackageListRowActivated),
-                    this);
+   g_signal_connect(G_OBJECT(select), "changed", G_CALLBACK(cbSelectedRow), this);
+   g_signal_connect(G_OBJECT(_treeView), "row-activated", G_CALLBACK(cbPackageListRowActivated), this);
 
    /* --------------------------------------------------------------- */
 
@@ -1660,63 +1678,59 @@ void RGMainWindow::cbPkgActionDefault(GSimpleAction *action,
    me->cbPkgAction(pkgAction);
 }
 
-
-gboolean RGMainWindow::cbPackageListClicked(GtkWidget *treeview,
-                                            GdkEventButton *event,
-                                            gpointer data)
+gboolean RGMainWindow::cbPackageListClicked(GtkWidget *treeview, GdkEventButton *event, gpointer data)
 {
-   // cout << "RGMainWindow::cbPackageListClicked()" << endl;
+   RGMainWindow *me = static_cast<RGMainWindow *>(data);
 
-   RGMainWindow *me = (RGMainWindow *)data;
-   RPackage *pkg = NULL;
-   GtkTreePath *path;
-   GtkTreeViewColumn *column;
-
-   /* Single clicks only */
-   if (event->type == GDK_BUTTON_PRESS) {
-      GtkTreeSelection *selection;
-      GtkTreeIter iter;
-
-      if (!(event->window ==
-            gtk_tree_view_get_bin_window(GTK_TREE_VIEW(treeview))))
+   // Single clicks only.
+   if (event->type == GDK_BUTTON_PRESS)
+   {
+      if (event->window != gtk_tree_view_get_bin_window(GTK_TREE_VIEW(treeview)))
+      {
          return false;
+      }
 
-      selection = gtk_tree_view_get_selection(GTK_TREE_VIEW(treeview));
-      if (gtk_tree_view_get_path_at_pos(GTK_TREE_VIEW(treeview),
-                                        (int)event->x,
-                                        (int)event->y,
-                                        &path,
-                                        &column,
-                                        NULL,
-                                        NULL)) {
+      GtkTreeSelection *selection = gtk_tree_view_get_selection(GTK_TREE_VIEW(treeview));
 
-         /* Check if it's either a right-button click, or a left-button
-          * click on the status column. */
-         if (!(event->button == 3 ||
-               (event->button == 1 &&
-                strcmp(gtk_tree_view_column_get_title(column), "S") == 0)))
+      GtkTreePath *path;         // Out parameter of gtk_tree_view_get_path_at_pos().
+      GtkTreeViewColumn *column; // Out parameter of gtk_tree_view_get_path_at_pos().
+
+      if (gtk_tree_view_get_path_at_pos(GTK_TREE_VIEW(treeview), static_cast<int>(event->x), static_cast<int>(event->y), &path, &column, NULL, NULL))
+      {
+         // Check if it's a right-button click or a left-button click on the status column.
+         if (!( (event->button == 3) || ((event->button == 1) && (strcmp(gtk_tree_view_column_get_title(column), "S") == 0)) ))
+         {
             return false;
-
-         vector<RPackage *> selected_pkgs;
-         GList *li = NULL;
+         }
 
          // Treat click with CONTROL as additional selection
-         if ((event->state & GDK_CONTROL_MASK) != GDK_CONTROL_MASK &&
-             !gtk_tree_selection_path_is_selected(selection, path))
+         if (((event->state & GDK_CONTROL_MASK) != GDK_CONTROL_MASK) && !gtk_tree_selection_path_is_selected(selection, path))
+         {
             gtk_tree_selection_unselect_all(selection);
+         }
+
          gtk_tree_selection_select_path(selection, path);
 
-         li = gtk_tree_selection_get_selected_rows(selection, &me->_pkgList);
-         for (li = g_list_first(li); li != NULL; li = g_list_next(li)) {
-            gtk_tree_model_get_iter(
-               me->_pkgList, &iter, (GtkTreePath *)(li->data));
+         vector<RPackage *> selected_pkgs;
 
-            gtk_tree_model_get(me->_pkgList, &iter, PKG_COLUMN, &pkg, -1);
-            if (pkg)
-               selected_pkgs.push_back(pkg);
+         GList *li = gtk_tree_selection_get_selected_rows(selection, &me->_pkgList);
+         for (li = g_list_first(li); li != NULL; li = g_list_next(li))
+         {
+            GtkTreeIter iter;
+            if (gtk_tree_model_get_iter(me->_pkgList, &iter, (GtkTreePath *)(li->data)))
+            {
+               RPackage *pkg = NULL;
+               gtk_tree_model_get(me->_pkgList, &iter, PKG_COLUMN, &pkg, -1);
+
+               if (pkg)
+               {
+                  selected_pkgs.push_back(pkg);
+               }
+            }
          }
 
          cbTreeviewPopupMenu(treeview, event, me, selected_pkgs);
+
          return true;
       }
    }
