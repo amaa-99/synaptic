@@ -265,9 +265,7 @@ class RGMainWindow : public RGGtkBuilderWindow, public RPackageObserver
                                   GVariant *parameter,
                                   gpointer data);
 
-   static gboolean cbPackageListClicked(GtkWidget *treeview,
-                                        GdkEventButton *event,
-                                        gpointer data);
+   static gboolean cbPackageListClicked(GtkWidget *treeview, GdkEventButton *event, gpointer data);
 
    static void cbTreeviewPopupMenu(GtkWidget *treeview,
                                    GdkEventButton *event,
