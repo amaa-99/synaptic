@@ -2294,24 +2294,18 @@ void RGMainWindow::cbViewLogClicked(GSimpleAction *action,
 
 void RGMainWindow::cbHelpAction(GSimpleAction *action, GVariant *parameter, gpointer data)
 {
-   RGMainWindow *me = (RGMainWindow *) data;
+   RGMainWindow *me = static_cast<RGMainWindow *>(data);
 
    me->setStatusText(_("Starting help viewer..."));
 
-   if (is_binary_in_path("yelp"))
+   if (!OpenUriInDefaultApplication(PACKAGE_DATA_DIR "/html/synaptic.html"))
    {
-      if (!OpenUriInDefaultApplication("ghelp:synaptic"))
-      {
-         g_warning("Could not launch yelp\n");
-      }
+      string msg = format("{0}\nCould not launch '{1}/html/synaptic.html'.", _("Could not open help."), PACKAGE_DATA_DIR);
+      _error->Error("%s", msg.c_str());
+      me->_userDialog->showErrors();
    }
-   else
-   {
-      if (!OpenUriInDefaultApplication(PACKAGE_DATA_DIR "/html/synaptic.html"))
-      {
-         g_warning("Could not launch %s\n", PACKAGE_DATA_DIR "/html/synaptic.html");
-      }
-   }
+
+   me->setStatusText();
 }
 
 void RGMainWindow::cbShowFilterManagerWindow(GSimpleAction *action,
