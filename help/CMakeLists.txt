@@ -3,17 +3,7 @@ cmake_minimum_required(VERSION 4.0)
 include(GNUInstallDirs)
 
 ####################
-# Install the XML (yelp) manua
-
-set(HELP_INSTALL_ROOT "${CMAKE_INSTALL_DATADIR}/gnome/help/synaptic")
-
-foreach(lang IN ITEMS C es hr sv)
-  install(FILES ${CMAKE_CURRENT_SOURCE_DIR}/${lang}/synaptic.xml ${CMAKE_CURRENT_SOURCE_DIR}/${lang}/gpl.xml DESTINATION ${HELP_INSTALL_ROOT}/${lang})
-  install(DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}/${lang}/figures DESTINATION ${HELP_INSTALL_ROOT}/${lang})
-endforeach()
-
-####################
-# Compile and install the  HTML manual (fallback for the Help menu when yelp is missing (rgmainwindow.cc))
+# Compile and install the HTML manual.
 
 find_program(XMLTO_EXECUTABLE NAMES xmlto REQUIRED)
 
@@ -33,8 +23,8 @@ add_custom_command(
   VERBATIM
 )
 
-install(DIRECTORY "${HTML_DIR}" DESTINATION "${CMAKE_INSTALL_DATADIR}")
-install(DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/C/figures" DESTINATION "${CMAKE_INSTALL_DATADIR}/html")
+install(DIRECTORY "${HTML_DIR}" DESTINATION "${CMAKE_INSTALL_DATADIR}/${PROJECT_NAME}")
+install(DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}/C/figures" DESTINATION "${CMAKE_INSTALL_DATADIR}/${PROJECT_NAME}/html")
 
 add_custom_target(build_help ALL DEPENDS "${HTML_FILE}" COMMENT "Compiling the help files")
 
