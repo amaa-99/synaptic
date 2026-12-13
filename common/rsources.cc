@@ -447,3 +447,203 @@ ostream &operator<<(ostream &os, const SourcesList::SourceRecord &rec)
    os << endl;
    return os;
 }
+
+///////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////
+
+namespace RSources
+{
+   void RSources::SourceEntry::serialize(ostream &os) const
+   {
+      if (!dirty)
+      {
+         os << rawText;
+         return;
+      }
+
+      os << type;
+
+      if (!options.empty())
+      {
+         os << " " << options;
+      }
+
+      os << " " << uri << " " << suite << " " << components << trailingText;
+   }
+
+   void RSources::Deb822Stanza::serialize(ostream &os) const
+   {
+      if (!dirty)
+      {
+         os << rawText;
+         return;
+      }
+
+      for (const Field &field : fields)
+      {
+         os << field.key << ": " << field.value << "\n";
+      }
+   }
+
+   Document ListParser::parse(string_view content)
+   {
+      Document doc;
+      size_t pos = 0;
+
+      while (pos < content.size())
+      {
+         size_t lineEnd = content.find('\n', pos);
+         size_t actualEnd = (lineEnd == string_view::npos) ? content.size() : lineEnd + 1;
+
+         string_view fullLine = content.substr(pos, actualEnd - pos);
+         string_view lineOnly = (lineEnd == string_view::npos) ? content.substr(pos) : content.substr(pos, lineEnd - pos);
+
+         if (BaseParser::isPassive(lineOnly))
+         {
+            unique_ptr<PassiveNode> node = make_unique<PassiveNode>();
+            node->rawSpan = { pos, actualEnd };
+            node->rawText = string(fullLine);
+            doc.nodes.push_back(std::move(node));
+         }
+         else
+         {
+            doc.nodes.push_back(parseSourceLine(lineOnly, fullLine, pos, actualEnd));
+         }
+
+         pos = actualEnd;
+      }
+
+      return doc;
+   }
+
+   unique_ptr<SourceNode> ListParser::parseSourceLine(string_view line, string_view fullLine, size_t start, size_t end)
+   {
+      unique_ptr<SourceEntry> entry = make_unique<SourceEntry>();
+
+      entry->rawSpan = { start, end };
+      entry->rawText = string(fullLine);
+
+      size_t commentPos = line.find('#');
+      string_view semanticPart = line.substr(0, commentPos);
+
+      entry->trailingText = (commentPos != string_view::npos) ? string(fullLine.substr(commentPos)) : (fullLine.ends_with('\n') ? "\n" : "");
+
+      vector<string> tokens;
+      string token;
+      bool inBrackets = false;
+
+      for (char c : semanticPart)
+      {
+         if (c == '[') inBrackets = true;
+
+         if (isspace(static_cast<unsigned char>(c)) && !inBrackets)
+         {
+            if (!token.empty())
+            {
+               tokens.push_back(token);
+               token.clear();
+            }
+         }
+         else
+         {
+            token += c;
+         }
+
+         if (c == ']') inBrackets = false;
+      }
+
+      if (!token.empty()) tokens.push_back(token);
+
+      if (!tokens.empty())
+      {
+         entry->type = tokens[0];
+         size_t idx = 1;
+         if (idx < tokens.size() && tokens[idx].starts_with('[')) entry->options = tokens[idx++];
+         if (idx < tokens.size()) entry->uri = tokens[idx++];
+         if (idx < tokens.size()) entry->suite = tokens[idx++];
+
+         while (idx < tokens.size())
+         {
+            if (!entry->components.empty()) entry->components += " ";
+            entry->components += tokens[idx++];
+         }
+      }
+
+      return entry;
+   }
+
+   Document Deb822Parser::parse(string_view content)
+   {
+      Document doc;
+      size_t pos = 0;
+      Deb822Stanza* currentStanza = nullptr;
+
+      while (pos < content.size())
+      {
+         size_t lineEnd = content.find('\n', pos);
+         size_t actualEnd = (lineEnd == string_view::npos) ? content.size() : lineEnd + 1;
+         string_view fullLine = content.substr(pos, actualEnd - pos);
+         string_view lineOnly = (lineEnd == string_view::npos) ? content.substr(pos) : content.substr(pos, lineEnd - pos);
+
+         if (BaseParser::isPassive(lineOnly))
+         {
+            currentStanza = nullptr;
+            unique_ptr<PassiveNode> node = make_unique<PassiveNode>();
+            node->rawSpan = {pos, actualEnd};
+            node->rawText = string(fullLine);
+            doc.nodes.push_back(std::move(node));
+         }
+         else if (!lineOnly.empty() && isspace(static_cast<unsigned char>(lineOnly[0])))
+         {
+            if (currentStanza && !currentStanza->fields.empty())
+            {
+               currentStanza->fields.back().value += "\n" + string(BaseParser::trimLeft(lineOnly));
+            }
+            else
+            {
+               currentStanza = nullptr;
+               auto node = make_unique<PassiveNode>();
+               node->rawSpan = {pos, actualEnd};
+               node->rawText = string(fullLine);
+               doc.nodes.push_back(std::move(node));
+            }
+         }
+         else
+         {
+            size_t colonPos = lineOnly.find(':');
+            if (colonPos != string_view::npos)
+            {
+               if (!currentStanza)
+               {
+                  doc.nodes.push_back(make_unique<Deb822Stanza>());
+                  currentStanza = static_cast<Deb822Stanza*>(doc.nodes.back().get());
+                  currentStanza->rawSpan.begin = pos;
+               }
+
+               currentStanza->fields.push_back({string(BaseParser::trimRight(lineOnly.substr(0, colonPos))), string(BaseParser::trimLeft(lineOnly.substr(colonPos + 1)))});
+            }
+            else
+            {
+               currentStanza = nullptr;
+               auto node = make_unique<PassiveNode>();
+               node->rawSpan = {pos, actualEnd};
+               node->rawText = string(fullLine);
+               doc.nodes.push_back(std::move(node));
+            }
+         }
+
+         if (currentStanza)
+         {
+            currentStanza->rawSpan.end = actualEnd;
+            if (currentStanza->rawText.empty())
+            {
+               currentStanza->rawText = string(content.substr(currentStanza->rawSpan.begin, currentStanza->rawSpan.end - currentStanza->rawSpan.begin));
+            }
+         }
+
+         pos = actualEnd;
+      }
+
+      return doc;
+   }
+}

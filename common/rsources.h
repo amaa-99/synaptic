@@ -93,3 +93,157 @@ class SourcesList
 };
 
 std::ostream &operator<<(std::ostream &, const SourcesList::SourceRecord &);
+
+///////////////////////////////////////////////////////////////////////////////
+///////////////////////////////////////////////////////////////////////////////
+
+#include <string>
+#include <vector>
+#include <string_view>
+#include <memory>
+#include <iostream>
+#include <sstream>
+
+namespace RSources
+{
+   struct TextSpan
+   {
+      size_t begin;
+      size_t end;
+   };
+
+   class SourceNode
+   {
+    public:
+
+      virtual ~SourceNode() = default;
+      virtual void serialize(std::ostream& os) const = 0;
+
+      TextSpan rawSpan;
+      std::string rawText;
+   };
+
+   class PassiveNode : public SourceNode
+   {
+    public:
+
+      void serialize(std::ostream& os) const override
+      {
+         os << rawText;
+      }
+   };
+
+   class SourceEntry : public SourceNode
+   {
+    public:
+
+      std::string type;
+      std::string options;
+      std::string uri;
+      std::string suite;
+      std::string components;
+      std::string trailingText;
+      bool dirty = false;
+
+      void serialize(std::ostream& os) const override;
+   };
+
+   class Deb822Stanza : public SourceNode
+   {
+    public:
+
+      struct Field
+      {
+         std::string key;
+         std::string value;
+      };
+
+      std::vector<Field> fields;
+      bool dirty = false;
+
+      void serialize(std::ostream& os) const override;
+   };
+
+   class Document
+   {
+    public:
+
+      std::vector<std::unique_ptr<SourceNode>> nodes;
+
+      void write(std::ostream& os) const
+      {
+         for (const std::unique_ptr<SourceNode> &node : nodes)
+         {
+            node->serialize(os);
+         }
+      }
+
+      std::string write() const
+      {
+         std::ostringstream oss;
+         write(oss);
+         return oss.str();
+      }
+   };
+
+   class BaseParser
+   {
+    public:
+
+      static bool isPassive(std::string_view line)
+      {
+         std::string_view trimmed = trimLeft(line);
+         return trimmed.empty() || trimmed.starts_with('#');
+      }
+
+      static std::string_view trimLeft(std::string_view sv)
+      {
+         while (!sv.empty() && isspace(static_cast<unsigned char>(sv.front()))) sv.remove_prefix(1);
+         return sv;
+      }
+
+      static std::string_view trimRight(std::string_view sv)
+      {
+         while (!sv.empty() && isspace(static_cast<unsigned char>(sv.back()))) sv.remove_suffix(1);
+         return sv;
+      }
+
+      static std::string readStream(std::istream& input)
+      {
+         return std::string((std::istreambuf_iterator<char>(input)), std::istreambuf_iterator<char>());
+      }
+   };
+
+   class ListParser
+   {
+    public:
+
+      static std::string getVersion()
+      {
+         return "Test version.";
+      }
+
+      static Document parse(std::istream& input)
+      {
+         return parse(BaseParser::readStream(input));
+      }
+
+      static Document parse(std::string_view content);
+
+    private:
+
+      static std::unique_ptr<SourceNode> parseSourceLine(std::string_view line, std::string_view fullLine, size_t start, size_t end);
+   };
+
+   class Deb822Parser
+   {
+    public:
+
+      static Document parse(std::istream& input)
+      {
+         return parse(BaseParser::readStream(input));
+      }
+
+      static Document parse(std::string_view content);
+   };
+}
