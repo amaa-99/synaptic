@@ -1,0 +1,360 @@
+:root
+{
+    color-scheme: light;
+    font-family: system-ui, sans-serif;
+    line-height: 1.65;
+    color: #24292f;
+    background: #fff;
+}
+
+body
+{
+    max-width: 72rem;
+    margin: 0 auto;
+    padding: 2rem clamp(1rem, 4vw, 3rem);
+}
+
+h1, h2, h3, h4
+{
+    line-height: 1.25;
+    color: #172b4d;
+}
+
+h1
+{
+    font-size: clamp(2rem, 4vw, 2.75rem);
+    border-bottom: 1px solid #d8dee4;
+    padding-bottom: 0.5rem;
+}
+
+a
+{
+    color: #0969da;
+    text-underline-offset: 0.15em;
+}
+
+pre, .programlisting, .screen
+{
+    overflow-x: auto;
+    padding: 1rem;
+    border: 1px solid #d8dee4;
+    border-radius: 0.5rem;
+    background: #f6f8fa;
+}
+
+code, .literal
+{
+    font-family: ui-monospace, monospace;
+}
+
+table
+{
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+}
+
+th, td
+{
+    padding: 0.6rem 0.8rem;
+    border: 1px solid #d8dee4;
+    text-align: left;
+}
+
+th
+{
+    background: #f6f8fa;
+}
+
+img
+{
+    max-width: 100%;
+    height: auto;
+}
+
+div.toc
+{
+    position: fixed;
+    inset: 0.1rem auto 1rem 0.1rem;
+    width: 16rem;
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding: 1rem;
+    border-right: 1px solid #d8dee4;
+    background: #fff;
+    font-size: 0.8rem;
+}
+
+div.toc > p
+{
+    margin-top: 0;
+}
+
+div.toc dl.toc
+{
+    margin: 0;
+}
+
+div.toc dd
+{
+    margin-left: 0.5rem;
+}
+
+div.toc a
+{
+    text-decoration: none;
+}
+
+body
+{
+    margin-left: 18rem;
+}
+
+@media (max-width: 50rem)
+{
+    div.toc
+    {
+        position: static;
+        width: auto;
+        max-height: 18rem;
+        margin: 0 0 1.5rem;
+        border: 1px solid #d8dee4;
+        border-radius: 0.5rem;
+    }
+
+    body
+    {
+        margin: 0 auto;
+    }
+}
+
+span.command
+{
+    font-family: ui-monospace, monospace;
+    font-size: 0.95em;
+    background-color: #f3f4f6;
+    padding: 0.2em 0.4em;
+    border-radius: 0.25em;
+    overflow-wrap: anywhere;
+}
+
+span.keycap
+{
+    font-family: ui-monospace, monospace;
+    font-size: 0.95em;
+    background-color: #f3f4f6;
+    padding: 0.1em 0.4em 0.0em 0.4em;
+    border-radius: 0.25em;
+    border: 2px solid #a3a4a6;
+    margin: 0 0.20em;
+    overflow-wrap: anywhere;
+}
+
+span.guilabel
+{
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 0.90em;
+    padding: 0.1em 0.5em 0.1em 0.5em;
+    border-radius: 0.25em;
+    overflow-wrap: anywhere;
+}
+
+span.guibutton,
+span.guimenu,
+span.guisubmenu,
+span.guimenuitem
+{
+    background-color: #636466;
+    color: #ffffff;
+    padding: 0.1em 0.4em 0.15em 0.4em;
+    border-radius: 0.25em;
+    overflow-wrap: anywhere;
+}
+
+span.application:not(.title span.application),
+span.term
+{
+    background-color: #f3f4f6;
+    padding: 0.2em 0.4em;
+    border-radius: 0.25em;
+    overflow-wrap: anywhere;
+}
+
+/* Shared admonition box */
+div.note,
+div.tip,
+div.important,
+div.caution,
+div.warning,
+div.danger
+{
+    --accent: #2563eb;
+    --tint: #eff6ff;
+
+    margin: 1em 0 !important;
+    padding: 0.85em 1em;
+    border-left: 4px solid var(--accent);
+    border-radius: 0.35em;
+    background: var(--tint);
+}
+
+div.note h3.title, div.note td,
+div.tip h3.title, div.tip td,
+div.important h3.title, div.important td,
+div.caution h3.title, div.caution td,
+div.warning h3.title, div.warning td,
+div.danger h3.title, div.danger td
+{
+    line-height: 1;
+    font-size: 1.0em;
+    margin-top: 0.25em;
+    margin-bottom: 0.5em;
+    padding: 0;
+    border: 0 !important;
+    text-align: left;
+    vertical-align: top;
+    background: transparent !important;
+    color: inherit !important;
+}
+
+/* Header */
+div.note h3.title,
+div.tip h3.title,
+div.important h3.title,
+div.caution h3.title,
+div.warning h3.title,
+div.danger h3.title
+{
+    padding-bottom: 0.25em;
+    background: var(--tint) !important;
+    color: var(--accent) !important;
+    font-weight: bold;
+}
+
+div.note p,
+div.tip p,
+div.important p,
+div.caution p,
+div.warning p,
+div.danger p
+{
+    margin: 0;
+}
+
+/* Distinguish the types */
+div.tip         { --accent: #15803d; --tint: #f0fdf4; }
+div.important   { --accent: #7c3aed; --tint: #f5f3ff; }
+div.caution     { --accent: #b45309; --tint: #fffbeb; }
+div.warning     { --accent: #c2410c; --tint: #fff7ed; }
+div.danger      { --accent: #b91c1c; --tint: #fef2f2; }
+
+p.title
+{
+    margin: 1.5em 0 0.65em;
+    color: #252525;
+    font-size: 1.05em;
+    line-height: 1.45;
+}
+
+div.table-contents,
+div.informaltable
+{
+    margin: 0 0 1.5em;
+    overflow-x: auto;
+}
+
+div.table-contents table.table,
+div.informaltable table.informaltable
+{
+    width: 100%;
+    table-layout: fixed;
+    border: 0 !important;
+    border-collapse: collapse;
+    border-spacing: 0;
+    background: #fff !important;
+    color: #252525;
+    font: inherit;
+    line-height: 1.55;
+}
+
+div.table-contents table.table col.COLSPEC0,
+div.informaltable table.informaltable col.COLSPEC1
+{
+    width: 22%;
+}
+
+div.table-contents table.table col.COLSPEC1,
+div.informaltable table.informaltable col.COLSPEC0
+{
+    width: 78%;
+}
+
+div.table-contents table.table th, div.table-contents table.table td,
+div.informaltable table.informaltable th, div.informaltable table.informaltable td
+{
+    box-sizing: border-box;
+    padding: 0.7em 0.85em !important;
+    border: 0 !important;
+    text-align: left !important;
+    vertical-align: top !important;
+    font-size: 1em !important;
+    line-height: 1.55 !important;
+    overflow-wrap: anywhere;
+}
+
+div.table-contents table.table thead th,
+div.informaltable table.informaltable thead th
+{
+    border-bottom: 2px solid #333 !important;
+    background: #fff !important;
+    color: #252525 !important;
+    font-weight: 700;
+}
+
+div.table-contents table.table tbody td,
+div.informaltable table.informaltable tbody td
+{
+    border-bottom: 1px solid #dedede !important;
+    background: #fff !important;
+}
+
+/* Use the same font as the description column for consistent sizing */
+div.table-contents table.table tbody td:first-child,
+div.informaltable table.informaltable tbody td:first-child
+{
+    font-family: inherit !important;
+    font-weight: 400 !important;
+}
+
+div.table-contents table.table a,
+div.informaltable table.informaltable a
+{
+    color: #252525;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
+
+div.table-contents,
+div.informaltable
+{
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 0 0 1.5em;
+    overflow-x: auto;
+}
+
+div.table-contents > table, div.table-contents table.table,
+div.informaltable > table, div.informaltable table.informaltable
+{
+    display: table;
+    width: 100% !important;
+    min-width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    table-layout: fixed;
+}
