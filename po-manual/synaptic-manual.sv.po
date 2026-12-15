@@ -240,10 +240,8 @@ msgstr "Fönsterkomponenter i <application>Pakethanteraren Synaptic</application
 msgid "Component"
 msgstr "Komponent"
 
-#: ../help/C/synaptic.xml:258(entry)
-#: ../help/C/synaptic.xml:1997(entry)
-#: ../help/C/synaptic.xml:2080(entry)
-#: ../help/C/synaptic.xml:2138(entry)
+#: ../help/C/synaptic.xml:258(entry) ../help/C/synaptic.xml:1997(entry)
+#: ../help/C/synaptic.xml:2080(entry) ../help/C/synaptic.xml:2138(entry)
 msgid "Description"
 msgstr "Beskrivning"
 
@@ -255,8 +253,7 @@ msgstr "Menyrad"
 msgid "Contains menus that you can use to perform actions in <application>Synaptic Package Manager</application>."
 msgstr "Innehåller menyer som du kan använda för att genomföra åtgärder i <application>pakethanteraren Synaptic</application>."
 
-#: ../help/C/synaptic.xml:274(entry)
-#: ../help/C/synaptic.xml:314(title)
+#: ../help/C/synaptic.xml:274(entry) ../help/C/synaptic.xml:314(title)
 msgid "Toolbar"
 msgstr "Verktygsrad"
 
@@ -328,8 +325,7 @@ msgstr "Verkställ"
 msgid "Apply all marked changes."
 msgstr "Verkställ alla markerade ändringar."
 
-#: ../help/C/synaptic.xml:368(term)
-#: ../help/C/synaptic.xml:2307(term)
+#: ../help/C/synaptic.xml:368(term) ../help/C/synaptic.xml:2307(term)
 msgid "Properties"
 msgstr "Egenskaper"
 
@@ -349,8 +345,7 @@ msgstr "Öppna dialogrutan för paketsökning."
 msgid "The toolbar provides the following actions: <placeholder-1/>"
 msgstr "Verktygsraden tillhandahåller följande åtgärder: <placeholder-1/>"
 
-#: ../help/C/synaptic.xml:392(title)
-#: ../help/C/synaptic.xml:400(title)
+#: ../help/C/synaptic.xml:392(title) ../help/C/synaptic.xml:400(title)
 msgid "Category Selector"
 msgstr "Kategoriväljare"
 
@@ -370,8 +365,7 @@ msgstr "Sektioner"
 msgid "Show packages belonging to the selected section, only."
 msgstr "Visa endast paket som tillhör den markerade sektionen."
 
-#: ../help/C/synaptic.xml:432(term)
-#: ../help/C/synaptic.xml:2287(term)
+#: ../help/C/synaptic.xml:432(term) ../help/C/synaptic.xml:2287(term)
 msgid "Status"
 msgstr "Status"
 
@@ -387,8 +381,7 @@ msgstr "Alfabet"
 msgid "Show packages with the selected initial letter, only."
 msgstr "Visa endast paket med den markerade inledande bokstaven."
 
-#: ../help/C/synaptic.xml:454(term)
-#: ../help/C/synaptic.xml:2077(entry)
+#: ../help/C/synaptic.xml:454(term) ../help/C/synaptic.xml:2077(entry)
 #: ../help/C/synaptic.xml:2135(entry)
 msgid "Filter"
 msgstr "Filter"
@@ -409,8 +402,7 @@ msgstr "Visar endast resultatet för den valda sökningen."
 msgid "The following categories are available: <placeholder-1/>"
 msgstr "Följande kategorier finns tillgängliga: <placeholder-1/>"
 
-#: ../help/C/synaptic.xml:481(title)
-#: ../help/C/synaptic.xml:488(title)
+#: ../help/C/synaptic.xml:481(title) ../help/C/synaptic.xml:488(title)
 msgid "Package List"
 msgstr "Paketlista"
 
@@ -490,33 +482,25 @@ msgstr "Om olika versioner av samma paket finns tillgängliga kommer <applicatio
 msgid "If you want to install a package perform the following steps:"
 msgstr "Om du vill installera ett paket kan du genomföra följande steg:"
 
-#: ../help/C/synaptic.xml:830(para)
-#: ../help/C/synaptic.xml:1087(para)
-#: ../help/C/synaptic.xml:1265(para)
-#: ../help/C/synaptic.xml:1748(para)
+#: ../help/C/synaptic.xml:830(para) ../help/C/synaptic.xml:1087(para)
+#: ../help/C/synaptic.xml:1265(para) ../help/C/synaptic.xml:1748(para)
 #: ../help/C/synaptic.xml:1930(para)
 msgid "Choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Reload Package Information</guimenuitem></menuchoice> from the menu."
 msgstr "Välj <menuchoice><guimenu>Redigera</guimenu><guimenuitem>Läs om paketinformation</guimenuitem></menuchoice> från menyn."
 
-#: ../help/C/synaptic.xml:837(para)
-#: ../help/C/synaptic.xml:1094(para)
-#: ../help/C/synaptic.xml:1271(para)
-#: ../help/C/synaptic.xml:1755(para)
+#: ../help/C/synaptic.xml:837(para) ../help/C/synaptic.xml:1094(para)
+#: ../help/C/synaptic.xml:1271(para) ../help/C/synaptic.xml:1755(para)
 #: ../help/C/synaptic.xml:1936(para)
 msgid "Click on <guibutton>Reload</guibutton> in the toolbar."
 msgstr "Klicka på <guibutton>Läs om</guibutton> i verktygsraden."
 
-#: ../help/C/synaptic.xml:842(para)
-#: ../help/C/synaptic.xml:1099(para)
-#: ../help/C/synaptic.xml:1276(para)
-#: ../help/C/synaptic.xml:1760(para)
+#: ../help/C/synaptic.xml:842(para) ../help/C/synaptic.xml:1099(para)
+#: ../help/C/synaptic.xml:1276(para) ../help/C/synaptic.xml:1760(para)
 msgid "Press the key combination <keycombo><keycap>Ctrl</keycap><keycap>R</keycap></keycombo>."
 msgstr "Tryck tangentkombinationen <keycombo><keycap>Ctrl</keycap><keycap>R</keycap></keycombo>."
 
-#: ../help/C/synaptic.xml:825(para)
-#: ../help/C/synaptic.xml:1082(para)
-#: ../help/C/synaptic.xml:1260(para)
-#: ../help/C/synaptic.xml:1743(para)
+#: ../help/C/synaptic.xml:825(para) ../help/C/synaptic.xml:1082(para)
+#: ../help/C/synaptic.xml:1260(para) ../help/C/synaptic.xml:1743(para)
 msgid "Reload the package information to be aware of the latest versions available: <placeholder-1/>"
 msgstr "Läs om paketinformationen för att försäkra dig om att de senaste versionerna är tillgängliga: <placeholder-1/>"
 
@@ -548,32 +532,23 @@ msgstr "Markera paketet för installation: <placeholder-1/>"
 msgid "If the installation of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes click on the button <guibutton>Mark </guibutton>."
 msgstr "Du kommer att bli frågad om att bekräfta om installationen av paketen kräver ytterligare ändringar. Klicka på knappen <guibutton>Markera </guibutton> för att även markera de ytterligare ändringarna."
 
-#: ../help/C/synaptic.xml:903(para)
-#: ../help/C/synaptic.xml:1031(para)
-#: ../help/C/synaptic.xml:1161(para)
-#: ../help/C/synaptic.xml:1324(para)
-#: ../help/C/synaptic.xml:1481(para)
-#: ../help/C/synaptic.xml:1791(para)
+#: ../help/C/synaptic.xml:903(para) ../help/C/synaptic.xml:1031(para)
+#: ../help/C/synaptic.xml:1161(para) ../help/C/synaptic.xml:1324(para)
+#: ../help/C/synaptic.xml:1481(para) ../help/C/synaptic.xml:1791(para)
 #: ../help/C/synaptic.xml:1863(para)
 msgid "Click on <guibutton>Apply</guibutton> in the toolbar."
 msgstr "Klicka på <guibutton>Verkställ</guibutton> i verktygsraden."
 
-#: ../help/C/synaptic.xml:908(para)
-#: ../help/C/synaptic.xml:1036(para)
-#: ../help/C/synaptic.xml:1166(para)
-#: ../help/C/synaptic.xml:1329(para)
-#: ../help/C/synaptic.xml:1486(para)
-#: ../help/C/synaptic.xml:1796(para)
+#: ../help/C/synaptic.xml:908(para) ../help/C/synaptic.xml:1036(para)
+#: ../help/C/synaptic.xml:1166(para) ../help/C/synaptic.xml:1329(para)
+#: ../help/C/synaptic.xml:1486(para) ../help/C/synaptic.xml:1796(para)
 #: ../help/C/synaptic.xml:1868(para)
 msgid "Choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Apply Marked Changes</guimenuitem></menuchoice> from the menu."
 msgstr "Välj <menuchoice><guimenu>Redigera</guimenu><guimenuitem>Verkställ markerade ändringar</guimenuitem></menuchoice> från menyn."
 
-#: ../help/C/synaptic.xml:915(para)
-#: ../help/C/synaptic.xml:1043(para)
-#: ../help/C/synaptic.xml:1172(para)
-#: ../help/C/synaptic.xml:1336(para)
-#: ../help/C/synaptic.xml:1492(para)
-#: ../help/C/synaptic.xml:1803(para)
+#: ../help/C/synaptic.xml:915(para) ../help/C/synaptic.xml:1043(para)
+#: ../help/C/synaptic.xml:1172(para) ../help/C/synaptic.xml:1336(para)
+#: ../help/C/synaptic.xml:1492(para) ../help/C/synaptic.xml:1803(para)
 msgid "Press the key combination <keycombo><keycap>Ctrl</keycap><keycap>P</keycap></keycombo>."
 msgstr "Tryck tangentkombinationen <keycombo><keycap>Ctrl</keycap><keycap>P</keycap></keycombo>."
 
@@ -585,22 +560,16 @@ msgstr "Verkställ de markerade ändringarna för att installera paketet: <place
 msgid "You will be asked for confirmation. Check the summarized changes that will be applied. To continue with the actual installation confirm the changes click on <guibutton>Apply</guibutton>."
 msgstr "Du kommer att bli frågad om att bekräfta. Kontrollera de sammanfattade ändringarna som kommer att verkställas. Klicka på <guibutton>Verkställ</guibutton> för att bekräfta och fortsätta med installationen."
 
-#: ../help/C/synaptic.xml:930(para)
-#: ../help/C/synaptic.xml:1058(para)
-#: ../help/C/synaptic.xml:1186(para)
-#: ../help/C/synaptic.xml:1351(para)
-#: ../help/C/synaptic.xml:1503(para)
-#: ../help/C/synaptic.xml:1818(para)
+#: ../help/C/synaptic.xml:930(para) ../help/C/synaptic.xml:1058(para)
+#: ../help/C/synaptic.xml:1186(para) ../help/C/synaptic.xml:1351(para)
+#: ../help/C/synaptic.xml:1503(para) ../help/C/synaptic.xml:1818(para)
 #: ../help/C/synaptic.xml:1890(para)
 msgid "During the processing of the changes you will see a progressbar. Wait until the changes have been applied. This can take some time depending on the number of changes. Afterwards you will be returned to the main window."
 msgstr "Under behandlingen av ändringarna kommer du att se en förloppsmätare. Vänta tills ändringarna har verkställts. Detta kan ta lite tid beroende på antalet ändringar. Efteråt kommer du att återvända till huvudfönstret."
 
-#: ../help/C/synaptic.xml:936(para)
-#: ../help/C/synaptic.xml:1064(para)
-#: ../help/C/synaptic.xml:1192(para)
-#: ../help/C/synaptic.xml:1357(para)
-#: ../help/C/synaptic.xml:1509(para)
-#: ../help/C/synaptic.xml:1824(para)
+#: ../help/C/synaptic.xml:936(para) ../help/C/synaptic.xml:1064(para)
+#: ../help/C/synaptic.xml:1192(para) ../help/C/synaptic.xml:1357(para)
+#: ../help/C/synaptic.xml:1509(para) ../help/C/synaptic.xml:1824(para)
 #: ../help/C/synaptic.xml:1896(para)
 msgid "The progressbar is not available on Debian system. Instead you will see a detailed terminal output."
 msgstr "Förloppsmätaren finns inte tillgänglig på Debian-system. Istället kommer du att se en detaljerad utskrift på en terminal."
@@ -712,8 +681,7 @@ msgstr "Om uppgraderingen av paketen kräver ytterligare ändringar kommer du at
 msgid "Apply the marked changes to actually upgrade the package:"
 msgstr "Verkställ de markerade ändringarna för att uppgradera paketet:"
 
-#: ../help/C/synaptic.xml:1180(para)
-#: ../help/C/synaptic.xml:1345(para)
+#: ../help/C/synaptic.xml:1180(para) ../help/C/synaptic.xml:1345(para)
 msgid "You are asked for confirmation. Check the summarized changes that will be applied. To continue with the actual upgrade confirm the changes click on <guibutton>Apply</guibutton>."
 msgstr "Du kommer att bli frågad att bekräfta. Kontrollera de sammanfattade ändringarna som kommer att verkställas. För att fortsätta med uppgraderingen, bekräfta ändringarna genom att klicka på <guibutton>Verkställ</guibutton>."
 
@@ -905,8 +873,7 @@ msgstr "Ändringsloggen kan endast visas för ett Debian-paket."
 msgid "To view the changelog of a native Debian package perform the following steps:"
 msgstr "För att visa ändringsloggen för ett Debian-paket, genomför följande steg:"
 
-#: ../help/C/synaptic.xml:1677(para)
-#: ../help/C/synaptic.xml:1769(para)
+#: ../help/C/synaptic.xml:1677(para) ../help/C/synaptic.xml:1769(para)
 msgid "Select the package in the <xref linkend=\"synaptic-win-list\"/>."
 msgstr "Markera paketet i <xref linkend=\"synaptic-win-list\"/>."
 
@@ -1062,8 +1029,7 @@ msgstr "Syntax för en APT-rad, t.ex. <emphasis>deb http://ftp.se.debian.org sar
 msgid "Element"
 msgstr "Element"
 
-#: ../help/C/synaptic.xml:2004(entry)
-#: ../help/C/synaptic.xml:2009(emphasis)
+#: ../help/C/synaptic.xml:2004(entry) ../help/C/synaptic.xml:2009(emphasis)
 msgid "deb"
 msgstr "deb"
 
@@ -1103,8 +1069,7 @@ msgstr "Det andra elementet är platsen för förrådet. Förrådet kan kommas �
 msgid "sarge"
 msgstr "sarge"
 
-#: ../help/C/synaptic.xml:2033(ulink)
-#: ../help/C/synaptic.xml:2047(ulink)
+#: ../help/C/synaptic.xml:2033(ulink) ../help/C/synaptic.xml:2047(ulink)
 msgid "Debian Developer's Reference"
 msgstr "Referens för Debian-utvecklare"
 
@@ -1112,8 +1077,7 @@ msgstr "Referens för Debian-utvecklare"
 msgid "The third element describes the distribution for which the packages are made for, see the <placeholder-1/> for more details on distributions of Debian."
 msgstr "Det tredje elementet beskriver utgåvan för vilka paketet är gjort för, se <placeholder-1/> för mera detaljer om Debian-utgåvor."
 
-#: ../help/C/synaptic.xml:2038(entry)
-#: ../help/C/synaptic.xml:2044(emphasis)
+#: ../help/C/synaptic.xml:2038(entry) ../help/C/synaptic.xml:2044(emphasis)
 msgid "main"
 msgstr "main"
 
@@ -1165,8 +1129,7 @@ msgstr "Markerade ändringar"
 msgid "Display all packages that are marked for a status change."
 msgstr "Visa alla paket som är markerade för en statusändring."
 
-#: ../help/C/synaptic.xml:2099(entry)
-#: ../help/C/synaptic.xml:2189(entry)
+#: ../help/C/synaptic.xml:2099(entry) ../help/C/synaptic.xml:2189(entry)
 msgid "Pkg with Debconf"
 msgstr "Paket med Debconf-stöd"
 
@@ -1174,13 +1137,11 @@ msgstr "Paket med Debconf-stöd"
 msgid "Display all packages that can be configured through debconf (Debian only)."
 msgstr "Visa alla paket som kan konfigureras genom Debconf (endast Debian)."
 
-#: ../help/C/synaptic.xml:2106(entry)
-#: ../help/C/synaptic.xml:2163(entry)
+#: ../help/C/synaptic.xml:2106(entry) ../help/C/synaptic.xml:2163(entry)
 msgid "Broken"
 msgstr "Trasigt"
 
-#: ../help/C/synaptic.xml:2107(entry)
-#: ../help/C/synaptic.xml:2164(entry)
+#: ../help/C/synaptic.xml:2107(entry) ../help/C/synaptic.xml:2164(entry)
 msgid "Display only packages with broken dependencies."
 msgstr "Visa endast paket med trasiga beroenden."
 
@@ -1404,18 +1365,12 @@ msgstr "Lista på alla globala genvägar i <application>pakethanteraren Synaptic
 msgid "Reload the list of known packages"
 msgstr "Läs om listan över kända paket"
 
-#: ../help/C/synaptic.xml:2617(keycap)
-#: ../help/C/synaptic.xml:2625(keycap)
-#: ../help/C/synaptic.xml:2633(keycap)
-#: ../help/C/synaptic.xml:2641(keycap)
-#: ../help/C/synaptic.xml:2649(keycap)
-#: ../help/C/synaptic.xml:2673(keycap)
-#: ../help/C/synaptic.xml:2681(keycap)
-#: ../help/C/synaptic.xml:2689(keycap)
-#: ../help/C/synaptic.xml:2698(keycap)
-#: ../help/C/synaptic.xml:2707(keycap)
-#: ../help/C/synaptic.xml:2716(keycap)
-#: ../help/C/synaptic.xml:2724(keycap)
+#: ../help/C/synaptic.xml:2617(keycap) ../help/C/synaptic.xml:2625(keycap)
+#: ../help/C/synaptic.xml:2633(keycap) ../help/C/synaptic.xml:2641(keycap)
+#: ../help/C/synaptic.xml:2649(keycap) ../help/C/synaptic.xml:2673(keycap)
+#: ../help/C/synaptic.xml:2681(keycap) ../help/C/synaptic.xml:2689(keycap)
+#: ../help/C/synaptic.xml:2698(keycap) ../help/C/synaptic.xml:2707(keycap)
+#: ../help/C/synaptic.xml:2716(keycap) ../help/C/synaptic.xml:2724(keycap)
 msgid "Ctrl"
 msgstr "Ctrl"
 
@@ -1459,8 +1414,7 @@ msgstr "U"
 msgid "Mark the selected package(s) for removal"
 msgstr "Markera de valda paketen för borttagning"
 
-#: ../help/C/synaptic.xml:2657(keycap)
-#: ../help/C/synaptic.xml:2665(keycap)
+#: ../help/C/synaptic.xml:2657(keycap) ../help/C/synaptic.xml:2665(keycap)
 msgid "Delete"
 msgstr "Ta bort"
 
@@ -1468,8 +1422,7 @@ msgstr "Ta bort"
 msgid "Mark the selected package(s) for complete removal (Debian only)"
 msgstr "Markera de valda paketen för total borttagning (endast Debian)"
 
-#: ../help/C/synaptic.xml:2665(keycap)
-#: ../help/C/synaptic.xml:2707(keycap)
+#: ../help/C/synaptic.xml:2665(keycap) ../help/C/synaptic.xml:2707(keycap)
 msgid "Shift"
 msgstr "Skift"
 
@@ -1501,8 +1454,7 @@ msgstr "E"
 msgid "Undo the last status change to a package and to the therefor required dependencies"
 msgstr "Ångra den senaste statusändringen på ett paket inklusive nödvändiga beroenden"
 
-#: ../help/C/synaptic.xml:2698(keycap)
-#: ../help/C/synaptic.xml:2708(keycap)
+#: ../help/C/synaptic.xml:2698(keycap) ../help/C/synaptic.xml:2708(keycap)
 msgid "Z"
 msgstr "Z"
 
@@ -1554,4 +1506,3 @@ msgstr "Det här programmet distribueras under villkoren för GNU Public License
 #: ../help/C/synaptic.xml:0(None)
 msgid "translator-credits"
 msgstr "Daniel Nylander <po@danielnylander.se>, 2006."
-

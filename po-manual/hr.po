@@ -117,12 +117,8 @@ msgid "Introduction"
 msgstr "Uvod"
 
 #: ../help/C/synaptic.xml:81(para)
-msgid ""
-"The <application>Synaptic Package Manager</application> enables you to install software onto your computer and to manage the software, that is already installed. The software is bundled in so called <emphasis>packages</emphasis>. A single application can even exist of several packages: e.g. the <application>Mozilla Internet Suite</application> is packaged to <emphasis>mozilla-browser</emphasis>, that contains the actual "
-"browser, and <emphasis>mozilla-mail </emphasis>, that contains the mail client (this example refers to Debian GNU/Linux and can be different on your distribution)."
-msgstr ""
-"<application>Synaptic upravitelj paketima</application> omogućuje vam instalaciju i upravljanje instaliranim softverom na vašem računalu. Softver se isporučuje pomoću tzv. <emphasis>paketima</emphasis>. Jedna aplikacija može postojati u nekoliko paketa: npr. <application>Mozilla Internet Suite</application> je pakirana u <emphasis>mozilla-browser</emphasis>, koja sadrži preglednik, i <emphasis>mozilla-mail </emphasis>, koja "
-"sadrži klijent za poštu (ovaj primjer se odnosi na Debian GNU/Linux i može biti drugačija zavisno o vašoj distribuciji)."
+msgid "The <application>Synaptic Package Manager</application> enables you to install software onto your computer and to manage the software, that is already installed. The software is bundled in so called <emphasis>packages</emphasis>. A single application can even exist of several packages: e.g. the <application>Mozilla Internet Suite</application> is packaged to <emphasis>mozilla-browser</emphasis>, that contains the actual browser, and <emphasis>mozilla-mail </emphasis>, that contains the mail client (this example refers to Debian GNU/Linux and can be different on your distribution)."
+msgstr "<application>Synaptic upravitelj paketima</application> omogućuje vam instalaciju i upravljanje instaliranim softverom na vašem računalu. Softver se isporučuje pomoću tzv. <emphasis>paketima</emphasis>. Jedna aplikacija može postojati u nekoliko paketa: npr. <application>Mozilla Internet Suite</application> je pakirana u <emphasis>mozilla-browser</emphasis>, koja sadrži preglednik, i <emphasis>mozilla-mail </emphasis>, koja sadrži klijent za poštu (ovaj primjer se odnosi na Debian GNU/Linux i može biti drugačija zavisno o vašoj distribuciji)."
 
 #: ../help/C/synaptic.xml:89(para)
 msgid "Nearly all applications reuse the functionality of other applications or libraries (libraries only provide functions to other libraries or applications and are no stand alone applications) to avoid doubled efforts. So the most packages depend on other packages. The <application>Synaptic Package Manager</application> resolves the <emphasis> dependencies</emphasis> for you automatically."
@@ -248,7 +244,8 @@ msgstr "<application>Synaptic upravitelj paketima</application> komponente prozo
 msgid "Component"
 msgstr "Komponenta"
 
-#: ../help/C/synaptic.xml:258(entry) ../help/C/synaptic.xml:1997(entry) ../help/C/synaptic.xml:2080(entry) ../help/C/synaptic.xml:2138(entry)
+#: ../help/C/synaptic.xml:258(entry) ../help/C/synaptic.xml:1997(entry)
+#: ../help/C/synaptic.xml:2080(entry) ../help/C/synaptic.xml:2138(entry)
 msgid "Description"
 msgstr "Opis"
 
@@ -388,7 +385,8 @@ msgstr "Abeceda"
 msgid "Show packages with the selected initial letter, only."
 msgstr "Prikazuju se samo paketi s odabranim prvim slovom."
 
-#: ../help/C/synaptic.xml:454(term) ../help/C/synaptic.xml:2077(entry) ../help/C/synaptic.xml:2135(entry)
+#: ../help/C/synaptic.xml:454(term) ../help/C/synaptic.xml:2077(entry)
+#: ../help/C/synaptic.xml:2135(entry)
 msgid "Filter"
 msgstr "Prilagođeni filtri"
 
@@ -461,14 +459,8 @@ msgid "Tabs in the properties dialog"
 msgstr "Kartice u dijalogu svojstva"
 
 #: ../help/C/synaptic.xml:565(para)
-msgid ""
-"The notebook provides the following tabs: <table frame=\"topbot\" id=\"table-synaptic-propertiestabs\"><placeholder-1/><tgroup cols=\"2\" colsep=\"0\" rowsep=\"0\"><colspec colname=\"COLSPEC0\" colwidth=\"30*\"/><colspec colname=\"COLSPEC1\" colwidth=\"70*\"/><thead><row rowsep=\"1\"><entry valign=\"top\" align=\"left\"> Tab </entry><entry valign=\"top\" align=\"left\"> Description </entry></row></thead><tbody><row><entry "
-"valign=\"top\"> Common </entry><entry valign=\"top\"> Shows basic information of the package: name, short description, maintainer, status, priority, tags <emphasis>(if supported)</emphasis> and version. </entry></row><row><entry valign=\"top\"> Description </entry><entry valign=\"top\"> Shows a long description of the package. </entry></row><row><entry valign=\"top\"> Dependencies </entry><entry valign=\"top\"> Lists required, "
-"depending, provided, suggested and recommended packages. </entry></row></tbody></tgroup></table>"
-msgstr ""
-"Dijalog svojstva paketa omogućuje sljedeće kartice: <table frame=\"topbot\" id=\"table-synaptic-propertiestabs\"><placeholder-1/><tgroup cols=\"2\" colsep=\"0\" rowsep=\"0\"><colspec colname=\"COLSPEC0\" colwidth=\"30*\"/><colspec colname=\"COLSPEC1\" colwidth=\"70*\"/><thead><row rowsep=\"1\"><entry valign=\"top\" align=\"left\"> Kartica </entry><entry valign=\"top\" align=\"left\"> Opis </entry></row></"
-"thead><tbody><row><entry valign=\"top\"> Informacije </entry><entry valign=\"top\"> Prikazuje osnovne informacije paketa: naziv, stanje, održavatelja, prioritet, izvor, oznake <emphasis>(ako su podržane)</emphasis> i inačice. </entry></row><row><entry valign=\"top\"> Opis </entry><entry valign=\"top\"> Prikazuje opširniji opis paketa, zapis promjena i sliku aplikacije. </entry></row><row><entry valign=\"top\"> Zavisnosti </"
-"entry><entry valign=\"top\"> Prikazuje popis potrebnih, zavisnih, omogućenih, predloženih i preporučenih paketa. </entry></row></tbody></tgroup></table>"
+msgid "The notebook provides the following tabs: <table frame=\"topbot\" id=\"table-synaptic-propertiestabs\"><placeholder-1/><tgroup cols=\"2\" colsep=\"0\" rowsep=\"0\"><colspec colname=\"COLSPEC0\" colwidth=\"30*\"/><colspec colname=\"COLSPEC1\" colwidth=\"70*\"/><thead><row rowsep=\"1\"><entry valign=\"top\" align=\"left\"> Tab </entry><entry valign=\"top\" align=\"left\"> Description </entry></row></thead><tbody><row><entry valign=\"top\"> Common </entry><entry valign=\"top\"> Shows basic information of the package: name, short description, maintainer, status, priority, tags <emphasis>(if supported)</emphasis> and version. </entry></row><row><entry valign=\"top\"> Description </entry><entry valign=\"top\"> Shows a long description of the package. </entry></row><row><entry valign=\"top\"> Dependencies </entry><entry valign=\"top\"> Lists required, depending, provided, suggested and recommended packages. </entry></row></tbody></tgroup></table>"
+msgstr "Dijalog svojstva paketa omogućuje sljedeće kartice: <table frame=\"topbot\" id=\"table-synaptic-propertiestabs\"><placeholder-1/><tgroup cols=\"2\" colsep=\"0\" rowsep=\"0\"><colspec colname=\"COLSPEC0\" colwidth=\"30*\"/><colspec colname=\"COLSPEC1\" colwidth=\"70*\"/><thead><row rowsep=\"1\"><entry valign=\"top\" align=\"left\"> Kartica </entry><entry valign=\"top\" align=\"left\"> Opis </entry></row></thead><tbody><row><entry valign=\"top\"> Informacije </entry><entry valign=\"top\"> Prikazuje osnovne informacije paketa: naziv, stanje, održavatelja, prioritet, izvor, oznake <emphasis>(ako su podržane)</emphasis> i inačice. </entry></row><row><entry valign=\"top\"> Opis </entry><entry valign=\"top\"> Prikazuje opširniji opis paketa, zapis promjena i sliku aplikacije. </entry></row><row><entry valign=\"top\"> Zavisnosti </entry><entry valign=\"top\"> Prikazuje popis potrebnih, zavisnih, omogućenih, predloženih i preporučenih paketa. </entry></row></tbody></tgroup></table>"
 
 #: ../help/C/synaptic.xml:792(title)
 msgid "Managing Packages"
@@ -494,19 +486,25 @@ msgstr "Ako je dostupna drugačija inačica istog paketa <application>Synaptic u
 msgid "If you want to install a package perform the following steps:"
 msgstr "Ako želite instalirati paket obavite sljedeće korake:"
 
-#: ../help/C/synaptic.xml:830(para) ../help/C/synaptic.xml:1087(para) ../help/C/synaptic.xml:1265(para) ../help/C/synaptic.xml:1748(para) ../help/C/synaptic.xml:1930(para)
+#: ../help/C/synaptic.xml:830(para) ../help/C/synaptic.xml:1087(para)
+#: ../help/C/synaptic.xml:1265(para) ../help/C/synaptic.xml:1748(para)
+#: ../help/C/synaptic.xml:1930(para)
 msgid "Choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Reload Package Information</guimenuitem></menuchoice> from the menu."
 msgstr "Odaberite iz glavnog izbornika <menuchoice><guimenu>Uredi</guimenu><guimenuitem>Osvježi informacije o paketima</guimenuitem></menuchoice>."
 
-#: ../help/C/synaptic.xml:837(para) ../help/C/synaptic.xml:1094(para) ../help/C/synaptic.xml:1271(para) ../help/C/synaptic.xml:1755(para) ../help/C/synaptic.xml:1936(para)
+#: ../help/C/synaptic.xml:837(para) ../help/C/synaptic.xml:1094(para)
+#: ../help/C/synaptic.xml:1271(para) ../help/C/synaptic.xml:1755(para)
+#: ../help/C/synaptic.xml:1936(para)
 msgid "Click on <guibutton>Reload</guibutton> in the toolbar."
 msgstr "Kliknite u alatnoj traci na <guibutton>Osvježi</guibutton>."
 
-#: ../help/C/synaptic.xml:842(para) ../help/C/synaptic.xml:1099(para) ../help/C/synaptic.xml:1276(para) ../help/C/synaptic.xml:1760(para)
+#: ../help/C/synaptic.xml:842(para) ../help/C/synaptic.xml:1099(para)
+#: ../help/C/synaptic.xml:1276(para) ../help/C/synaptic.xml:1760(para)
 msgid "Press the key combination <keycombo><keycap>Ctrl</keycap><keycap>R</keycap></keycombo>."
 msgstr "Pritisnite kombinaciju tipki <keycombo><keycap>Ctrl</keycap><keycap>R</keycap></keycombo>."
 
-#: ../help/C/synaptic.xml:825(para) ../help/C/synaptic.xml:1082(para) ../help/C/synaptic.xml:1260(para) ../help/C/synaptic.xml:1743(para)
+#: ../help/C/synaptic.xml:825(para) ../help/C/synaptic.xml:1082(para)
+#: ../help/C/synaptic.xml:1260(para) ../help/C/synaptic.xml:1743(para)
 msgid "Reload the package information to be aware of the latest versions available: <placeholder-1/>"
 msgstr "Učitajte informacije paketa  kako bi bila dostupna najnovija inačica: <placeholder-1/>"
 
@@ -538,15 +536,23 @@ msgstr "Odaberite paket za instalaciju: <placeholder-1/>"
 msgid "If the installation of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes click on the button <guibutton>Mark </guibutton>."
 msgstr "Ako instalacija paketa zahtijeva dodatne promjene, biti ćete upitani za potvrdu. Kako bi isto odabrali dodatne promjene kliknite na tipku <guibutton>Odaberi </guibutton>."
 
-#: ../help/C/synaptic.xml:903(para) ../help/C/synaptic.xml:1031(para) ../help/C/synaptic.xml:1161(para) ../help/C/synaptic.xml:1324(para) ../help/C/synaptic.xml:1481(para) ../help/C/synaptic.xml:1791(para) ../help/C/synaptic.xml:1863(para)
+#: ../help/C/synaptic.xml:903(para) ../help/C/synaptic.xml:1031(para)
+#: ../help/C/synaptic.xml:1161(para) ../help/C/synaptic.xml:1324(para)
+#: ../help/C/synaptic.xml:1481(para) ../help/C/synaptic.xml:1791(para)
+#: ../help/C/synaptic.xml:1863(para)
 msgid "Click on <guibutton>Apply</guibutton> in the toolbar."
 msgstr "Kliknite u alatnoj traci na <guibutton>Primijeni</guibutton>."
 
-#: ../help/C/synaptic.xml:908(para) ../help/C/synaptic.xml:1036(para) ../help/C/synaptic.xml:1166(para) ../help/C/synaptic.xml:1329(para) ../help/C/synaptic.xml:1486(para) ../help/C/synaptic.xml:1796(para) ../help/C/synaptic.xml:1868(para)
+#: ../help/C/synaptic.xml:908(para) ../help/C/synaptic.xml:1036(para)
+#: ../help/C/synaptic.xml:1166(para) ../help/C/synaptic.xml:1329(para)
+#: ../help/C/synaptic.xml:1486(para) ../help/C/synaptic.xml:1796(para)
+#: ../help/C/synaptic.xml:1868(para)
 msgid "Choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Apply Marked Changes</guimenuitem></menuchoice> from the menu."
 msgstr "Odaberite iz glavnog izbornika <menuchoice><guimenu>Uredi</guimenu><guimenuitem>Primijeni odabrane promjene</guimenuitem></menuchoice>."
 
-#: ../help/C/synaptic.xml:915(para) ../help/C/synaptic.xml:1043(para) ../help/C/synaptic.xml:1172(para) ../help/C/synaptic.xml:1336(para) ../help/C/synaptic.xml:1492(para) ../help/C/synaptic.xml:1803(para)
+#: ../help/C/synaptic.xml:915(para) ../help/C/synaptic.xml:1043(para)
+#: ../help/C/synaptic.xml:1172(para) ../help/C/synaptic.xml:1336(para)
+#: ../help/C/synaptic.xml:1492(para) ../help/C/synaptic.xml:1803(para)
 msgid "Press the key combination <keycombo><keycap>Ctrl</keycap><keycap>P</keycap></keycombo>."
 msgstr "Pritisnite kombinaciju tipki <keycombo><keycap>Ctrl</keycap><keycap>P</keycap></keycombo>."
 
@@ -558,11 +564,17 @@ msgstr "Primijenite odabrane promjene za instalaciju paketa: <placeholder-1/>"
 msgid "You will be asked for confirmation. Check the summarized changes that will be applied. To continue with the actual installation confirm the changes click on <guibutton>Apply</guibutton>."
 msgstr "Biti ćete upitani za potvrdu. Provjerite sažetak promjena koji će se primijeniti. Za nastavak trenutne instalacije potvrdite promjene klikom na <guibutton>Primijeni</guibutton>."
 
-#: ../help/C/synaptic.xml:930(para) ../help/C/synaptic.xml:1058(para) ../help/C/synaptic.xml:1186(para) ../help/C/synaptic.xml:1351(para) ../help/C/synaptic.xml:1503(para) ../help/C/synaptic.xml:1818(para) ../help/C/synaptic.xml:1890(para)
+#: ../help/C/synaptic.xml:930(para) ../help/C/synaptic.xml:1058(para)
+#: ../help/C/synaptic.xml:1186(para) ../help/C/synaptic.xml:1351(para)
+#: ../help/C/synaptic.xml:1503(para) ../help/C/synaptic.xml:1818(para)
+#: ../help/C/synaptic.xml:1890(para)
 msgid "During the processing of the changes you will see a progressbar. Wait until the changes have been applied. This can take some time depending on the number of changes. Afterwards you will be returned to the main window."
 msgstr "Tijekom procesa promjena vidjet ćete traku napretka. To može potrajati neko vrijeme ovisno o broju promjena.  Nakon završetka biti ćete vraćeni u glavni prozor."
 
-#: ../help/C/synaptic.xml:936(para) ../help/C/synaptic.xml:1064(para) ../help/C/synaptic.xml:1192(para) ../help/C/synaptic.xml:1357(para) ../help/C/synaptic.xml:1509(para) ../help/C/synaptic.xml:1824(para) ../help/C/synaptic.xml:1896(para)
+#: ../help/C/synaptic.xml:936(para) ../help/C/synaptic.xml:1064(para)
+#: ../help/C/synaptic.xml:1192(para) ../help/C/synaptic.xml:1357(para)
+#: ../help/C/synaptic.xml:1509(para) ../help/C/synaptic.xml:1824(para)
+#: ../help/C/synaptic.xml:1896(para)
 msgid "The progressbar is not available on Debian system. Instead you will see a detailed terminal output."
 msgstr "Traka napretka nije dostupna na Debian sustavima. Umjesto ćete vidjeti opširniji prikaz u terminalu."
 
@@ -1357,7 +1369,12 @@ msgstr "Popis svih općih prečaca u <application>Synaptic upravitelju paketima<
 msgid "Reload the list of known packages"
 msgstr "Osvježi popis poznatih paketa"
 
-#: ../help/C/synaptic.xml:2617(keycap) ../help/C/synaptic.xml:2625(keycap) ../help/C/synaptic.xml:2633(keycap) ../help/C/synaptic.xml:2641(keycap) ../help/C/synaptic.xml:2649(keycap) ../help/C/synaptic.xml:2673(keycap) ../help/C/synaptic.xml:2681(keycap) ../help/C/synaptic.xml:2689(keycap) ../help/C/synaptic.xml:2698(keycap) ../help/C/synaptic.xml:2707(keycap) ../help/C/synaptic.xml:2716(keycap) ../help/C/synaptic.xml:2724(keycap)
+#: ../help/C/synaptic.xml:2617(keycap) ../help/C/synaptic.xml:2625(keycap)
+#: ../help/C/synaptic.xml:2633(keycap) ../help/C/synaptic.xml:2641(keycap)
+#: ../help/C/synaptic.xml:2649(keycap) ../help/C/synaptic.xml:2673(keycap)
+#: ../help/C/synaptic.xml:2681(keycap) ../help/C/synaptic.xml:2689(keycap)
+#: ../help/C/synaptic.xml:2698(keycap) ../help/C/synaptic.xml:2707(keycap)
+#: ../help/C/synaptic.xml:2716(keycap) ../help/C/synaptic.xml:2724(keycap)
 msgid "Ctrl"
 msgstr "Ctrl"
 
@@ -1478,12 +1495,8 @@ msgid "About <application>Synaptic Package Manager</application>"
 msgstr "O <application>Synaptic upravitelju paketima</application>"
 
 #: ../help/C/synaptic.xml:2743(para)
-msgid ""
-"<application>Synaptic Package Manager</application> was originally written by Alfredo K. Kojima (<email>kojima@windowmaker.org</email>) and is now maintained by Michael Vogt (<email>mvo@debian.org</email>) and Gustavo Niemeyer (<email>niemeyer@conectiva.com</email>). To get more information about <application>Synaptic Package Manager</application>, please visit the <ulink url=\"https://github.com/mvo5/synaptic/wiki\" type=\"http"
-"\">Synaptic Web Page</ulink>."
-msgstr ""
-"Izvorni autor <application>Synaptic upravitelja paketima</application> je Alfredo K. Kojima (<email>kojima@windowmaker.org</email>) a sada ga održava Michael Vogt (<email>mvo@debian.org</email>) i Gustavo Niemeyer (<email>niemeyer@conectiva.com</email>). Kako bi dobili više informacija o <application>Synaptic upravitelju paketima</application>, posjetite <ulink url=\"https://github.com/mvo5/synaptic/wiki\" type=\"http\">Synaptic web "
-"stranicu</ulink>."
+msgid "<application>Synaptic Package Manager</application> was originally written by Alfredo K. Kojima (<email>kojima@windowmaker.org</email>) and is now maintained by Michael Vogt (<email>mvo@debian.org</email>) and Gustavo Niemeyer (<email>niemeyer@conectiva.com</email>). To get more information about <application>Synaptic Package Manager</application>, please visit the <ulink url=\"https://github.com/mvo5/synaptic/wiki\" type=\"http\">Synaptic Web Page</ulink>."
+msgstr "Izvorni autor <application>Synaptic upravitelja paketima</application> je Alfredo K. Kojima (<email>kojima@windowmaker.org</email>) a sada ga održava Michael Vogt (<email>mvo@debian.org</email>) i Gustavo Niemeyer (<email>niemeyer@conectiva.com</email>). Kako bi dobili više informacija o <application>Synaptic upravitelju paketima</application>, posjetite <ulink url=\"https://github.com/mvo5/synaptic/wiki\" type=\"http\">Synaptic web stranicu</ulink>."
 
 #: ../help/C/synaptic.xml:2750(para)
 msgid "To report a bug or make a suggestion regarding <application>Synaptic Package Manager</application> or this manual, use the bug report system on the <ulink url=\"https://github.com/mvo5/synaptic/wiki\" type=\"http\">Synaptic Web Site</ulink>, contact the mailing list <email>synaptic@nongnu.org</email> or join the IRC channel #synaptic on irc.freenode.org."
