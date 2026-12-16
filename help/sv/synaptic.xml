@@ -532,11 +532,11 @@
             </row>
             <row>
               <entry valign="top">sarge</entry>
-              <entry valign="top">The third element describes the distribution for which the packages are made for, see the <ulink url="https://www.debian.org/doc/manuals/developers-reference/ch04.en.html#s4.6.4">Debian Developer's Reference</ulink> for more details on distributions of Debian.</entry>
+              <entry valign="top">The third element describes the distribution for which the packages are made for, see the <ulink url="https://www.debian.org/doc/manuals/developers-reference/resources.en.html#distributions">Debian Developer's Reference</ulink> for more details on distributions of Debian.</entry>
             </row>
             <row>
               <entry valign="top">main</entry>
-              <entry valign="top">The forth element describes sections of the repository that should be included. By default official Debian repositories are separated into the sections <emphasis>main</emphasis>, <emphasis>contrib</emphasis> and <emphasis>non-free</emphasis>, see the <ulink url="https://www.debian.org/doc/manuals/developers-reference/ch04.en.html#archive-sections">Debian Developer's Reference</ulink> for more details on sections of Debian.</entry>
+              <entry valign="top">The forth element describes sections of the repository that should be included. By default official Debian repositories are separated into the sections <emphasis>main</emphasis>, <emphasis>contrib</emphasis> and <emphasis>non-free</emphasis>, see the <ulink url="https://www.debian.org/doc/manuals/developers-reference/resources.en.html#sections">Debian Developer's Reference</ulink> for more details on sections of Debian.</entry>
             </row>
           </tbody>
         </tgroup>

@@ -589,11 +589,11 @@
             </row>
             <row>
               <entry valign="top">sarge</entry>
-              <entry valign="top">El tercer elemento describe la distribución para la que los paquetes están hechos, vea la <ulink url="https://www.debian.org/doc/manuals/developers-reference/ch04.en.html#s4.6.4">Referencia del Desarrollados de Debian</ulink> para más detalles acerca de las distribuciones de Debian.</entry>
+              <entry valign="top">El tercer elemento describe la distribución para la que los paquetes están hechos, vea la <ulink url="https://www.debian.org/doc/manuals/developers-reference/resources.en.html#distributions">Referencia del Desarrollados de Debian</ulink> para más detalles acerca de las distribuciones de Debian.</entry>
             </row>
             <row>
               <entry valign="top">main</entry>
-              <entry valign="top">El cuarto elemento describe las secciona del repositorio que deberían ser incluidas. Por omisión los repositorios oficiales de Debian se separan en las secciones <emphasis>main</emphasis>, <emphasis>contrib</emphasis> y <emphasis>non-free</emphasis>, vea la <ulink url="https://www.debian.org/doc/manuals/developers-reference/ch04.en.html#archive-sections">Referencia del desarrollados de Debian</ulink> para más detalles acerca de las secciones de Debian.</entry>
+              <entry valign="top">El cuarto elemento describe las secciona del repositorio que deberían ser incluidas. Por omisión los repositorios oficiales de Debian se separan en las secciones <emphasis>main</emphasis>, <emphasis>contrib</emphasis> y <emphasis>non-free</emphasis>, vea la <ulink url="https://www.debian.org/doc/manuals/developers-reference/resources.en.html#sections">Referencia del desarrollados de Debian</ulink> para más detalles acerca de las secciones de Debian.</entry>
             </row>
           </tbody>
         </tgroup>

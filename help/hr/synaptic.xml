@@ -563,11 +563,11 @@
             </row>
             <row>
               <entry valign="top">stretch</entry>
-              <entry valign="top">Treći element opisuje distribuciju za koji je paket napravljen, pogledajte <ulink url="https://www.debian.org/doc/manuals/developers-reference/ch04.en.html#s4.6.4">Napomene Debianovih razvijatelja</ulink> za više pojedinosti o Debianovim distribucijama.</entry>
+              <entry valign="top">Treći element opisuje distribuciju za koji je paket napravljen, pogledajte <ulink url="https://www.debian.org/doc/manuals/developers-reference/resources.en.html#distributions">Napomene Debianovih razvijatelja</ulink> za više pojedinosti o Debianovim distribucijama.</entry>
             </row>
             <row>
               <entry valign="top">main</entry>
-              <entry valign="top">Četvrti element opisuje odjeljak repozitorija koji bi trebao biti uključen. Prema zadanome službeni Debianovi repozitoriji su odvojeni u odjeljke <emphasis>main</emphasis>, <emphasis>contrib</emphasis> i <emphasis>non-free</emphasis>, pogledajte <ulink url="https://www.debian.org/doc/manuals/developers-reference/ch04.en.html#archive-sections">Napomene Debianovih razvijatelja</ulink> za više pojedinosti o Debianovim odjeljcima.</entry>
+              <entry valign="top">Četvrti element opisuje odjeljak repozitorija koji bi trebao biti uključen. Prema zadanome službeni Debianovi repozitoriji su odvojeni u odjeljke <emphasis>main</emphasis>, <emphasis>contrib</emphasis> i <emphasis>non-free</emphasis>, pogledajte <ulink url="https://www.debian.org/doc/manuals/developers-reference/resources.en.html#sections">Napomene Debianovih razvijatelja</ulink> za više pojedinosti o Debianovim odjeljcima.</entry>
             </row>
           </tbody>
         </tgroup>
