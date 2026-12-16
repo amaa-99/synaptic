@@ -155,8 +155,7 @@
 	</note>
 
 	<para>
-		Možete pokrenuti <application>&app;</application> na 
-		sljedeće načine:
+		Možete pokrenuti <application>&app;</application> na sljedeće načine:
 
 	<variablelist>
 		<varlistentry>
@@ -235,8 +234,7 @@
 			<term>U naredbenom redku</term>
 			<listitem>
 				<para>
-					Za pokretanje <application>&app;
-					</application> iz naredbenog redka upišite:
+					Za pokretanje <application>&app;</application> iz naredbenog redka upišite:
 				</para>
 				<para>
 					<command>synaptic</command> 
@@ -269,8 +267,7 @@
 <sect2 id="synaptic-win-overview">
 	<title>Pogled</title>
 	<para>
-		Kada pokrenete <application>&app;</application>, 
-		sljedeći prozor se prikaže.
+		Kada pokrenete <application>&app;</application>, sljedeći prozor se prikaže.
 	</para>
 
 	<figure id="mainwindow-fig"> 

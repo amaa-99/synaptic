@@ -191,8 +191,7 @@ Paquetes Synaptic.
 	</note>
 
 	<para>
-		Puede iniciar <application>&app;</application> de las
-		siguientes maneras:
+		Puede iniciar <application>&app;</application> de las siguientes maneras:
 
 	<variablelist>
 		<varlistentry>
@@ -229,10 +228,7 @@ Paquetes Synaptic.
 			<term>Línea de comandos</term>
 			<listitem>
 				<para>
-					Para iniciar <application>&app;
-					</application> desde la línea
-					de comandos teclee lo
-					siguiente y pulse <keycap>Retorno</keycap>:
+					Para iniciar <application>&app;</application> desde la línea de comandos teclee lo siguiente y pulse <keycap>Retorno</keycap>:
 				</para>
 				<para> 
 					<command>synaptic</command> 
@@ -263,8 +259,7 @@ Paquetes Synaptic.
 <sect2 id="synaptic-win-overview">
 	<title>Vistazo general</title>
 	<para>
-		Cuando inicie <application>&app;</application>, se
-		mostrará la siguiente ventana.
+		Cuando inicie <application>&app;</application>, se mostrará la siguiente ventana.
 	</para>
 
 	<figure id="mainwindow-fig"> 

@@ -154,8 +154,7 @@
 	</note>
 
 	<para>
-		You can start <application>&app;</application> in the 
-		following ways:
+		You can start <application>&app;</application> in the following ways:
 
 	<variablelist>
 		<varlistentry>
@@ -234,9 +233,7 @@
 			<term>Command line</term>
 			<listitem>
 				<para>
-					To start <application>&app;
-					</application>from a command line type the 
-					following , then press <keycap>Return</keycap>:
+					To start <application>&app;</application> from a command line type the following, then press <keycap>Return</keycap>:
 				</para>
 				<para> 
 					<command>synaptic</command> 
@@ -266,8 +263,7 @@
 <sect2 id="synaptic-win-overview">
 	<title>Overview</title>
 	<para>
-		When you start <application>&app;</application>, the 
-		following window is displayed.
+		When you start <application>&app;</application>, the following window is displayed.
 	</para>
 
 	<figure id="mainwindow-fig"> 
