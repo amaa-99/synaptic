@@ -192,8 +192,8 @@ msgid "Command line"
 msgstr "Liña de ordes"
 
 #: ../help/C/synaptic.xml:191(para)
-msgid "To start <application>Synaptic Package Manager</application>from a command line type the following , then press <keycap>Return</keycap>:"
-msgstr "Para iniciar o <application>Xestor de paquetes Synaptic</application> desde unha liña de ordes escriba o seguinte e prema <keycap>Intro</keycap>:"
+msgid "To start <application>Synaptic Package Manager</application>from a command line type <command>synaptic</command>, then press <keycap>Return</keycap>."
+msgstr "Para iniciar o <application>Xestor de paquetes Synaptic</application> desde unha liña de ordes escriba <command>synaptic</command> e prema <keycap>Intro</keycap>."
 
 #: ../help/C/synaptic.xml:197(command)
 msgid "synaptic"

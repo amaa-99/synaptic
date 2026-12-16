@@ -192,8 +192,8 @@ msgid "Command line"
 msgstr "Linie de comandă"
 
 #: ../help/C/synaptic.xml:191(para)
-msgid "To start <application>Synaptic Package Manager</application>from a command line type the following , then press <keycap>Return</keycap>:"
-msgstr "Pentru a porni <application>Administratorul de pachete Synaptic</application>din line de comandă tastați urmatoarele, apoi apăsați <keycap>Enter</keycap>:"
+msgid "To start <application>Synaptic Package Manager</application>from a command line type <command>synaptic</command>, then press <keycap>Return</keycap>."
+msgstr "Pentru a porni <application>Administratorul de pachete Synaptic</application>din line de comandă tastați <command>synaptic</command>, apoi apăsați <keycap>Enter</keycap>."
 
 #: ../help/C/synaptic.xml:197(command)
 msgid "synaptic"

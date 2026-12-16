@@ -64,14 +64,36 @@
       <para>You need root rights to install or remove software packages on your computer.</para>
     </note>
     <para>You can start &app; in the following ways: 
-      <variablelist>
-        <varlistentry><term><guimenu>Cinnamon</guimenu> menu</term><listitem><para>Choose <menuchoice><guisubmenu>Administration</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</para></listitem></varlistentry>
-        <varlistentry><term><guimenu>GNOME 3</guimenu> select Activities</term><listitem><para>Choose <menuchoice><guisubmenu>Show Applications</guisubmenu><guisubmenu>All</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</para></listitem></varlistentry>
-        <varlistentry><term><guimenu>GNOME 2</guimenu> Applications menu</term><listitem><para>Choose <menuchoice><guisubmenu>System Tools</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</para></listitem></varlistentry>
-        <varlistentry><term><guimenu>KDE menu</guimenu></term><listitem><para>Choose <menuchoice><guisubmenu>Settings</guisubmenu><guisubmenu>Extra</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</para></listitem></varlistentry>
-        <varlistentry><term><guimenu>Mate</guimenu> Applications menu</term><listitem><para>Choose <menuchoice><guisubmenu>System Tools</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</para></listitem></varlistentry>
-        <varlistentry><term>Command line</term><listitem><para>To start &app; from a command line type the following, then press <keycap>Return</keycap>:</para><para><command>synaptic</command></para></listitem></varlistentry>
-      </variablelist>
+      <informaltable tabstyle="launch">
+        <tgroup cols="2" colsep="0" rowsep="0">
+          <tbody>
+            <row>
+              <entry valign="top"><phrase role="launch-distro">Cinnamon</phrase></entry>
+              <entry valign="top"><phrase>In the <guimenu>Applications</guimenu> menu choose <menuchoice><guisubmenu>Administration</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</phrase></entry>
+            </row>
+            <row>
+              <entry valign="top"><phrase role="launch-distro">GNOME 2</phrase></entry>
+              <entry valign="top"><phrase>In the <guimenu>Applications</guimenu> menu choose <menuchoice><guisubmenu>System Tools</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</phrase></entry>
+            </row>
+            <row>
+              <entry valign="top"><phrase role="launch-distro">GNOME 3</phrase></entry>
+              <entry valign="top"><phrase>In the <guimenu>Activities</guimenu> choose <menuchoice><guisubmenu>Show Applications</guisubmenu><guisubmenu>All</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</phrase></entry>
+            </row>
+            <row>
+              <entry valign="top"><phrase role="launch-distro">KDE</phrase></entry>
+              <entry valign="top"><phrase>In the <guimenu>Application Launcher</guimenu> choose <menuchoice><guisubmenu>Settings</guisubmenu><guisubmenu>Extra</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</phrase></entry>
+            </row>
+            <row>
+              <entry valign="top"><phrase role="launch-distro">Mate</phrase></entry>
+              <entry valign="top"><phrase>In the <guimenu>Applications</guimenu> menu choose <menuchoice><guisubmenu>System Tools</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</phrase></entry>
+            </row>
+            <row>
+              <entry valign="top"><phrase role="launch-distro">Command line</phrase></entry>
+              <entry valign="top"><phrase>To start &app; from a command line type <command>synaptic</command>, then press <keycap>Return</keycap>.</phrase></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
     </para>
     <caution>
       <para>You can render your system unusable.</para>
