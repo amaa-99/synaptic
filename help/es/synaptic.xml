@@ -7,11 +7,12 @@
 <!ENTITY manrevision "0.1">
 <!ENTITY date "Octubre de 2003">
 ]>
-<!-- =============Document Header ============================= -->
+
+<!-- please do not change the id; for translations, change lang to the appropriate code -->
 <article id="index" lang="es">
-<!-- please do not change the id; for translations, change lang to -->
-<!-- appropriate code -->
+
 <articleinfo> 
+
 <title>Manual del &app; V&manrevision;</title>       
 
 <copyright> 
@@ -19,24 +20,19 @@
   <holder>Sebastian Heinlein</holder> 
 </copyright>
 
-  <!-- translators: uncomment this: -->
-
 <copyright>
   <year>2004</year>
   <holder>Francisco Javier F. Serrador (Traducción al español)</holder>
 </copyright>
 
-
 <authorgroup> 
   <author> 
-    <firstname>Sebastian</firstname> 
-    <surname>Heinlein</surname> 
+    <firstname>Sebastian</firstname> <surname>Heinlein</surname> 
   </author>
 </authorgroup>
 
 <releaseinfo>
-  Este manual describe la versión &appversion; del Gestor de
-Paquetes Synaptic.
+  Este manual describe la versión &appversion; del Gestor de Paquetes Synaptic.
 </releaseinfo> 
 
 <legalnotice>
@@ -1121,17 +1117,6 @@ Paquetes Synaptic.
       </para>
     </note>
   </para>
-  <!-- para>
-    <note>
-      <para>
-        <emphasis>Debian only:</emphasis> To also remove packages that are only installed as dependency 
-        of the to be removed 
-        package(s) and that would be no longer needed (orphaned) afterwards, choose 
-        <menuchoice><guimenuitem>Remove Including Orphaned Dependecies</guimenuitem>
-        </menuchoice> instead of <menuchoice><guimenuitem>Remove</guimenuitem></menuchoice>.
-      </para>
-    </note>
-  </para -->
   <para>
     Para eliminar un paquete siga los siguientes pasos:
   </para>
@@ -1661,100 +1646,6 @@ adicionales pulse en el botón <guibutton>Marcar
     </para>
   </tip>
 </sect2>
-
-<!-- sect2 id="synaptic-pkg-downgrade"> 
-  <title>
-    To Downgrade Packages
-  </title> 
-
-  <caution>
-    <para>
-      This may render your package system unusable!
-    </para>
-    <para>
-      Downgrading packages is a broken feature, since apt and &app; can only handle
-      conflicts and dependency resolution of upgrades. 
-    </para>
-    <para>
-      You may need this feature in some rare circumstances, but it is not recommended to use. 
-    </para>
-  </caution>
-
-  <para>
-    To downgrade a package you have to mark a specific version of the package:
-  </para>
-  <orderedlist>
-    <listitem>
-      <para>
-        Select the package that you wish to downgrade in the 
-        <xref linkend="synaptic-win-list"/>.
-      </para>
-    </listitem>
-    <listitem>
-      <para>
-        Open the Properties dialog of the package:
-
-        <itemizedlist>
-          <listitem>
-            <para>
-              Click on <guibutton>Properties</guibutton> in the toolbar.
-            </para>
-          </listitem>
-          <listitem>
-            <para>
-              Choose <menuchoice><guimenu>Package</guimenu>
-              <guimenuitem>Properties</guimenuitem></menuchoice> 
-              from the menu.
-            </para>
-          </listitem>
-          <listitem>
-            <para>
-              Press the key combination 
-              <keycombo><keycap>Ctrl</keycap><keycap>P</keycap></keycombo>.
-            </para>
-          </listitem>
-        </itemizedlist>
-      </para>
-    </listitem>
-    <listitem>
-      <para>
-        Activate the <guibutton>Expert</guibutton> tab in the properties dialog. You will
-        see a list of all available version of the package.
-      </para>
-    </listitem>
-    <listitem>
-      <para>
-        Choose the version to be installed from the list and close the Properties dialog.
-      </para>
-    </listitem>
-    <listitem>
-      <para>
-        Apply the marked changes to actually downgrade the package(s):
-
-        <itemizedlist>
-          <listitem>
-            <para>
-              Click on <guibutton>Apply Changes</guibutton> in the toolbar.
-            </para>
-          </listitem>
-          <listitem>
-            <para>
-              Choose <menuchoice><guimenu>Edit</guimenu>
-              <guimenuitem>Apply Marked Changes</guimenuitem></menuchoice> 
-              from the menu.
-            </para>
-          </listitem>
-          <listitem>
-            <para>
-              Press the key combination 
-              <keycombo><keycap>Ctrl</keycap><keycap>E</keycap></keycombo>.
-            </para>
-          </listitem>
-        </itemizedlist>
-      </para>
-    </listitem>
-  </orderedlist>
-</sect2 -->
 
 <sect2 id="synaptic-pkg-apply">
   <title>
