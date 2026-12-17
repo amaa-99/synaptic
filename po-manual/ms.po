@@ -192,16 +192,16 @@ msgid "Command line"
 msgstr "Baris perintah"
 
 #: ../help/C/synaptic.xml:191(para)
-msgid "To start <application><application>Synaptic Package Manager</application></application>from a command line type the following , then press <keycap>Return</keycap>:"
-msgstr "Untuk mulakan <application><application>Pengurus Pakej Synaptic </application></application>melalui baris perintah, taip baris perintah berikut , kemudian tekan <keycap>Return</keycap>:"
+msgid "To start <application>Synaptic Package Manager</application>from a command line type the following , then press <keycap>Return</keycap>:"
+msgstr "Untuk mulakan <application>Pengurus Pakej Synaptic </application>melalui baris perintah, taip baris perintah berikut , kemudian tekan <keycap>Return</keycap>:"
 
 #: ../help/C/synaptic.xml:197(command)
 msgid "synaptic"
 msgstr "synaptic"
 
 #: ../help/C/synaptic.xml:156(para)
-msgid "You can start <application><application>Synaptic Package Manager</application></application> in the following ways: <placeholder-1/>"
-msgstr "Anda boleh mulakan <application><application>Pengurus Pakej Synaptic </application></application> mengikut cara berikut: <placeholder-1/>"
+msgid "You can start <application>Synaptic Package Manager</application> in the following ways: <placeholder-1/>"
+msgstr "Anda boleh mulakan <application>Pengurus Pakej Synaptic </application> mengikut cara berikut: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:205(para)
 msgid "You can render your system unusable."
@@ -224,8 +224,8 @@ msgid "Overview"
 msgstr "Selayang Pandang"
 
 #: ../help/C/synaptic.xml:223(para)
-msgid "When you start <application><application>Synaptic Package Manager</application></application>, the following window is displayed."
-msgstr "Bila anda mulakan <application><application>Pengurus Pakej Synaptic</application></application>, tetingkap berikut akan dipaparkan."
+msgid "When you start <application>Synaptic Package Manager</application>, the following window is displayed."
+msgstr "Bila anda mulakan <application>Pengurus Pakej Synaptic</application>, tetingkap berikut akan dipaparkan."
 
 #: ../help/C/synaptic.xml:229(title)
 msgid "<application>Synaptic Package Manager</application> Start Up Window"

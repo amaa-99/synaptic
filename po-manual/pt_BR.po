@@ -192,7 +192,7 @@ msgid "Command line"
 msgstr "Linha de comando"
 
 #: ../help/C/synaptic.xml:191(para)
-msgid "To start <application><application>Synaptic Package Manager</application></application>from a command line type the following , then press <keycap>Return</keycap>:"
+msgid "To start <application>Synaptic Package Manager</application>from a command line type the following , then press <keycap>Return</keycap>:"
 msgstr "Para iniciar o <application>Gerenciaodr de pacotes Synaptic</application>por uma linha de comando digite o nome da aplicação, então pressione <keycap>Enter</keycap>"
 
 #: ../help/C/synaptic.xml:197(command)
@@ -200,8 +200,8 @@ msgid "synaptic"
 msgstr "synaptic"
 
 #: ../help/C/synaptic.xml:156(para)
-msgid "You can start <application><application>Synaptic Package Manager</application></application> in the following ways: <placeholder-1/>"
-msgstr "Você pode iniciar <application><application>Gerenciador de pacotes Synaptic</application></application> dos seguintes modos: <placeholder-1/>"
+msgid "You can start <application>Synaptic Package Manager</application> in the following ways: <placeholder-1/>"
+msgstr "Você pode iniciar <application>Gerenciador de pacotes Synaptic</application> dos seguintes modos: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:205(para)
 msgid "You can render your system unusable."
@@ -224,8 +224,8 @@ msgid "Overview"
 msgstr "Visão geral"
 
 #: ../help/C/synaptic.xml:223(para)
-msgid "When you start <application><application>Synaptic Package Manager</application></application>, the following window is displayed."
-msgstr "Quando você inicar o <application><application>Gerenciador de pacotes Synaptic</application></application>, a seguinte janela será exibida."
+msgid "When you start <application>Synaptic Package Manager</application>, the following window is displayed."
+msgstr "Quando você inicar o <application>Gerenciador de pacotes Synaptic</application>, a seguinte janela será exibida."
 
 #: ../help/C/synaptic.xml:229(title)
 msgid "<application>Synaptic Package Manager</application> Start Up Window"

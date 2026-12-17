@@ -193,16 +193,16 @@ msgid "Command line"
 msgstr "Линија наредби"
 
 #: ../help/C/synaptic.xml:191(para)
-msgid "To start <application><application>Synaptic Package Manager</application></application>from a command line type the following , then press <keycap>Return</keycap>:"
-msgstr "Да покренете <application><application>Синаптик управник пакета</application></application> из линије наредби упишите следеће, и притисните <keycap>унеси</keycap>:"
+msgid "To start <application>Synaptic Package Manager</application>from a command line type the following , then press <keycap>Return</keycap>:"
+msgstr "Да покренете <application>Синаптик управник пакета</application> из линије наредби упишите следеће, и притисните <keycap>унеси</keycap>:"
 
 #: ../help/C/synaptic.xml:197(command)
 msgid "synaptic"
 msgstr "synaptic"
 
 #: ../help/C/synaptic.xml:156(para)
-msgid "You can start <application><application>Synaptic Package Manager</application></application> in the following ways: <placeholder-1/>"
-msgstr "Можете да покренете <application><application>Синаптик управник пакета</application></application> на један од следећих начина: <placeholder-1/>"
+msgid "You can start <application>Synaptic Package Manager</application> in the following ways: <placeholder-1/>"
+msgstr "Можете да покренете <application>Синаптик управник пакета</application> на један од следећих начина: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:205(para)
 msgid "You can render your system unusable."
@@ -225,8 +225,8 @@ msgid "Overview"
 msgstr "Преглед"
 
 #: ../help/C/synaptic.xml:223(para)
-msgid "When you start <application><application>Synaptic Package Manager</application></application>, the following window is displayed."
-msgstr "Када покренете <application><application>Синаптик управника пакета</application></application>, бива приказан следећи прозор."
+msgid "When you start <application>Synaptic Package Manager</application>, the following window is displayed."
+msgstr "Када покренете <application>Синаптик управника пакета</application>, бива приказан следећи прозор."
 
 #: ../help/C/synaptic.xml:229(title)
 msgid "<application>Synaptic Package Manager</application> Start Up Window"

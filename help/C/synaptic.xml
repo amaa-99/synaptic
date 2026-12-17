@@ -63,14 +63,14 @@
     <note>
       <para>You need root rights to install or remove software packages on your computer.</para>
     </note>
-    <para>You can start <application>&app;</application> in the following ways: 
+    <para>You can start &app; in the following ways: 
       <variablelist>
         <varlistentry><term><guimenu>Cinnamon</guimenu> menu</term><listitem><para>Choose <menuchoice><guisubmenu>Administration</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</para></listitem></varlistentry>
         <varlistentry><term><guimenu>GNOME 3</guimenu> select Activities</term><listitem><para>Choose <menuchoice><guisubmenu>Show Applications</guisubmenu><guisubmenu>All</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</para></listitem></varlistentry>
         <varlistentry><term><guimenu>GNOME 2</guimenu> Applications menu</term><listitem><para>Choose <menuchoice><guisubmenu>System Tools</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</para></listitem></varlistentry>
         <varlistentry><term><guimenu>KDE menu</guimenu></term><listitem><para>Choose <menuchoice><guisubmenu>Settings</guisubmenu><guisubmenu>Extra</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</para></listitem></varlistentry>
         <varlistentry><term><guimenu>Mate</guimenu> Applications menu</term><listitem><para>Choose <menuchoice><guisubmenu>System Tools</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>.</para></listitem></varlistentry>
-        <varlistentry><term>Command line</term><listitem><para>To start <application>&app;</application> from a command line type the following, then press <keycap>Return</keycap>:</para><para><command>synaptic</command></para></listitem></varlistentry>
+        <varlistentry><term>Command line</term><listitem><para>To start &app; from a command line type the following, then press <keycap>Return</keycap>:</para><para><command>synaptic</command></para></listitem></varlistentry>
       </variablelist>
     </para>
     <caution>
@@ -83,7 +83,7 @@
     <title>Main Window</title>
     <sect2 id="synaptic-win-overview">
       <title>Overview</title>
-      <para>When you start <application>&app;</application>, the following window is displayed.</para>
+      <para>When you start &app;, the following window is displayed.</para>
       <figure id="mainwindow-fig">
         <title>&app; Start Up Window</title>
         <screenshot>

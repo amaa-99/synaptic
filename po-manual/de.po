@@ -192,7 +192,7 @@ msgid "Command line"
 msgstr "Befehlszeile"
 
 #: ../help/C/synaptic.xml:191(para)
-msgid "To start <application><application>Synaptic Package Manager</application></application>from a command line type the following , then press <keycap>Return</keycap>:"
+msgid "To start <application>Synaptic Package Manager</application>from a command line type the following , then press <keycap>Return</keycap>:"
 msgstr "Um die <application>Synaptic Paketverwaltung</application> in einer Befehlszeile zu starten, geben Sie Folgendes ein und drücken anschließend die <keycap>Eingabetaste</keycap>:"
 
 #: ../help/C/synaptic.xml:197(command)
@@ -200,7 +200,7 @@ msgid "synaptic"
 msgstr "synaptic"
 
 #: ../help/C/synaptic.xml:156(para)
-msgid "You can start <application><application>Synaptic Package Manager</application></application> in the following ways: <placeholder-1/>"
+msgid "You can start <application>Synaptic Package Manager</application> in the following ways: <placeholder-1/>"
 msgstr "Sie können die <application>Synaptic Paketverwaltung</application> auf folgende Arten starten: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:205(para)
@@ -224,7 +224,7 @@ msgid "Overview"
 msgstr "Übersicht"
 
 #: ../help/C/synaptic.xml:223(para)
-msgid "When you start <application><application>Synaptic Package Manager</application></application>, the following window is displayed."
+msgid "When you start <application>Synaptic Package Manager</application>, the following window is displayed."
 msgstr "Wenn Sie die <application>Synaptic Paketverwaltung</application> starten, wird das folgende Fenster dargestellt."
 
 #: ../help/C/synaptic.xml:229(title)

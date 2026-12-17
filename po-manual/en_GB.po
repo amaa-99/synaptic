@@ -192,16 +192,16 @@ msgid "Command line"
 msgstr "Command line"
 
 #: ../help/C/synaptic.xml:191(para)
-msgid "To start <application><application>Synaptic Package Manager</application></application>from a command line type the following , then press <keycap>Return</keycap>:"
-msgstr "To start <application><application>Synaptic Package Manager</application></application>from a command, line type the following, then press <keycap>Return</keycap>:"
+msgid "To start <application>Synaptic Package Manager</application>from a command line type the following , then press <keycap>Return</keycap>:"
+msgstr "To start <application>Synaptic Package Manager</application>from a command, line type the following, then press <keycap>Return</keycap>:"
 
 #: ../help/C/synaptic.xml:197(command)
 msgid "synaptic"
 msgstr "synaptic"
 
 #: ../help/C/synaptic.xml:156(para)
-msgid "You can start <application><application>Synaptic Package Manager</application></application> in the following ways: <placeholder-1/>"
-msgstr "You can start <application><application>Synaptic Package Manager</application></application> in the following ways: <placeholder-1/>"
+msgid "You can start <application>Synaptic Package Manager</application> in the following ways: <placeholder-1/>"
+msgstr "You can start <application>Synaptic Package Manager</application> in the following ways: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:205(para)
 msgid "You can render your system unusable."
@@ -224,8 +224,8 @@ msgid "Overview"
 msgstr "Overview"
 
 #: ../help/C/synaptic.xml:223(para)
-msgid "When you start <application><application>Synaptic Package Manager</application></application>, the following window is displayed."
-msgstr "When you start <application><application>Synaptic Package Manager</application></application>, the following window is displayed."
+msgid "When you start <application>Synaptic Package Manager</application>, the following window is displayed."
+msgstr "When you start <application>Synaptic Package Manager</application>, the following window is displayed."
 
 #: ../help/C/synaptic.xml:229(title)
 msgid "<application>Synaptic Package Manager</application> Start Up Window"
