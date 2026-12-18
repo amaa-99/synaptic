@@ -117,7 +117,7 @@ msgid "Introduction"
 msgstr "Uvod"
 
 #: ../help/C/synaptic.xml:81(para)
-msgid "The <application>Synaptic Package Manager</application> enables you to install software onto your computer and to manage software that is already installed. The software is bundled into so called <emphasis>packages</emphasis>. A single application can have multiple packages as <emphasis>dependencies</emphasis> which are needed in order for it to run correctly, or to increase functionality."
+msgid "The <application>Synaptic Package Manager</application> enables you to install software onto your computer and to manage software that is already installed. The software is bundled into so called <emphasis>packages</emphasis>. A single application can have multiple packages as <emphasis>dependencies</emphasis> which are needed in order for it to run correctly, or to increase functionality: e.g. the <application>Mozilla Internet Suite</application> is packaged into <emphasis>mozilla-browser</emphasis>, which contains the actual browser, and <emphasis>mozilla-mail</emphasis>, which contains the mail client (this example refers to Debian GNU/Linux and can be different on your distribution)."
 msgstr "<application>Synaptic upravitelj paketima</application> omogućuje vam instalaciju i upravljanje instaliranim softverom na vašem računalu. Softver se isporučuje pomoću tzv. <emphasis>paketima</emphasis>. Jedna aplikacija može postojati u nekoliko paketa: npr. <application>Mozilla Internet Suite</application> je pakirana u <emphasis>mozilla-browser</emphasis>, koja sadrži preglednik, i <emphasis>mozilla-mail </emphasis>, koja sadrži klijent za poštu (ovaj primjer se odnosi na Debian GNU/Linux i može biti drugačija zavisno o vašoj distribuciji)."
 
 #: ../help/C/synaptic.xml:89(para)

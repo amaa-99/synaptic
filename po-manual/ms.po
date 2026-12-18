@@ -117,7 +117,7 @@ msgid "Introduction"
 msgstr "Pengenalan"
 
 #: ../help/C/synaptic.xml:81(para)
-msgid "The <application>Synaptic Package Manager</application> enables you to install software onto your computer and to manage software that is already installed. The software is bundled into so called <emphasis>packages</emphasis>. A single application can have multiple packages as <emphasis>dependencies</emphasis> which are needed in order for it to run correctly, or to increase functionality."
+msgid "The <application>Synaptic Package Manager</application> enables you to install software onto your computer and to manage software that is already installed. The software is bundled into so called <emphasis>packages</emphasis>. A single application can have multiple packages as <emphasis>dependencies</emphasis> which are needed in order for it to run correctly, or to increase functionality: e.g. the <application>Mozilla Internet Suite</application> is packaged into <emphasis>mozilla-browser</emphasis>, which contains the actual browser, and <emphasis>mozilla-mail</emphasis>, which contains the mail client (this example refers to Debian GNU/Linux and can be different on your distribution)."
 msgstr ""
 
 #: ../help/C/synaptic.xml:89(para)
