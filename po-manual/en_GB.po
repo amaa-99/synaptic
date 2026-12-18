@@ -97,7 +97,7 @@ msgid "Feedback"
 msgstr "Feedback"
 
 #: ../help/C/synaptic.xml:56(para)
-msgid "To report a bug or make a suggestion regarding the <application>Synaptic Package Manager</application> or this manual, use the bug report system at <ulink url=\"https://github.com/mvo5/synaptic/wiki\" type=\"http\">Synaptic Web</ulink>, contact the mailing list <email>synaptic-devel@nongnu.org</email> join the IRC channel #synaptic on irc.freenode.org."
+msgid "To report a bug or make a suggestion regarding the <application>Synaptic Package Manager</application> or this manual, use the bug report system at <ulink url=\"https://github.com/mvo5/synaptic/wiki\" type=\"http\">Synaptic Web</ulink>; contact the mailing list <email>synaptic-devel@nongnu.org</email> or join the IRC channel #synaptic on irc.freenode.org."
 msgstr "To report a bug or make a suggestion regarding the <application>Synaptic Package Manager</application> or this manual, use the bug report system at <ulink url=\"https://github.com/mvo5/synaptic/wiki\" type=\"http\">Synaptic Web</ulink>; contact the mailing list <email>synaptic-devel@nongnu.org</email> or join the IRC channel #synaptic on irc.freenode.org."
 
 #: ../help/C/synaptic.xml:70(primary)
@@ -117,15 +117,15 @@ msgid "Introduction"
 msgstr "Introduction"
 
 #: ../help/C/synaptic.xml:81(para)
-msgid "The <application>Synaptic Package Manager</application> enables you to install software onto your computer and to manage the software, that is already installed. The software is bundled in so called <emphasis>packages</emphasis>. A single application can even exist of several packages: e.g. the <application>Mozilla Internet Suite</application> is packaged to <emphasis>mozilla-browser</emphasis>, that contains the actual browser, and <emphasis>mozilla-mail </emphasis>, that contains the mail client (this example refers to Debian GNU/Linux and can be different on your distribution)."
-msgstr "The <application>Synaptic Package Manager</application> enables you to install software onto your computer and to manage software that's already installed. The software is bundled into so called <emphasis>packages</emphasis>. A single application can have multiple packages as <emphasis>dependencies</emphasis> which are needed in order for it to run correctly, or to increase functionality."
+msgid "The <application>Synaptic Package Manager</application> enables you to install software onto your computer and to manage software that is already installed. The software is bundled into so called <emphasis>packages</emphasis>. A single application can have multiple packages as <emphasis>dependencies</emphasis> which are needed in order for it to run correctly, or to increase functionality."
+msgstr "The <application>Synaptic Package Manager</application> enables you to install software onto your computer and to manage software that is already installed. The software is bundled into so called <emphasis>packages</emphasis>. A single application can have multiple packages as <emphasis>dependencies</emphasis> which are needed in order for it to run correctly, or to increase functionality."
 
 #: ../help/C/synaptic.xml:89(para)
-msgid "Nearly all applications reuse the functionality of other applications or libraries (libraries only provide functions to other libraries or applications and are no stand alone applications) to avoid doubled efforts. So the most packages depend on other packages. The <application>Synaptic Package Manager</application> resolves the <emphasis> dependencies</emphasis> for you automatically."
+msgid "Nearly all applications reuse the functionality of other applications or libraries (libraries only provide functions to other libraries or applications and are no stand alone applications) to avoid doubled efforts. So, most packages depend on other packages. The <application>Synaptic Package Manager</application> resolves the <emphasis> dependencies</emphasis> for you automatically."
 msgstr "Nearly all applications reuse the functionality of other applications or libraries (libraries only provide functions to other libraries or applications and are no stand alone applications) to avoid doubled efforts. So, most packages depend on other packages. The <application>Synaptic Package Manager</application> resolves the <emphasis> dependencies</emphasis> for you automatically."
 
 #: ../help/C/synaptic.xml:95(para)
-msgid "Technically the <application>Synaptic Package Manager</application> is based on the package manager <application>APT</application> and provides functions, that are similar to the ones of the command line tool <command>apt-get</command> in a graphical environment."
+msgid "Technically, the <application>Synaptic Package Manager</application> is based on the package manager <application>APT</application> and provides functions which are similar to the ones of the command line tool <command>apt-get</command>, but in a graphical environment."
 msgstr "Technically, the <application>Synaptic Package Manager</application> is based on the package manager <application>APT</application> and provides functions which are similar to the ones of the command line tool <command>apt-get</command>, but in a graphical environment."
 
 #: ../help/C/synaptic.xml:104(para)
@@ -165,7 +165,7 @@ msgid "Force the installation of a specific package version."
 msgstr "Force the installation of a specific package version."
 
 #: ../help/C/synaptic.xml:99(para)
-msgid "In detail <application>Synaptic Package Manager</application> provides the following features: <placeholder-1/>"
+msgid "In detail, <application>Synaptic Package Manager</application> provides the following features: <placeholder-1/>"
 msgstr "In detail, <application>Synaptic Package Manager</application> provides the following features: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:151(para)
@@ -178,7 +178,7 @@ msgstr "<guimenu>GNOME Applications</guimenu> menu"
 
 #: ../help/C/synaptic.xml:166(para)
 msgid "Choose <menuchoice><guisubmenu>System Tools</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>."
-msgstr "Depending on your ubuntu version and/or custom layout, for older ubuntu versions, choose <menuchoice><guisubmenu>System Tools</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>, or Unity users can type \"Synaptic\" and click on its icon in the dash."
+msgstr "Choose <menuchoice><guisubmenu>System Tools</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>."
 
 #: ../help/C/synaptic.xml:176(term)
 msgid "KDE menu"
@@ -194,7 +194,7 @@ msgstr "Command line"
 
 #: ../help/C/synaptic.xml:191(para)
 msgid "To start <application>Synaptic Package Manager</application>from a command line type <command>synaptic</command>, then press <keycap>Return</keycap>."
-msgstr ""
+msgstr "To start <application>Synaptic Package Manager</application>from a command line type <command>synaptic</command>, then press <keycap>Return</keycap>."
 
 #: ../help/C/synaptic.xml:197(command)
 msgid "synaptic"
@@ -205,7 +205,7 @@ msgid "You can start <application>Synaptic Package Manager</application> in the 
 msgstr "You can start <application>Synaptic Package Manager</application> in the following ways: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:205(para)
-msgid "You can render your system unusable."
+msgid "You can render your system unusable!"
 msgstr "You can render your system unusable!"
 
 #: ../help/C/synaptic.xml:208(para)
@@ -270,7 +270,7 @@ msgid "Category selector"
 msgstr "Category selector"
 
 #: ../help/C/synaptic.xml:283(entry)
-msgid "Provides categories to narrow down the list of shown listed packages."
+msgid "Provides categories to narrow down the list of packages shown."
 msgstr "Provides categories to narrow down the list of packages shown."
 
 #: ../help/C/synaptic.xml:289(entry)
@@ -294,7 +294,7 @@ msgid "Statusbar"
 msgstr "Statusbar"
 
 #: ../help/C/synaptic.xml:303(entry)
-msgid "Displays global informations about the status of <application>Synaptic Package Manager</application>."
+msgid "Displays global information about the status of <application>Synaptic Package Manager</application>."
 msgstr "Displays global information about the status of <application>Synaptic Package Manager</application>."
 
 #: ../help/C/synaptic.xml:317(title)
@@ -302,7 +302,7 @@ msgid "<application>Synaptic Package Manager</application> toolbar"
 msgstr "<application>Synaptic Package Manager</application> toolbar"
 
 #: ../help/C/synaptic.xml:325(phrase)
-msgid "Shows the toolbar of the <application>Synaptic Package Manager</application> main window"
+msgid "Shows the toolbar of the <application>Synaptic Package Manager</application> main window."
 msgstr "Shows the toolbar of the <application>Synaptic Package Manager</application> main window."
 
 #: ../help/C/synaptic.xml:338(term)
@@ -354,7 +354,7 @@ msgid "Category Selector"
 msgstr "Category Selector"
 
 #: ../help/C/synaptic.xml:394(para)
-msgid "The selector on the left side allows you to narrow down the packages, that are shown in the <xref linkend=\"synaptic-win-list\"/> by categories."
+msgid "The selector on the left side allows you to narrow down the packages shown in the <xref linkend=\"synaptic-win-list\"/>, by categories."
 msgstr "The selector on the left side allows you to narrow down the packages shown in the <xref linkend=\"synaptic-win-list\"/>, by categories."
 
 #: ../help/C/synaptic.xml:408(phrase)
@@ -419,11 +419,11 @@ msgid "Shows the package list in the <application>Synaptic Package Manager</appl
 msgstr "Shows the package list in the <application>Synaptic Package Manager</application> main window."
 
 #: ../help/C/synaptic.xml:505(para)
-msgid "The used status icons are explained in the icon legend. To open the legend choose <menuchoice><guimenu>Help</guimenu><guimenuitem>Icon Legend</guimenuitem></menuchoice> from the menu."
+msgid "The used status icons are explained in the icon legend. To open the legend, choose <menuchoice><guimenu>Help</guimenu><guimenuitem>Icon Legend</guimenuitem></menuchoice> from the menu."
 msgstr "The used status icons are explained in the icon legend. To open the legend, choose <menuchoice><guimenu>Help</guimenu><guimenuitem>Icon Legend</guimenuitem></menuchoice> from the menu."
 
 #: ../help/C/synaptic.xml:514(para)
-msgid "The column order and the used colors can be changed in the preferences."
+msgid "The column order and the colors used can be changed in the preferences."
 msgstr "The column order and the colours used can be changed in the preferences."
 
 #: ../help/C/synaptic.xml:522(title)
@@ -431,15 +431,15 @@ msgid "Package Properties"
 msgstr "Package Properties"
 
 #: ../help/C/synaptic.xml:529(para)
-msgid "Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Properties</guimenuitem></menuchoice> from the menu"
+msgid "Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Properties</guimenuitem></menuchoice> from the menu."
 msgstr "Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Properties</guimenuitem></menuchoice> from the menu."
 
 #: ../help/C/synaptic.xml:535(para)
-msgid "Click on <guibutton>Properties</guibutton> in the toolbar"
+msgid "Click on <guibutton>Properties</guibutton> in the toolbar."
 msgstr "Click on <guibutton>Properties</guibutton> in the toolbar."
 
 #: ../help/C/synaptic.xml:540(para)
-msgid "Press the key combination <keycombo><keycap>Ctrl</keycap><keycap>O</keycap></keycombo>"
+msgid "Press the key combination <keycombo><keycap>Ctrl</keycap><keycap>O</keycap></keycombo>."
 msgstr "Press the key combination <keycombo><keycap>Ctrl</keycap><keycap>O</keycap></keycombo>."
 
 #: ../help/C/synaptic.xml:524(para)
@@ -471,7 +471,7 @@ msgid "This chapter covers the basic actions <xref linkend=\"anchor-installing\"
 msgstr "This chapter covers the basic actions <xref linkend=\"anchor-installing\"/>, <xref linkend=\"anchor-removing\"/> and <xref linkend=\"anchor-upgrading\"/> of packages."
 
 #: ../help/C/synaptic.xml:799(para)
-msgid "Furthermore performing a <xref linkend=\"anchor-dist-upgrade\"/>, <xref linkend=\"anchor-dwww\"/> the online documentation, <xref linkend=\"anchor-changelog\"/> the changelog and the advanced actions <xref linkend=\"anchor-force\"/> the installation of a specific package version, <xref linkend=\"anchor-lock\"/> a package to the current version are described."
+msgid "Furthermore, performing a <xref linkend=\"anchor-dist-upgrade\"/>, <xref linkend=\"anchor-dwww\"/> the online documentation, <xref linkend=\"anchor-changelog\"/> the changelog and the advanced actions <xref linkend=\"anchor-force\"/> the installation of a specific package version, <xref linkend=\"anchor-lock\"/> a package to the current version are described."
 msgstr "Furthermore, performing a <xref linkend=\"anchor-dist-upgrade\"/>, <xref linkend=\"anchor-dwww\"/> the online documentation, <xref linkend=\"anchor-changelog\"/> the changelog and the advanced actions <xref linkend=\"anchor-force\"/> the installation of a specific package version, <xref linkend=\"anchor-lock\"/> a package to the current version are described."
 
 #: ../help/C/synaptic.xml:808(title)
@@ -479,11 +479,11 @@ msgid "To Install Packages"
 msgstr "To Install Packages"
 
 #: ../help/C/synaptic.xml:813(para)
-msgid "If different version of the same package are available <application>Synaptic Package Manager</application> will select the most applicable by default. To force the installation of a specific version that is different to the default one, see <xref linkend=\"synaptic-pkg-force\"/>."
+msgid "If different version of the same package are available, <application>Synaptic Package Manager</application> will select the most applicable by default. To force the installation of a specific version that is different to the default one, see <xref linkend=\"synaptic-pkg-force\"/>."
 msgstr "If different version of the same package are available, <application>Synaptic Package Manager</application> will select the most applicable by default. To force the installation of a specific version that is different to the default one, see <xref linkend=\"synaptic-pkg-force\"/>."
 
 #: ../help/C/synaptic.xml:820(para)
-msgid "If you want to install a package perform the following steps:"
+msgid "If you want to install a package, perform the following steps:"
 msgstr "If you want to install a package, perform the following steps:"
 
 #: ../help/C/synaptic.xml:830(para) ../help/C/synaptic.xml:1087(para)
@@ -505,7 +505,7 @@ msgstr "Press the key combination <keycombo><keycap>Ctrl</keycap><keycap>R</keyc
 
 #: ../help/C/synaptic.xml:825(para) ../help/C/synaptic.xml:1082(para)
 #: ../help/C/synaptic.xml:1260(para) ../help/C/synaptic.xml:1743(para)
-msgid "Reload the package information to be aware of the latest versions available: <placeholder-1/>"
+msgid "Reload the package information to be made aware of the latest versions available: <placeholder-1/>"
 msgstr "Reload the package information to be made aware of the latest versions available: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:856(para)
@@ -533,7 +533,7 @@ msgid "Mark the package for installation: <placeholder-1/>"
 msgstr "Mark the package for installation: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:891(para)
-msgid "If the installation of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes click on the button <guibutton>Mark </guibutton>."
+msgid "If the installation of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes, click on the button <guibutton>Mark </guibutton>."
 msgstr "If the installation of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes, click on the button <guibutton>Mark </guibutton>."
 
 #: ../help/C/synaptic.xml:903(para) ../help/C/synaptic.xml:1031(para)
@@ -561,21 +561,21 @@ msgid "Apply the marked changes to actually install the package: <placeholder-1/
 msgstr "Apply the marked changes to actually install the package: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:924(para)
-msgid "You will be asked for confirmation. Check the summarized changes that will be applied. To continue with the actual installation confirm the changes click on <guibutton>Apply</guibutton>."
+msgid "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual installation, confirm the changes by clicking on <guibutton>Apply</guibutton>."
 msgstr "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual installation, confirm the changes by clicking on <guibutton>Apply</guibutton>."
 
 #: ../help/C/synaptic.xml:930(para) ../help/C/synaptic.xml:1058(para)
 #: ../help/C/synaptic.xml:1186(para) ../help/C/synaptic.xml:1351(para)
 #: ../help/C/synaptic.xml:1503(para) ../help/C/synaptic.xml:1818(para)
 #: ../help/C/synaptic.xml:1890(para)
-msgid "During the processing of the changes you will see a progressbar. Wait until the changes have been applied. This can take some time depending on the number of changes. Afterwards you will be returned to the main window."
+msgid "During the processing of the changes, you will see a progress bar. Wait until the changes have been applied. This can take some time, depending on the number of changes. Afterwards, you will be returned to the main window."
 msgstr "During the processing of the changes, you will see a progress bar. Wait until the changes have been applied. This can take some time, depending on the number of changes. Afterwards, you will be returned to the main window."
 
 #: ../help/C/synaptic.xml:936(para) ../help/C/synaptic.xml:1064(para)
 #: ../help/C/synaptic.xml:1192(para) ../help/C/synaptic.xml:1357(para)
 #: ../help/C/synaptic.xml:1509(para) ../help/C/synaptic.xml:1824(para)
 #: ../help/C/synaptic.xml:1896(para)
-msgid "The progressbar is not available on Debian system. Instead you will see a detailed terminal output."
+msgid "The progress bar is not available on a Debian system. Instead, you will see a detailed terminal output."
 msgstr "The progress bar is not available on a Debian system. Instead, you will see a detailed terminal output."
 
 #: ../help/C/synaptic.xml:946(title)
@@ -587,11 +587,11 @@ msgid "Configuration files and user created data (e.g. a website in \"/var/www\"
 msgstr "Configuration files and user created data (e.g. a website in \"/var/www\") are not removed from the system by default."
 
 #: ../help/C/synaptic.xml:955(para)
-msgid "<emphasis>Debian only:</emphasis> You can change the default behavior in the preferences."
+msgid "<emphasis>Debian only:</emphasis> You can change the default behaviour in the preferences."
 msgstr "<emphasis>Debian only:</emphasis> You can change the default behaviour in the preferences."
 
 #: ../help/C/synaptic.xml:958(para)
-msgid "<emphasis>Debian only:</emphasis> To remove all files related to the package choose <menuchoice><guimenuitem>Mark for Complete Removal</guimenuitem></menuchoice> instead of <menuchoice><guimenuitem>Mark for Removal</guimenuitem></menuchoice>."
+msgid "<emphasis>Debian only:</emphasis> To remove all files related to the package (e.g. configuration files) choose <menuchoice><guimenuitem>Mark for Complete Removal</guimenuitem></menuchoice> instead of <menuchoice><guimenuitem>Mark for Removal</guimenuitem></menuchoice>."
 msgstr "<emphasis>Debian only:</emphasis> To remove all files related to the package (e.g. configuration files) choose <menuchoice><guimenuitem>Mark for Complete Removal</guimenuitem></menuchoice> instead of <menuchoice><guimenuitem>Mark for Removal</guimenuitem></menuchoice>."
 
 #. para>
@@ -606,7 +606,7 @@ msgstr "<emphasis>Debian only:</emphasis> To remove all files related to the pac
 #. </note>
 #. </para
 #: ../help/C/synaptic.xml:977(para)
-msgid "To remove a package follow these steps:"
+msgid "To remove a package, follow these steps:"
 msgstr "To remove a package, follow these steps:"
 
 #: ../help/C/synaptic.xml:986(para)
@@ -634,7 +634,7 @@ msgid "Mark the package for removal: <placeholder-1/>"
 msgstr "Mark the package for removal: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:1019(para)
-msgid "If the removal of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes click on the button <guibutton>Mark </guibutton>."
+msgid "If the removal of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes, click on the button <guibutton>Mark </guibutton>."
 msgstr "If the removal of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes, click on the button <guibutton>Mark </guibutton>."
 
 #: ../help/C/synaptic.xml:1026(para)
@@ -642,15 +642,15 @@ msgid "Apply the marked changes to actually remove the package(s): <placeholder-
 msgstr "Apply the marked changes to actually remove the package(s): <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:1052(para)
-msgid "You are asked for confirmation. Check the summarized changes that will be applied. To continue with the actual removal confirm the changes click on <guibutton>Apply</guibutton>."
-msgstr "You are asked for confirmation. Carefully heck the summarised changes that will be applied. To continue with the actual removal, confirm the changes by clicking on <guibutton>Apply</guibutton>."
+msgid "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual removal, confirm the changes by clicking on <guibutton>Apply</guibutton>."
+msgstr "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual removal, confirm the changes by clicking on <guibutton>Apply</guibutton>."
 
 #: ../help/C/synaptic.xml:1073(title)
 msgid "To Upgrade Packages"
 msgstr "To Upgrade Packages"
 
 #: ../help/C/synaptic.xml:1077(para)
-msgid "To upgrade a package follow these steps:"
+msgid "To upgrade a package, follow these steps:"
 msgstr "To upgrade a package, follow these steps:"
 
 #: ../help/C/synaptic.xml:1114(para)
@@ -678,7 +678,7 @@ msgid "Mark the package for upgrade: <placeholder-1/>"
 msgstr "Mark the package for upgrade: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:1149(para)
-msgid "If the upgrade of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes click on the button <guibutton>Mark </guibutton>."
+msgid "If the upgrade of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes, click on the button <guibutton>Mark </guibutton>."
 msgstr "If the upgrade of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes, click on the button <guibutton>Mark </guibutton>."
 
 #: ../help/C/synaptic.xml:1156(para)
@@ -686,8 +686,8 @@ msgid "Apply the marked changes to actually upgrade the package:"
 msgstr "Apply the marked changes to actually upgrade the package:"
 
 #: ../help/C/synaptic.xml:1180(para) ../help/C/synaptic.xml:1345(para)
-msgid "You are asked for confirmation. Check the summarized changes that will be applied. To continue with the actual upgrade confirm the changes click on <guibutton>Apply</guibutton>."
-msgstr "You are asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual upgrade, confirm the changes by clicking on <guibutton>Apply</guibutton>."
+msgid "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual upgrade, confirm the changes by clicking on <guibutton>Apply</guibutton>."
+msgstr "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual upgrade, confirm the changes by clicking on <guibutton>Apply</guibutton>."
 
 #: ../help/C/synaptic.xml:1200(para)
 msgid "To upgrade all installed packages to the latest version, see <xref linkend=\"synaptic-pkg-upgradesystem\"/>."
@@ -702,7 +702,7 @@ msgid "Default Upgrade"
 msgstr "Default Upgrade"
 
 #: ../help/C/synaptic.xml:1221(para)
-msgid "The default upgrade method marks upgrades of installed packages only. If the later version of a package depends on not installed packages or conflicts with an already installed package, the upgrade will not be marked."
+msgid "The default upgrade method marks upgrades of installed packages only. If the later version of a package depends on packages which aren't installed or if it conflicts with an already installed package, the upgrade will not be marked."
 msgstr "The default upgrade method marks upgrades of installed packages only. If the later version of a package depends on packages which aren't installed or if it conflicts with an already installed package, the upgrade will not be marked."
 
 #: ../help/C/synaptic.xml:1230(term)
@@ -718,7 +718,7 @@ msgid "Smart upgrade is also known as <emphasis>dist-upgrade</emphasis> in the c
 msgstr "Smart upgrade is also known as <emphasis>dist-upgrade</emphasis> in the console tool apt-get."
 
 #: ../help/C/synaptic.xml:1247(para)
-msgid "Upgrades to a later operating system major releases have to be performed with the smart upgrade method, e.g. from Conectiva 9 to Conectiva 10 or from Debian Woody to Debian Sarge."
+msgid "Upgrades to a later operating system major release have to be performed with the smart upgrade method, e.g. from Conectiva 9 to Conectiva 10 or from Debian Woody to Debian Sarge."
 msgstr "Upgrades to a later operating system major release have to be performed with the smart upgrade method, e.g. from Conectiva 9 to Conectiva 10 or from Debian Woody to Debian Sarge."
 
 #: ../help/C/synaptic.xml:1213(para)
@@ -726,7 +726,7 @@ msgid "<application>Synaptic Package Manager</application> provides two methods 
 msgstr "<application>Synaptic Package Manager</application> provides two methods for marking packages for upgrade: <placeholder-1/><placeholder-2/>"
 
 #: ../help/C/synaptic.xml:1255(para)
-msgid "To upgrade your system to the latest version follow these steps:"
+msgid "To upgrade your system to the latest version, follow these steps:"
 msgstr "To upgrade your system to the latest version, follow these steps:"
 
 #: ../help/C/synaptic.xml:1291(para)
@@ -754,7 +754,7 @@ msgid "Apply the marked changes to actually upgrade the package(s): <placeholder
 msgstr "Apply the marked changes to actually upgrade the package(s): <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:1366(para)
-msgid "You can change the default upgrade method for further upgrade in the preferences ."
+msgid "You can change the default upgrade method for future upgrades in the preferences."
 msgstr "You can change the default upgrade method for future upgrades in the preferences."
 
 #: ../help/C/synaptic.xml:1466(title)
@@ -762,7 +762,7 @@ msgid "To Apply Marked Changes"
 msgstr "To Apply Marked Changes"
 
 #: ../help/C/synaptic.xml:1469(para)
-msgid "To show packages that are marked for a status change only choose the \"Marked Changes\" filter, see <xref linkend=\"synaptic-filter-apply\"/>."
+msgid "To show packages that are marked for a status change, only choose the \"Marked Changes\" filter, see <xref linkend=\"synaptic-filter-apply\"/>."
 msgstr "To show packages that are marked for a status change, only choose the \"Marked Changes\" filter, see <xref linkend=\"synaptic-filter-apply\"/>."
 
 #: ../help/C/synaptic.xml:1476(para)
@@ -770,8 +770,8 @@ msgid "To apply marked changes: <placeholder-1/>"
 msgstr "To apply marked changes: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:1499(para)
-msgid "You are asked for confirmation. Check the summarized changes that will be applied. To confirm the changes click on the button <guibutton>Apply</guibutton>."
-msgstr "You are asked for confirmation. Carefully check the summarised changes that will be applied. To confirm the changes, click on the button <guibutton>Apply</guibutton>."
+msgid "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To confirm the changes, click on the button <guibutton>Apply</guibutton>."
+msgstr "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To confirm the changes, click on the button <guibutton>Apply</guibutton>."
 
 #: ../help/C/synaptic.xml:1517(title)
 msgid "To Unmark Changes"
@@ -814,19 +814,19 @@ msgid "Choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Undo</guimenuitem>
 msgstr "Choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Undo</guimenuitem></menuchoice> from the menu."
 
 #: ../help/C/synaptic.xml:1575(para)
-msgid "This step can be repeated. The maxmium number of undo operations can be set in the preferences. FIX link"
-msgstr "This step can be repeated. The maxmium number of undo operations can be set in the preferences."
+msgid "This step can be repeated. The maximum number of undo operations can be set in the preferences."
+msgstr "This step can be repeated. The maximum number of undo operations can be set in the preferences."
 
 #: ../help/C/synaptic.xml:1585(title)
 msgid "To Configure Packages (Debian only)"
 msgstr "To Configure Packages (Debian only)"
 
 #: ../help/C/synaptic.xml:1589(para)
-msgid "To use this feature you have to install the package <emphasis>libgnome2-perl</emphasis>."
+msgid "To use this feature, you have to install the package <emphasis>libgnome2-perl</emphasis>."
 msgstr "To use this feature, you have to install the package <emphasis>libgnome2-perl</emphasis>."
 
 #: ../help/C/synaptic.xml:1596(para)
-msgid "Debian provides a unified method, called <emphasis>debconf</emphasis>, to configure software packages. This feature is not supported by all packages. If a package supports this feature the configuration can be done through an assistant."
+msgid "Debian provides a unified method, called <emphasis>debconf</emphasis>, to configure software packages. This feature is not supported by all packages. If a package supports this feature, the configuration can be done through an assistant."
 msgstr "Debian provides a unified method, called <emphasis>debconf</emphasis>, to configure software packages. This feature is not supported by all packages. If a package supports this feature, the configuration can be done through an assistant."
 
 #: ../help/C/synaptic.xml:1602(para)
@@ -842,7 +842,7 @@ msgid "Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Configure...</g
 msgstr "Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Configure...</guimenuitem></menuchoice> from the menu."
 
 #: ../help/C/synaptic.xml:1620(para)
-msgid "To get a list of all configurable packages choose the <emphasis>Configurable Packages</emphasis> filter."
+msgid "To get a list of all configurable packages, choose the <emphasis>Configurable Packages</emphasis> filter."
 msgstr "To get a list of all configurable packages, choose the <emphasis>Configurable Packages</emphasis> filter."
 
 #: ../help/C/synaptic.xml:1627(title)
@@ -850,7 +850,7 @@ msgid "To View Documentation for Packages (Debian only)"
 msgstr "To View Documentation for Packages (Debian only)"
 
 #: ../help/C/synaptic.xml:1633(para)
-msgid "To use this feature you have to install the package <emphasis>dwww</emphasis>."
+msgid "To use this feature, you have to install the package <emphasis>dwww</emphasis>."
 msgstr "To use this feature, you have to install the package <emphasis>dwww</emphasis>."
 
 #: ../help/C/synaptic.xml:1638(para)
@@ -858,7 +858,7 @@ msgid "Dwww provides access to all the installed documentation related to packag
 msgstr "Dwww provides access to all the installed documentation related to package with a web browser. The whole documentation is hosted via a local HTTP server."
 
 #: ../help/C/synaptic.xml:1646(para)
-msgid "Select the package about that you wish to read additional documentation in the <xref linkend=\"synaptic-win-list\"/>."
+msgid "Select the package for which you wish to read additional documentation, in the <xref linkend=\"synaptic-win-list\"/>."
 msgstr "Select the package for which you wish to read additional documentation, in the <xref linkend=\"synaptic-win-list\"/>."
 
 #: ../help/C/synaptic.xml:1652(para)
@@ -874,7 +874,7 @@ msgid "The changelog of native Debian packages can be viewed, only."
 msgstr "The changelog of native Debian packages can be viewed, only."
 
 #: ../help/C/synaptic.xml:1671(para)
-msgid "To view the changelog of a native Debian package perform the following steps:"
+msgid "To view the changelog of a native Debian package, perform the following steps:"
 msgstr "To view the changelog of a native Debian package, perform the following steps:"
 
 #: ../help/C/synaptic.xml:1677(para) ../help/C/synaptic.xml:1769(para)
@@ -890,7 +890,7 @@ msgid "To Lock a Package to the Current Version (Debian only)"
 msgstr "To Lock a Package to the Current Version (Debian only)"
 
 #: ../help/C/synaptic.xml:1695(para)
-msgid "To lock a package to the current version follow these steps:"
+msgid "To lock a package to the current version, follow these steps:"
 msgstr "To lock a package to the current version, follow these steps:"
 
 #: ../help/C/synaptic.xml:1700(para)
@@ -902,11 +902,11 @@ msgid "Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</g
 msgstr "Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice>."
 
 #: ../help/C/synaptic.xml:1709(para)
-msgid "The <application>Synaptic Package Manager</application> will reload the package information. You should now see, that the menu item <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice> is checked. Furthermore all actions in the menu <guimenu>Package</guimenu> are disabled now."
+msgid "The <application>Synaptic Package Manager</application> will reload the package information. You should now see that the menu item <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice> is checked. Furthermore all actions in the menu <guimenu>Package</guimenu> are disabled now."
 msgstr "The <application>Synaptic Package Manager</application> will reload the package information. You should now see that the menu item <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice> is checked. Furthermore all actions in the menu <guimenu>Package</guimenu> are disabled now."
 
 #: ../help/C/synaptic.xml:1716(para)
-msgid "To unlock the package uncheck <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice>."
+msgid "To unlock the package, uncheck <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice>."
 msgstr "To unlock the package, uncheck <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice>."
 
 #: ../help/C/synaptic.xml:1725(title)
@@ -918,7 +918,7 @@ msgid "The <application>Synaptic Package Manager</application> always selects th
 msgstr "The <application>Synaptic Package Manager</application> always selects the most applicable version available. If you force a different version from the default one, errors in the dependency handling can occur."
 
 #: ../help/C/synaptic.xml:1737(para)
-msgid "To force the installation of a version of package different to the default one perform the following steps:"
+msgid "To force the installation of a version of a package different to the default one, perform the following steps:"
 msgstr "To force the installation of a version of a package different to the default one, perform the following steps:"
 
 #: ../help/C/synaptic.xml:1774(para)
@@ -926,7 +926,7 @@ msgid "Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Force Version..
 msgstr "Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Force Version...</guimenuitem></menuchoice> from the menu to open a dialogue with all available versions of the package."
 
 #: ../help/C/synaptic.xml:1780(para)
-msgid "Select the version that should be marked for installation. To confirm your decision click on the button <guibutton>Force</guibutton>."
+msgid "Select the version that should be marked for installation. To confirm your decision, click on the <guibutton>Force</guibutton> button."
 msgstr "Select the version that should be marked for installation. To confirm your decision, click on the <guibutton>Force</guibutton> button."
 
 #: ../help/C/synaptic.xml:1786(para)
@@ -934,7 +934,7 @@ msgid "Apply the marked changes to actually install the forced package version: 
 msgstr "Apply the marked changes to actually install the forced package version: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:1812(para)
-msgid "You will be asked for confirmation. Check the summarized changes that will be applied. To continue with the actual installation confirm the changes click on <guibutton>Apply</guibutton>"
+msgid "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual installation, confirm the changes by clicking on <guibutton>Apply</guibutton>"
 msgstr "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual installation, confirm the changes by clicking on <guibutton>Apply</guibutton>"
 
 #: ../help/C/synaptic.xml:1833(title)
@@ -946,11 +946,11 @@ msgid "<application>Synaptic Package Manager</application> will not allow any fu
 msgstr "<application>Synaptic Package Manager</application> will not allow any further changes to the system before all broken packages are fixed."
 
 #: ../help/C/synaptic.xml:1839(para)
-msgid "To show all broken packages choose the <emphasis>Broken</emphasis> filter."
+msgid "To show all broken packages, choose the <emphasis>Broken</emphasis> filter."
 msgstr "To show all broken packages, choose the <emphasis>Broken</emphasis> filter."
 
 #: ../help/C/synaptic.xml:1844(para)
-msgid "To correct the broken packages perform the following steps: choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Fix Broken Packages</guimenuitem></menuchoice> from the menu."
+msgid "To correct the broken packages, perform the following steps: choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Fix Broken Packages</guimenuitem></menuchoice> from the menu."
 msgstr "To correct the broken packages, perform the following steps: choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Fix Broken Packages</guimenuitem></menuchoice> from the menu."
 
 #: ../help/C/synaptic.xml:1852(para)
@@ -966,7 +966,7 @@ msgid "Apply the marked changes to actually fix the packages: <placeholder-1/>"
 msgstr "Apply the marked changes to actually fix the packages: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:1884(para)
-msgid "You will be asked for confirmation. Check the summarized changes that will be applied. To continue with the actual repair confirm the changes click on <guibutton>Apply</guibutton>"
+msgid "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual repair, confirm the changes by clicking on <guibutton>Apply</guibutton>"
 msgstr "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual repair, confirm the changes by clicking on <guibutton>Apply</guibutton>"
 
 #: ../help/C/synaptic.xml:1909(title)
@@ -978,15 +978,15 @@ msgid "Packages are made available through so called <emphasis>repositories</emp
 msgstr "Packages are made available through so called <emphasis>repositories</emphasis>. The repository contains the packages and an index which includes some basic information about the packages, e.g. required dependencies or a short description."
 
 #: ../help/C/synaptic.xml:1916(para)
-msgid "Repositories can be located on many medias: CD-Rom/DVD, local hard disk, the Web (http,ftp) or remote file system (nfs)."
-msgstr "Repositories can be located on many medias: CD-Rom/DVD, local hard disk, the Web (http,ftp) or remote file system (nfs)."
+msgid "Repositories can be located on multiple media types: CD-Rom/DVD, local hard disk, the Web (http,ftp) or remote file system (nfs)."
+msgstr "Repositories can be located on multiple media types: CD-Rom/DVD, local hard disk, the Web (http,ftp) or remote file system (nfs)."
 
 #: ../help/C/synaptic.xml:1923(title)
 msgid "To Reload the Package Information"
 msgstr "To Reload the Package Information"
 
 #: ../help/C/synaptic.xml:1924(para)
-msgid "To collect the list of all available packages from the repositories choose one of the following methods:"
+msgid "To collect the list of all available packages from the repositories, choose one of the following methods:"
 msgstr "To collect the list of all available packages from the repositories, choose one of the following methods:"
 
 #: ../help/C/synaptic.xml:1944(title)
@@ -1006,7 +1006,7 @@ msgid "Repository Preferences"
 msgstr "Repository Preferences"
 
 #: ../help/C/synaptic.xml:1962(phrase)
-msgid "Shows the repository preferences"
+msgid "Shows the repository preferences."
 msgstr "Shows the repository preferences."
 
 #: ../help/C/synaptic.xml:1973(title)
@@ -1058,7 +1058,7 @@ msgid "rpmdir-src"
 msgstr "rpmdir-src"
 
 #: ../help/C/synaptic.xml:2007(entry)
-msgid "The first elements describes the type of the repository. Possible values are <placeholder-1/> (Debian binary packages), <placeholder-2/>(Debian source packages), <placeholder-3/> (RPM binary packages), <placeholder-4/> (Redhat source packages), <placeholder-5/> (folder that contains RPM binary packages) and <placeholder-6/> (folder that contains RPM source packages)."
+msgid "The first element describes the type of the repository. Possible values are <placeholder-1/> (Debian binary packages), <placeholder-2/>(Debian source packages), <placeholder-3/> (RPM binary packages), <placeholder-4/> (Redhat source packages), <placeholder-5/> (folder that contains RPM binary packages) and <placeholder-6/> (folder that contains RPM source packages)."
 msgstr "The first element describes the type of the repository. Possible values are <placeholder-1/> (Debian binary packages), <placeholder-2/>(Debian source packages), <placeholder-3/> (RPM binary packages), <placeholder-4/> (Redhat source packages), <placeholder-5/> (folder that contains RPM binary packages) and <placeholder-6/> (folder that contains RPM source packages)."
 
 #: ../help/C/synaptic.xml:2017(entry)
@@ -1078,7 +1078,7 @@ msgid "Debian Developer's Reference"
 msgstr "Debian Developer's Reference"
 
 #: ../help/C/synaptic.xml:2030(entry)
-msgid "The third element describes the distribution for which the packages are made for, see the <placeholder-1/> for more details on distributions of Debian."
+msgid "The third element describes the distribution for which the packages are made - see the <placeholder-1/> for more details on distributions of Debian."
 msgstr "The third element describes the distribution for which the packages are made - see the <placeholder-1/> for more details on distributions of Debian."
 
 #: ../help/C/synaptic.xml:2038(entry) ../help/C/synaptic.xml:2044(emphasis)
@@ -1094,7 +1094,7 @@ msgid "non-free"
 msgstr "non-free"
 
 #: ../help/C/synaptic.xml:2041(entry)
-msgid "The forth element describes sections of the repository that should be included. By default official Debian repositories are separated into the sections <placeholder-1/>, <placeholder-2/> and <placeholder-3/>, see the <placeholder-4/> for more details on sections of Debian."
+msgid "The forth element describes sections of the repository that should be included. By default, official Debian repositories are separated into the sections <placeholder-1/>, <placeholder-2/> and <placeholder-3/>; see the <placeholder-4/> for more details on sections of Debian."
 msgstr "The forth element describes sections of the repository that should be included. By default, official Debian repositories are separated into the sections <placeholder-1/>, <placeholder-2/> and <placeholder-3/>; see the <placeholder-4/> for more details on sections of Debian."
 
 #: ../help/C/synaptic.xml:2055(para)
@@ -1106,7 +1106,7 @@ msgid "Custom Filters"
 msgstr "Custom Filters"
 
 #: ../help/C/synaptic.xml:2063(para)
-msgid "Filters enable you to narrow down the list of shown packages by a variety of package attributes."
+msgid "Filters enable you to narrow down the list of shown packages, by a variety of package attributes."
 msgstr "Filters enable you to narrow down the list of shown packages, by a variety of package attributes."
 
 #: ../help/C/synaptic.xml:2066(para)
@@ -1158,7 +1158,7 @@ msgid "Display all packages that can be upgraded to a later upstream version."
 msgstr "Display all packages that can be upgraded to a later upstream version."
 
 #: ../help/C/synaptic.xml:2123(para)
-msgid "Because of some interface changes the set of predefined filters changed, too. The old and deprecated filters are not removed automatically by Synaptic."
+msgid "Because of some interface changes, the set of predefined filters changed too. The old and deprecated filters are not removed automatically by Synaptic."
 msgstr "Because of some interface changes, the set of predefined filters changed too. The old and deprecated filters are not removed automatically by Synaptic."
 
 #: ../help/C/synaptic.xml:2129(title)
@@ -1170,7 +1170,7 @@ msgid "Install"
 msgstr "Install"
 
 #: ../help/C/synaptic.xml:2146(entry)
-msgid "Display only currently installed packages."
+msgid "Only display currently installed packages."
 msgstr "Only display currently installed packages."
 
 #: ../help/C/synaptic.xml:2151(entry)
@@ -1178,7 +1178,7 @@ msgid "Not installed"
 msgstr "Not installed"
 
 #: ../help/C/synaptic.xml:2152(entry)
-msgid "Display only currently not installed packages."
+msgid "Only display packages which aren't currently installed."
 msgstr "Only display packages which aren't currently installed."
 
 #: ../help/C/synaptic.xml:2157(entry)
@@ -1186,7 +1186,7 @@ msgid "Upgradable"
 msgstr "Upgradable"
 
 #: ../help/C/synaptic.xml:2158(entry)
-msgid "Display only packages with a later version available."
+msgid "Only display packages with a later version available."
 msgstr "Only display packages with a later version available."
 
 #: ../help/C/synaptic.xml:2169(entry)
@@ -1194,7 +1194,7 @@ msgid "Programmed Changes"
 msgstr "Programmed Changes"
 
 #: ../help/C/synaptic.xml:2170(entry)
-msgid "Display only packages marked to be modified."
+msgid "Only display packages marked to be modified."
 msgstr "Only display packages marked to be modified."
 
 #: ../help/C/synaptic.xml:2175(entry)
@@ -1202,7 +1202,7 @@ msgid "New in archive"
 msgstr "New in archive"
 
 #: ../help/C/synaptic.xml:2176(entry)
-msgid "Display only new packages since the last repository update."
+msgid "Only display packages which are new since the last repository update."
 msgstr "Only display packages which are new since the last repository update."
 
 #: ../help/C/synaptic.xml:2182(entry)
@@ -1210,11 +1210,11 @@ msgid "Residual"
 msgstr "Residual"
 
 #: ../help/C/synaptic.xml:2183(entry)
-msgid "Display only former installed packages that left data or configuration files on the system."
+msgid "Only display formerly installed packages that left data or configuration files on the system."
 msgstr "Only display formerly installed packages that left data or configuration files on the system."
 
 #: ../help/C/synaptic.xml:2190(entry)
-msgid "Display only packages that can be configured through the debian package configuration system, so called debconf."
+msgid "Only display packages that can be configured through the debian package configuration system, so called debconf."
 msgstr "Only display packages that can be configured through the debian package configuration system, so called debconf."
 
 #: ../help/C/synaptic.xml:2196(entry)
@@ -1222,7 +1222,7 @@ msgid "Obsolete or locally installed"
 msgstr "Obsolete or locally installed"
 
 #: ../help/C/synaptic.xml:2197(entry)
-msgid "Display only packages that are not (for longer) included in one of the specified repositories."
+msgid "Only display packages which are no longer included in one of the specified repositories."
 msgstr "Only display packages which are no longer included in one of the specified repositories."
 
 #: ../help/C/synaptic.xml:2203(entry)
@@ -1238,12 +1238,12 @@ msgid "To Apply Filters"
 msgstr "To Apply Filters"
 
 #: ../help/C/synaptic.xml:2214(para)
-msgid "To apply a filter follow these steps:"
+msgid "To apply a filter, follow these steps:"
 msgstr "To apply a filter, follow these steps:"
 
 #: ../help/C/synaptic.xml:2219(para)
-msgid "Choose <guibutton>Custom Filters</guibutton> from the category combobox in the main window."
-msgstr "Choose <guibutton>Custom Filters</guibutton> from the category combobox in the main window."
+msgid "Choose <guibutton>Custom Filters</guibutton> from the category combo box in the main window."
+msgstr "Choose <guibutton>Custom Filters</guibutton> from the category combo box in the main window."
 
 #: ../help/C/synaptic.xml:2225(para)
 msgid "Choose the wished filter from the <xref linkend=\"synaptic-win-selector\"/>."
@@ -1274,7 +1274,7 @@ msgid "The filter editor contains the following components:"
 msgstr "The filter editor contains the following components:"
 
 #: ../help/C/synaptic.xml:2267(term)
-msgid "List of Filter"
+msgid "Filter list"
 msgstr "Filter list"
 
 #: ../help/C/synaptic.xml:2271(para)
@@ -1286,7 +1286,7 @@ msgid "Rules"
 msgstr "Rules"
 
 #: ../help/C/synaptic.xml:2281(para)
-msgid "Rules allow you to define which packages should be shown in the list. A package has to fulfill all selected criteria."
+msgid "Rules allow you to define which packages should be shown in the list. A package has to fulfil all selected criteria."
 msgstr "Rules allow you to define which packages should be shown in the list. A package has to fulfil all selected criteria."
 
 #: ../help/C/synaptic.xml:2291(para)
@@ -1338,19 +1338,19 @@ msgid "Use a locale supported by Xlib."
 msgstr "Use a locale supported by Xlib."
 
 #: ../help/C/synaptic.xml:2572(entry)
-msgid "A failed installation blocks further operations in synaptic"
+msgid "A failed installation is blocking further operations in synaptic!"
 msgstr "A failed installation is blocking further operations in synaptic!"
 
 #: ../help/C/synaptic.xml:2576(para)
-msgid "Under some rare circumstances the actual installation or removal of a package can fail. As a consequence all other marked changes are canceled, too."
+msgid "Under some rare circumstances, the actual installation or removal of a package can fail. As a consequence, all other marked changes are cancelled too."
 msgstr "Under some rare circumstances, the actual installation or removal of a package can fail. As a consequence, all other marked changes are cancelled too."
 
 #: ../help/C/synaptic.xml:2580(para)
-msgid "<application>Synaptic Package Manager</application> requires a clear environment with no half installed packages to perform additional changes. But at the moment there is no way to continue canceled installations within <application>Synaptic Package Manager</application>."
-msgstr "<application>Synaptic Package Manager</application> requires a clear environment with no half-installed packages, to perform additional changes. But at the moment, there is no way to continue cancelled installations within <application>Synaptic Package Manager</application>."
+msgid "<application>Synaptic Package Manager</application> requires a clear environment with no half-installed packages to perform additional changes. But at the moment, there is no way to continue cancelled installations within <application>Synaptic Package Manager</application>."
+msgstr "<application>Synaptic Package Manager</application> requires a clear environment with no half-installed packages to perform additional changes. But at the moment, there is no way to continue cancelled installations within <application>Synaptic Package Manager</application>."
 
 #: ../help/C/synaptic.xml:2586(para)
-msgid "To fix this situation type the following command in a terminal, then press <keycap>Return</keycap>:"
+msgid "To fix this situation, type the following command in a terminal, then press <keycap>Return</keycap>:"
 msgstr "To fix this situation, type the following command in a terminal, then press <keycap>Return</keycap>:"
 
 #: ../help/C/synaptic.xml:2590(command)
@@ -1362,7 +1362,7 @@ msgid "Keyboard Shortcuts"
 msgstr "Keyboard Shortcuts"
 
 #: ../help/C/synaptic.xml:2603(para)
-msgid "List of all global short cuts in <application>Synaptic Package Manager</application>:"
+msgid "List of all global shortcuts in <application>Synaptic Package Manager</application>:"
 msgstr "List of all global shortcuts in <application>Synaptic Package Manager</application>:"
 
 #: ../help/C/synaptic.xml:2613(entry)
@@ -1455,16 +1455,16 @@ msgid "E"
 msgstr "E"
 
 #: ../help/C/synaptic.xml:2693(entry)
-msgid "Undo the last status change to a package and to the therefor required dependencies"
-msgstr "Undo the last status change to a package and the consequently required dependencies"
+msgid "Undo the last status change to a package and any resulting dependency changes"
+msgstr "Undo the last status change to a package and any resulting dependency changes"
 
 #: ../help/C/synaptic.xml:2698(keycap) ../help/C/synaptic.xml:2708(keycap)
 msgid "Z"
 msgstr "Z"
 
 #: ../help/C/synaptic.xml:2702(entry)
-msgid "Redo the last reverted status change to a package and to the therefor required dependencies"
-msgstr "Redo the last reverted status change to a package and to the consequently required dependencies"
+msgid "Redo the last reverted status change to a package and any resulting dependency changes"
+msgstr "Redo the last reverted status change to a package and any resulting dependency changes"
 
 #: ../help/C/synaptic.xml:2712(entry)
 msgid "Apply all marked changes"
@@ -1503,7 +1503,7 @@ msgid "To report a bug or make a suggestion regarding <application>Synaptic Pack
 msgstr "To report a bug or make a suggestion regarding <application>Synaptic Package Manager</application> or this manual, use the bug report system on the <ulink url=\"https://github.com/mvo5/synaptic/wiki\" type=\"http\">Synaptic Web Site</ulink>, contact the mailing list <email>synaptic@nongnu.org</email> or join the IRC channel #synaptic on irc.freenode.org."
 
 #: ../help/C/synaptic.xml:2757(para)
-msgid "This program is distributed under the terms of the GNU Public license as published by the Free Software; either version 2 of the License, or (at your option) later version. A copy of this license can be found in , or in the file included with the source code of this program."
+msgid "This program is distributed under the terms of the GNU Public license as published by the Free Software; either version 2 of the License, or (at your option) a later version. A copy of this licence can be found in , or in the file included with, the source code of this program."
 msgstr "This program is distributed under the terms of the GNU Public license as published by the Free Software; either version 2 of the License, or (at your option) a later version. A copy of this licence can be found in , or in the file included with, the source code of this program."
 
 #. Put one translator per line, in the form of NAME <EMAIL>, YEAR1, YEAR2.

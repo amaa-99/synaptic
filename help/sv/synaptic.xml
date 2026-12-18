@@ -29,7 +29,7 @@
     </legalnotice>
     <legalnotice>
       <title>Återkoppling</title>
-      <para>To report a bug or make a suggestion regarding the <application>Synaptic Package Manager</application> or this manual, use the bug report system at <ulink url="https://github.com/mvo5/synaptic/wiki" type="http">Synaptic Web</ulink>, contact the mailing list <email>synaptic-devel@nongnu.org</email> join the IRC channel #synaptic on irc.freenode.org.</para>
+      <para>To report a bug or make a suggestion regarding the <application>Synaptic Package Manager</application> or this manual, use the bug report system at <ulink url="https://github.com/mvo5/synaptic/wiki" type="http">Synaptic Web</ulink>; contact the mailing list <email>synaptic-devel@nongnu.org</email> or join the IRC channel #synaptic on irc.freenode.org.</para>
       <!-- Translators may also add here feedback address for translation -->
     </legalnotice>
   </articleinfo>
@@ -46,7 +46,7 @@
     <title>Introduktion</title>
     <para>The <application>Synaptic Package Manager</application> enables you to install software onto your computer and to manage the software, that is already installed. The software is bundled in so called <emphasis>packages</emphasis>. A single application can even exist of several packages: e.g. the <application>Mozilla Internet Suite</application> is packaged to <emphasis>mozilla-browser</emphasis>, that contains the actual browser, and <emphasis>mozilla-mail</emphasis>, that contains the mail client (this example refers to Debian GNU/Linux and can be different on your distribution).</para>
     <para>Nearly all applications reuse the functionality of other applications or libraries (libraries only provide functions to other libraries or applications and are no stand alone applications) to avoid doubled efforts. So the most packages depend on other packages. The <application>Synaptic Package Manager</application> resolves the <emphasis>dependencies</emphasis> for you automatically.</para>
-    <para>Technically the <application>Synaptic Package Manager</application> is based on the package manager <application>APT</application> and provides functions, that are similar to the ones of the command line tool <command>apt-get</command> in a graphical environment.</para>
+    <para>Technically, the <application>Synaptic Package Manager</application> is based on the package manager <application>APT</application> and provides functions which are similar to the ones of the command line tool <command>apt-get</command>, but in a graphical environment.</para>
     <para>In detail <application>Synaptic Package Manager</application> provides the following features: <itemizedlist><listitem><para>Installera, ta bort, konfigurera, uppgradera och nedgradera ett eller flera paket.</para></listitem><listitem><para>Uppgradera hela ditt system.</para></listitem><listitem><para>Hantera paketförråd.</para></listitem><listitem><para>Sök paket efter namn, beskrivning och flera andra attribut.</para></listitem><listitem><para>Välj paket efter status, sektion, namn eller ett anpassat filter.</para></listitem><listitem><para>Sortera paket efter namn, status, storlek eller version.</para></listitem><listitem><para>Bläddra bland tillgänglig dokumentation som relaterar till ett paket.</para></listitem><listitem><para>Lås paket till den aktuella versionen.</para></listitem><listitem><para>Tvinga installationen av en specifik paketversion.</para></listitem></itemizedlist></para>
     <note>
       <para>Du behöver root-rättigheter för att installera eller ta bort programvarupaket på din dator.</para>
@@ -106,7 +106,7 @@
             </row>
             <row>
               <entry valign="top">Statuslist</entry>
-              <entry valign="top">Displays global informations about the status of <application>Synaptic Package Manager</application>.</entry>
+              <entry valign="top">Displays global information about the status of <application>Synaptic Package Manager</application>.</entry>
             </row>
           </tbody>
         </tgroup>
@@ -119,7 +119,7 @@
         <screenshot>
           <mediaobject>
             <imageobject><imagedata fileref="figures/synaptic-toolbar.png" format="PNG"/></imageobject>
-            <textobject><phrase>Shows the toolbar of the <application>Synaptic Package Manager</application> main window</phrase></textobject>
+            <textobject><phrase>Shows the toolbar of the <application>Synaptic Package Manager</application> main window.</phrase></textobject>
           </mediaobject>
         </screenshot>
       </figure>
@@ -181,7 +181,7 @@
       <title>Installera paket</title>
       <anchor id="anchor-installing" xreflabel="installing"/>
       <note>
-        <para>If different version of the same package are available <application>Synaptic Package Manager</application> will select the most applicable by default. To force the installation of a specific version that is different to the default one, see <xref linkend="synaptic-pkg-force"/>.</para>
+        <para>If different version of the same package are available, <application>Synaptic Package Manager</application> will select the most applicable by default. To force the installation of a specific version that is different to the default one, see <xref linkend="synaptic-pkg-force"/>.</para>
       </note>
       <para>Om du vill installera ett paket kan du genomföra följande steg:</para>
       <orderedlist>
@@ -408,10 +408,10 @@
         </listitem>
         <listitem>
           <para>Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice>.</para>
-          <para>The <application>Synaptic Package Manager</application> will reload the package information. You should now see, that the menu item <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice> is checked. Furthermore all actions in the menu <guimenu>Package</guimenu> are disabled now.</para>
+          <para>The <application>Synaptic Package Manager</application> will reload the package information. You should now see that the menu item <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice> is checked. Furthermore all actions in the menu <guimenu>Package</guimenu> are disabled now.</para>
         </listitem>
       </orderedlist>
-      <para>To unlock the package uncheck <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice>.</para>
+      <para>To unlock the package, uncheck <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice>.</para>
     </sect2>
     <sect2 id="synaptic-pkg-force">
       <title>Tvinga installation av en specifik version</title>
@@ -453,7 +453,7 @@
       <tip>
         <para>För att visa alla trasiga paket, välj filtret <emphasis>Trasiga</emphasis>.</para>
       </tip>
-      <para>To correct the broken packages perform the following steps: choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Fix Broken Packages</guimenuitem></menuchoice> from the menu.</para>
+      <para>To correct the broken packages, perform the following steps: choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Fix Broken Packages</guimenuitem></menuchoice> from the menu.</para>
       <orderedlist>
         <listitem>
           <para>Choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Fix Broken Packages</guimenuitem></menuchoice> from the menu.</para>
@@ -709,11 +709,11 @@
   </sect1>
   <sect1 id="synaptic-bugs">
     <title>Kända fel och begränsningar</title>
-    <para><table frame="topbot" id="synaptic-bugs-table"><title>Kända problem och lösningar</title><tgroup cols="2" colsep="0" rowsep="0"><colspec colname="COLSPEC0" colwidth="30*"/><colspec colname="COLSPEC1" colwidth="70*"/><thead><row rowsep="1"><entry valign="top" align="left">Problem</entry><entry valign="top" align="left">Lösningar</entry></row></thead><tbody><row><entry valign="top">Lokalen stöds inte</entry><entry valign="top">Använd en lokal som stöds av Xlib.</entry></row><row><entry valign="top">En misslyckad installation blockerar ytterligare åtgärder i Synaptic</entry><entry valign="top"><para>Under vissa sällsynta situationer kan installationen eller borttagningen av ett paket misslyckades. Som en konsekvens av detta kommer alla andra markerade ändringar att avbrytas.</para> <para><application>Synaptic Package Manager</application> requires a clear environment with no half installed packages to perform additional changes. But at the moment there is no way to continue canceled installations within <application>Synaptic Package Manager</application>.</para> <para>För att rätta till denna situation, skriv in följande kommando i en terminal, tryck sedan <keycap>Return</keycap>:</para> <command>apt-get install -f</command></entry></row></tbody></tgroup></table></para>
+    <para><table frame="topbot" id="synaptic-bugs-table"><title>Kända problem och lösningar</title><tgroup cols="2" colsep="0" rowsep="0"><colspec colname="COLSPEC0" colwidth="30*"/><colspec colname="COLSPEC1" colwidth="70*"/><thead><row rowsep="1"><entry valign="top" align="left">Problem</entry><entry valign="top" align="left">Lösningar</entry></row></thead><tbody><row><entry valign="top">Lokalen stöds inte</entry><entry valign="top">Använd en lokal som stöds av Xlib.</entry></row><row><entry valign="top">En misslyckad installation blockerar ytterligare åtgärder i Synaptic</entry><entry valign="top"><para>Under vissa sällsynta situationer kan installationen eller borttagningen av ett paket misslyckades. Som en konsekvens av detta kommer alla andra markerade ändringar att avbrytas.</para> <para><application>Synaptic Package Manager</application> requires a clear environment with no half-installed packages to perform additional changes. But at the moment, there is no way to continue cancelled installations within <application>Synaptic Package Manager</application>.</para> <para>För att rätta till denna situation, skriv in följande kommando i en terminal, tryck sedan <keycap>Return</keycap>:</para> <command>apt-get install -f</command></entry></row></tbody></tgroup></table></para>
   </sect1>
   <sect1 id="synaptic-shortcuts">
     <title>Tangentbordsgenvägar</title>
-    <para>List of all global short cuts in <application>Synaptic Package Manager</application>:</para>
+    <para>List of all global shortcuts in <application>Synaptic Package Manager</application>:</para>
     <informaltable frame="none" id="synaptic-shortcuts-table">
       <tgroup cols="2" colsep="0" rowsep="0">
         <colspec colname="COLSPEC0" colwidth="30*"/>

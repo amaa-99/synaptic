@@ -97,7 +97,7 @@ msgid "Feedback"
 msgstr "Povratne informacije"
 
 #: ../help/C/synaptic.xml:56(para)
-msgid "To report a bug or make a suggestion regarding the <application>Synaptic Package Manager</application> or this manual, use the bug report system at <ulink url=\"https://github.com/mvo5/synaptic/wiki\" type=\"http\">Synaptic Web</ulink>, contact the mailing list <email>synaptic-devel@nongnu.org</email> join the IRC channel #synaptic on irc.freenode.org."
+msgid "To report a bug or make a suggestion regarding the <application>Synaptic Package Manager</application> or this manual, use the bug report system at <ulink url=\"https://github.com/mvo5/synaptic/wiki\" type=\"http\">Synaptic Web</ulink>; contact the mailing list <email>synaptic-devel@nongnu.org</email> or join the IRC channel #synaptic on irc.freenode.org."
 msgstr "Za prijavu greške ili prijedloga za  <application>Synaptic upravitelja paketima</application> ili ovog priručnika, koristite sustav za prijavu grešaka na <ulink url=\"https://github.com/mvo5/synaptic/wiki\" type=\"http\">Synaptic web</ulink>, kontaktirajte mailing listu <email>synaptic-devel@nongnu.org</email> pridružite se IRC kanalu #synaptic na irc.freenode.org."
 
 #: ../help/C/synaptic.xml:70(primary)
@@ -117,15 +117,15 @@ msgid "Introduction"
 msgstr "Uvod"
 
 #: ../help/C/synaptic.xml:81(para)
-msgid "The <application>Synaptic Package Manager</application> enables you to install software onto your computer and to manage the software, that is already installed. The software is bundled in so called <emphasis>packages</emphasis>. A single application can even exist of several packages: e.g. the <application>Mozilla Internet Suite</application> is packaged to <emphasis>mozilla-browser</emphasis>, that contains the actual browser, and <emphasis>mozilla-mail </emphasis>, that contains the mail client (this example refers to Debian GNU/Linux and can be different on your distribution)."
+msgid "The <application>Synaptic Package Manager</application> enables you to install software onto your computer and to manage software that is already installed. The software is bundled into so called <emphasis>packages</emphasis>. A single application can have multiple packages as <emphasis>dependencies</emphasis> which are needed in order for it to run correctly, or to increase functionality."
 msgstr "<application>Synaptic upravitelj paketima</application> omogućuje vam instalaciju i upravljanje instaliranim softverom na vašem računalu. Softver se isporučuje pomoću tzv. <emphasis>paketima</emphasis>. Jedna aplikacija može postojati u nekoliko paketa: npr. <application>Mozilla Internet Suite</application> je pakirana u <emphasis>mozilla-browser</emphasis>, koja sadrži preglednik, i <emphasis>mozilla-mail </emphasis>, koja sadrži klijent za poštu (ovaj primjer se odnosi na Debian GNU/Linux i može biti drugačija zavisno o vašoj distribuciji)."
 
 #: ../help/C/synaptic.xml:89(para)
-msgid "Nearly all applications reuse the functionality of other applications or libraries (libraries only provide functions to other libraries or applications and are no stand alone applications) to avoid doubled efforts. So the most packages depend on other packages. The <application>Synaptic Package Manager</application> resolves the <emphasis> dependencies</emphasis> for you automatically."
+msgid "Nearly all applications reuse the functionality of other applications or libraries (libraries only provide functions to other libraries or applications and are no stand alone applications) to avoid doubled efforts. So, most packages depend on other packages. The <application>Synaptic Package Manager</application> resolves the <emphasis> dependencies</emphasis> for you automatically."
 msgstr "Gotovo sve aplikacije ponovno koriste funkcionalnost drugih aplikacija ili biblioteka (biblioteke samo pružaju funkcije ostalim bibliotekama ili aplikacijama i nisu zasebne aplikacije) kako bi izbjegle dvostruke radnje. Stoga većina paketa ovisi o drugim paketima. <application>Synaptic upravitelj paketima</application> automatski razrješava <emphasis> zavisnosti</emphasis> umjesto vas."
 
 #: ../help/C/synaptic.xml:95(para)
-msgid "Technically the <application>Synaptic Package Manager</application> is based on the package manager <application>APT</application> and provides functions, that are similar to the ones of the command line tool <command>apt-get</command> in a graphical environment."
+msgid "Technically, the <application>Synaptic Package Manager</application> is based on the package manager <application>APT</application> and provides functions which are similar to the ones of the command line tool <command>apt-get</command>, but in a graphical environment."
 msgstr "Tehnički <application>Synaptic upravitelj paketima</application> je temeljen na paketnom upravitelju <application>APT</application> i pruža funkcije, koje su slične onima u alatu naredbenog redka <command>apt-get</command> u grafičkom okruženju."
 
 #: ../help/C/synaptic.xml:104(para)
@@ -165,7 +165,7 @@ msgid "Force the installation of a specific package version."
 msgstr "Odabir instalacije određene inačice paketa."
 
 #: ../help/C/synaptic.xml:99(para)
-msgid "In detail <application>Synaptic Package Manager</application> provides the following features: <placeholder-1/>"
+msgid "In detail, <application>Synaptic Package Manager</application> provides the following features: <placeholder-1/>"
 msgstr "Opširnije <application>Synaptic upravitelj paketima</application> pruža sljedeće značajke: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:151(para)
@@ -205,7 +205,7 @@ msgid "You can start <application>Synaptic Package Manager</application> in the 
 msgstr "Može pokrenuti  <application>Synaptic upravitelj paketima</application> na sljedeće načine: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:205(para)
-msgid "You can render your system unusable."
+msgid "You can render your system unusable!"
 msgstr "Možete učiniti vaš sustav neupotrebljivim."
 
 #: ../help/C/synaptic.xml:208(para)
@@ -270,7 +270,7 @@ msgid "Category selector"
 msgstr "Odabiratelj kategorija"
 
 #: ../help/C/synaptic.xml:283(entry)
-msgid "Provides categories to narrow down the list of shown listed packages."
+msgid "Provides categories to narrow down the list of packages shown."
 msgstr "Omogućuje kategorije za sužavanje popisa prikazanih paketa."
 
 #: ../help/C/synaptic.xml:289(entry)
@@ -294,7 +294,7 @@ msgid "Statusbar"
 msgstr "Statusna traka"
 
 #: ../help/C/synaptic.xml:303(entry)
-msgid "Displays global informations about the status of <application>Synaptic Package Manager</application>."
+msgid "Displays global information about the status of <application>Synaptic Package Manager</application>."
 msgstr "Prikazuje opće informacije o stanju <application>Synaptic upravitelj paketima</application>."
 
 #: ../help/C/synaptic.xml:317(title)
@@ -302,7 +302,7 @@ msgid "<application>Synaptic Package Manager</application> toolbar"
 msgstr "Alatna traka <application>Synaptic upravitelj paketima</application>"
 
 #: ../help/C/synaptic.xml:325(phrase)
-msgid "Shows the toolbar of the <application>Synaptic Package Manager</application> main window"
+msgid "Shows the toolbar of the <application>Synaptic Package Manager</application> main window."
 msgstr "Prikazuje alatnu traku glavnog prozora <application>Synaptic upravitelj paketima</application>"
 
 #: ../help/C/synaptic.xml:338(term)
@@ -354,7 +354,7 @@ msgid "Category Selector"
 msgstr "Odabiratelj kategorija"
 
 #: ../help/C/synaptic.xml:394(para)
-msgid "The selector on the left side allows you to narrow down the packages, that are shown in the <xref linkend=\"synaptic-win-list\"/> by categories."
+msgid "The selector on the left side allows you to narrow down the packages shown in the <xref linkend=\"synaptic-win-list\"/>, by categories."
 msgstr "Odabiratelj na lijevoj strani omogućuje vam suziti odabir paketa, koji su prikazani u <xref linkend=\"synaptic-win-list\"/> prema kategorijama."
 
 #: ../help/C/synaptic.xml:408(phrase)
@@ -419,11 +419,11 @@ msgid "Shows the package list in the <application>Synaptic Package Manager</appl
 msgstr "Prikazuje popis paketa glavnog prozora <application>Synaptic upravitelja paketima</application>."
 
 #: ../help/C/synaptic.xml:505(para)
-msgid "The used status icons are explained in the icon legend. To open the legend choose <menuchoice><guimenu>Help</guimenu><guimenuitem>Icon Legend</guimenuitem></menuchoice> from the menu."
+msgid "The used status icons are explained in the icon legend. To open the legend, choose <menuchoice><guimenu>Help</guimenu><guimenuitem>Icon Legend</guimenuitem></menuchoice> from the menu."
 msgstr "Stanje ikona korištenja je objašnjeno u opisu ikona. Za otvaranje opisa odaberite iz izbornika <menuchoice><guimenu>Pomoć</guimenu><guimenuitem>Opis ikona</guimenuitem></menuchoice>."
 
 #: ../help/C/synaptic.xml:514(para)
-msgid "The column order and the used colors can be changed in the preferences."
+msgid "The column order and the colors used can be changed in the preferences."
 msgstr "Poredak stupaca i boje korištenja mogu se promijeniti u osobitostima."
 
 #: ../help/C/synaptic.xml:522(title)
@@ -431,15 +431,15 @@ msgid "Package Properties"
 msgstr "Svojstva paketa"
 
 #: ../help/C/synaptic.xml:529(para)
-msgid "Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Properties</guimenuitem></menuchoice> from the menu"
+msgid "Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Properties</guimenuitem></menuchoice> from the menu."
 msgstr "Odaberite iz izbornika <menuchoice><guimenu>Paket</guimenu><guimenuitem>Svojstva</guimenuitem></menuchoice>"
 
 #: ../help/C/synaptic.xml:535(para)
-msgid "Click on <guibutton>Properties</guibutton> in the toolbar"
+msgid "Click on <guibutton>Properties</guibutton> in the toolbar."
 msgstr "Kliknite na <guibutton>Svojstva</guibutton> u alatnoj traci"
 
 #: ../help/C/synaptic.xml:540(para)
-msgid "Press the key combination <keycombo><keycap>Ctrl</keycap><keycap>O</keycap></keycombo>"
+msgid "Press the key combination <keycombo><keycap>Ctrl</keycap><keycap>O</keycap></keycombo>."
 msgstr "Pritisnite kombinaciju tipki <keycombo><keycap>Ctrl</keycap><keycap>O</keycap></keycombo>"
 
 #: ../help/C/synaptic.xml:524(para)
@@ -471,7 +471,7 @@ msgid "This chapter covers the basic actions <xref linkend=\"anchor-installing\"
 msgstr "Ovo poglavlje obuhvaća osnovne radnje <xref linkend=\"anchor-installing\"/>, <xref linkend=\"anchor-removing\"/> i <xref linkend=\"anchor-upgrading\"/> paketa."
 
 #: ../help/C/synaptic.xml:799(para)
-msgid "Furthermore performing a <xref linkend=\"anchor-dist-upgrade\"/>, <xref linkend=\"anchor-dwww\"/> the online documentation, <xref linkend=\"anchor-changelog\"/> the changelog and the advanced actions <xref linkend=\"anchor-force\"/> the installation of a specific package version, <xref linkend=\"anchor-lock\"/> a package to the current version are described."
+msgid "Furthermore, performing a <xref linkend=\"anchor-dist-upgrade\"/>, <xref linkend=\"anchor-dwww\"/> the online documentation, <xref linkend=\"anchor-changelog\"/> the changelog and the advanced actions <xref linkend=\"anchor-force\"/> the installation of a specific package version, <xref linkend=\"anchor-lock\"/> a package to the current version are described."
 msgstr "Nadalje izvođenje <xref linkend=\"anchor-dist-upgrade\"/>, <xref linkend=\"anchor-dwww\"/> dokumentacije na internetu, <xref linkend=\"anchor-changelog\"/> zapisa promjena i naprednih radnja <xref linkend=\"anchor-force\"/> instalacije određene inačice paketa, <xref linkend=\"anchor-lock\"/> paketa na trenutnu inačicu su opisani."
 
 #: ../help/C/synaptic.xml:808(title)
@@ -479,11 +479,11 @@ msgid "To Install Packages"
 msgstr "Instalacija paketa"
 
 #: ../help/C/synaptic.xml:813(para)
-msgid "If different version of the same package are available <application>Synaptic Package Manager</application> will select the most applicable by default. To force the installation of a specific version that is different to the default one, see <xref linkend=\"synaptic-pkg-force\"/>."
+msgid "If different version of the same package are available, <application>Synaptic Package Manager</application> will select the most applicable by default. To force the installation of a specific version that is different to the default one, see <xref linkend=\"synaptic-pkg-force\"/>."
 msgstr "Ako je dostupna drugačija inačica istog paketa <application>Synaptic upravitelj paketima</application> će uobičajeno odabrati najprikladniju inačicu. Kako bi odabrali instalaciju određene inačice drugačije od uobičajene, pogledajte <xref linkend=\"synaptic-pkg-force\"/>."
 
 #: ../help/C/synaptic.xml:820(para)
-msgid "If you want to install a package perform the following steps:"
+msgid "If you want to install a package, perform the following steps:"
 msgstr "Ako želite instalirati paket obavite sljedeće korake:"
 
 #: ../help/C/synaptic.xml:830(para) ../help/C/synaptic.xml:1087(para)
@@ -505,7 +505,7 @@ msgstr "Pritisnite kombinaciju tipki <keycombo><keycap>Ctrl</keycap><keycap>R</k
 
 #: ../help/C/synaptic.xml:825(para) ../help/C/synaptic.xml:1082(para)
 #: ../help/C/synaptic.xml:1260(para) ../help/C/synaptic.xml:1743(para)
-msgid "Reload the package information to be aware of the latest versions available: <placeholder-1/>"
+msgid "Reload the package information to be made aware of the latest versions available: <placeholder-1/>"
 msgstr "Učitajte informacije paketa  kako bi bila dostupna najnovija inačica: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:856(para)
@@ -533,7 +533,7 @@ msgid "Mark the package for installation: <placeholder-1/>"
 msgstr "Odaberite paket za instalaciju: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:891(para)
-msgid "If the installation of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes click on the button <guibutton>Mark </guibutton>."
+msgid "If the installation of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes, click on the button <guibutton>Mark </guibutton>."
 msgstr "Ako instalacija paketa zahtijeva dodatne promjene, biti ćete upitani za potvrdu. Kako bi isto odabrali dodatne promjene kliknite na tipku <guibutton>Odaberi </guibutton>."
 
 #: ../help/C/synaptic.xml:903(para) ../help/C/synaptic.xml:1031(para)
@@ -561,21 +561,21 @@ msgid "Apply the marked changes to actually install the package: <placeholder-1/
 msgstr "Primijenite odabrane promjene za instalaciju paketa: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:924(para)
-msgid "You will be asked for confirmation. Check the summarized changes that will be applied. To continue with the actual installation confirm the changes click on <guibutton>Apply</guibutton>."
+msgid "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual installation, confirm the changes by clicking on <guibutton>Apply</guibutton>."
 msgstr "Biti ćete upitani za potvrdu. Provjerite sažetak promjena koji će se primijeniti. Za nastavak trenutne instalacije potvrdite promjene klikom na <guibutton>Primijeni</guibutton>."
 
 #: ../help/C/synaptic.xml:930(para) ../help/C/synaptic.xml:1058(para)
 #: ../help/C/synaptic.xml:1186(para) ../help/C/synaptic.xml:1351(para)
 #: ../help/C/synaptic.xml:1503(para) ../help/C/synaptic.xml:1818(para)
 #: ../help/C/synaptic.xml:1890(para)
-msgid "During the processing of the changes you will see a progressbar. Wait until the changes have been applied. This can take some time depending on the number of changes. Afterwards you will be returned to the main window."
+msgid "During the processing of the changes, you will see a progress bar. Wait until the changes have been applied. This can take some time, depending on the number of changes. Afterwards, you will be returned to the main window."
 msgstr "Tijekom procesa promjena vidjet ćete traku napretka. To može potrajati neko vrijeme ovisno o broju promjena.  Nakon završetka biti ćete vraćeni u glavni prozor."
 
 #: ../help/C/synaptic.xml:936(para) ../help/C/synaptic.xml:1064(para)
 #: ../help/C/synaptic.xml:1192(para) ../help/C/synaptic.xml:1357(para)
 #: ../help/C/synaptic.xml:1509(para) ../help/C/synaptic.xml:1824(para)
 #: ../help/C/synaptic.xml:1896(para)
-msgid "The progressbar is not available on Debian system. Instead you will see a detailed terminal output."
+msgid "The progress bar is not available on a Debian system. Instead, you will see a detailed terminal output."
 msgstr "Traka napretka nije dostupna na Debian sustavima. Umjesto ćete vidjeti opširniji prikaz u terminalu."
 
 #: ../help/C/synaptic.xml:946(title)
@@ -587,11 +587,11 @@ msgid "Configuration files and user created data (e.g. a website in \"/var/www\"
 msgstr "Podešavanja paketa i korisnički stvoreni podaci (npr. web stranica u \"/var/www\") nisu uklonjeni iz sustava po zadanome."
 
 #: ../help/C/synaptic.xml:955(para)
-msgid "<emphasis>Debian only:</emphasis> You can change the default behavior in the preferences."
+msgid "<emphasis>Debian only:</emphasis> You can change the default behaviour in the preferences."
 msgstr "<emphasis>Samo za Debian:</emphasis> možete promijeniti uobičajeno ponašanje u osobitostima."
 
 #: ../help/C/synaptic.xml:958(para)
-msgid "<emphasis>Debian only:</emphasis> To remove all files related to the package choose <menuchoice><guimenuitem>Mark for Complete Removal</guimenuitem></menuchoice> instead of <menuchoice><guimenuitem>Mark for Removal</guimenuitem></menuchoice>."
+msgid "<emphasis>Debian only:</emphasis> To remove all files related to the package (e.g. configuration files) choose <menuchoice><guimenuitem>Mark for Complete Removal</guimenuitem></menuchoice> instead of <menuchoice><guimenuitem>Mark for Removal</guimenuitem></menuchoice>."
 msgstr "<emphasis>Samo za Debian:</emphasis> kako bi uklonili sve datoteke povezane s paketom odaberite <menuchoice><guimenuitem>Odaberi za potpuno uklanjanje</guimenuitem></menuchoice> umjesto <menuchoice><guimenuitem>Odaberi za uklanjanje</guimenuitem></menuchoice>."
 
 #. para>
@@ -606,7 +606,7 @@ msgstr "<emphasis>Samo za Debian:</emphasis> kako bi uklonili sve datoteke povez
 #. </note>
 #. </para
 #: ../help/C/synaptic.xml:977(para)
-msgid "To remove a package follow these steps:"
+msgid "To remove a package, follow these steps:"
 msgstr "Kako bi uklonili pakete slijedite ove korake:"
 
 #: ../help/C/synaptic.xml:986(para)
@@ -634,7 +634,7 @@ msgid "Mark the package for removal: <placeholder-1/>"
 msgstr "Odabir paketa za uklanjanje: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:1019(para)
-msgid "If the removal of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes click on the button <guibutton>Mark </guibutton>."
+msgid "If the removal of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes, click on the button <guibutton>Mark </guibutton>."
 msgstr "Ako uklanjanje paketa zahtijeva dodatne promjene, biti ćete upitani za potvrdu. Kako bi odabrali dodatne promjene kliknite na tipku <guibutton>Odaberi </guibutton>."
 
 #: ../help/C/synaptic.xml:1026(para)
@@ -642,7 +642,7 @@ msgid "Apply the marked changes to actually remove the package(s): <placeholder-
 msgstr "Primjenjivanje odabranih promjena za trenutno uklanjanje paketa: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:1052(para)
-msgid "You are asked for confirmation. Check the summarized changes that will be applied. To continue with the actual removal confirm the changes click on <guibutton>Apply</guibutton>."
+msgid "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual removal, confirm the changes by clicking on <guibutton>Apply</guibutton>."
 msgstr "Biti ćete upitani za potvrdu. Provjerite sažetak promjena koji će se primijeniti. Za nastavak trenutne instalacije potvrdite promjene klikom na <guibutton>Primijeni</guibutton>."
 
 #: ../help/C/synaptic.xml:1073(title)
@@ -650,7 +650,7 @@ msgid "To Upgrade Packages"
 msgstr "Nadogradnja paketa"
 
 #: ../help/C/synaptic.xml:1077(para)
-msgid "To upgrade a package follow these steps:"
+msgid "To upgrade a package, follow these steps:"
 msgstr "Za nadogradnju paketa slijedite ove korake:"
 
 #: ../help/C/synaptic.xml:1114(para)
@@ -678,7 +678,7 @@ msgid "Mark the package for upgrade: <placeholder-1/>"
 msgstr "Odaberite pakete za nadogradnju: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:1149(para)
-msgid "If the upgrade of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes click on the button <guibutton>Mark </guibutton>."
+msgid "If the upgrade of the package(s) requires additional changes, you will be asked for confirmation. To also mark the additional changes, click on the button <guibutton>Mark </guibutton>."
 msgstr "Ako nadogradnja paketa zahtijeva dodatne promjene, biti ćete upitani za potvrdu. Kako bi odabrali dodatne promjene kliknite na tipku <guibutton>Odaberi </guibutton>."
 
 #: ../help/C/synaptic.xml:1156(para)
@@ -686,7 +686,7 @@ msgid "Apply the marked changes to actually upgrade the package:"
 msgstr "Primijenite odabrane promjene za nadogradnju paketa:"
 
 #: ../help/C/synaptic.xml:1180(para) ../help/C/synaptic.xml:1345(para)
-msgid "You are asked for confirmation. Check the summarized changes that will be applied. To continue with the actual upgrade confirm the changes click on <guibutton>Apply</guibutton>."
+msgid "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual upgrade, confirm the changes by clicking on <guibutton>Apply</guibutton>."
 msgstr "Upitani ste za potvrdu. Provjerite sažetak promjena koje će se primijeniti. Za nastavak trenutne instalacije potvrdite promjene klikom na <guibutton>Primijeni</guibutton>."
 
 #: ../help/C/synaptic.xml:1200(para)
@@ -702,7 +702,7 @@ msgid "Default Upgrade"
 msgstr "Zadana nadogradnja"
 
 #: ../help/C/synaptic.xml:1221(para)
-msgid "The default upgrade method marks upgrades of installed packages only. If the later version of a package depends on not installed packages or conflicts with an already installed package, the upgrade will not be marked."
+msgid "The default upgrade method marks upgrades of installed packages only. If the later version of a package depends on packages which aren't installed or if it conflicts with an already installed package, the upgrade will not be marked."
 msgstr "Način zadane nadogradnje odabire samo nadogradnju instaliranih paketa. Ako najnovija inačica zavisnosti paketa zavisi o neinstaliranim paketima ili je u sukobu s već instaliranim paketom, nadogradnja se neće odabrati."
 
 #: ../help/C/synaptic.xml:1230(term)
@@ -718,7 +718,7 @@ msgid "Smart upgrade is also known as <emphasis>dist-upgrade</emphasis> in the c
 msgstr "Pametna nadogradnja još je poznata i kao <emphasis>dist-upgrade</emphasis> u apt-get alatu terminala."
 
 #: ../help/C/synaptic.xml:1247(para)
-msgid "Upgrades to a later operating system major releases have to be performed with the smart upgrade method, e.g. from Conectiva 9 to Conectiva 10 or from Debian Woody to Debian Sarge."
+msgid "Upgrades to a later operating system major release have to be performed with the smart upgrade method, e.g. from Conectiva 9 to Conectiva 10 or from Debian Woody to Debian Sarge."
 msgstr "Nadogradnja na glavno izdanje operativnog sustava mora se obaviti načinom pametne nadogradnje, npr. iz Conectiva 9 na Conectiva 10 ili iz Debian Woody na Debian Stretch."
 
 #: ../help/C/synaptic.xml:1213(para)
@@ -726,7 +726,7 @@ msgid "<application>Synaptic Package Manager</application> provides two methods 
 msgstr "<application>Synaptic upravitelj paketima</application> pruža dva način odabira paketa za nadogradnju: <placeholder-1/><placeholder-2/>"
 
 #: ../help/C/synaptic.xml:1255(para)
-msgid "To upgrade your system to the latest version follow these steps:"
+msgid "To upgrade your system to the latest version, follow these steps:"
 msgstr "Kako bi nadogradili svoj sustav na najnovije izdanje slijedite ove korake:"
 
 #: ../help/C/synaptic.xml:1291(para)
@@ -754,7 +754,7 @@ msgid "Apply the marked changes to actually upgrade the package(s): <placeholder
 msgstr "Primijenite odabrane promjene za trenutnu nadogradnju paketa: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:1366(para)
-msgid "You can change the default upgrade method for further upgrade in the preferences ."
+msgid "You can change the default upgrade method for future upgrades in the preferences."
 msgstr "Možete promijeniti zadani način nadogradnje za buduće nadogradnje u osobitostima."
 
 #: ../help/C/synaptic.xml:1466(title)
@@ -762,7 +762,7 @@ msgid "To Apply Marked Changes"
 msgstr "Primijenjivanje odabranih promjena"
 
 #: ../help/C/synaptic.xml:1469(para)
-msgid "To show packages that are marked for a status change only choose the \"Marked Changes\" filter, see <xref linkend=\"synaptic-filter-apply\"/>."
+msgid "To show packages that are marked for a status change, only choose the \"Marked Changes\" filter, see <xref linkend=\"synaptic-filter-apply\"/>."
 msgstr "Za prikaz paketa koji su odabrani odaberite filter \"Odabrane promjene\", pogledajte <xref linkend=\"synaptic-filter-apply\"/>."
 
 #: ../help/C/synaptic.xml:1476(para)
@@ -770,7 +770,7 @@ msgid "To apply marked changes: <placeholder-1/>"
 msgstr "Za primjenu odabranih promjena odaberite: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:1499(para)
-msgid "You are asked for confirmation. Check the summarized changes that will be applied. To confirm the changes click on the button <guibutton>Apply</guibutton>."
+msgid "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To confirm the changes, click on the button <guibutton>Apply</guibutton>."
 msgstr "Biti ćete upitani za potvrdu. Provjerite sažetak promjena koji će se primijeniti. Za nastavak trenutne instalacije potvrdite promjene klikom na <guibutton>Primijeni</guibutton>."
 
 #: ../help/C/synaptic.xml:1517(title)
@@ -814,7 +814,7 @@ msgid "Choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Undo</guimenuitem>
 msgstr "Odaberite iz glavnog izbornika <menuchoice><guimenu>Uredi</guimenu><guimenuitem>Vrati</guimenuitem></menuchoice>."
 
 #: ../help/C/synaptic.xml:1575(para)
-msgid "This step can be repeated. The maxmium number of undo operations can be set in the preferences. FIX link"
+msgid "This step can be repeated. The maximum number of undo operations can be set in the preferences."
 msgstr "Ovaj korak se može ponavljati. Najveći broj radnji vraćanja može biti postavljen u osobitostima."
 
 #: ../help/C/synaptic.xml:1585(title)
@@ -822,11 +822,11 @@ msgid "To Configure Packages (Debian only)"
 msgstr "Podešavanje paketa (samo za Debian)"
 
 #: ../help/C/synaptic.xml:1589(para)
-msgid "To use this feature you have to install the package <emphasis>libgnome2-perl</emphasis>."
+msgid "To use this feature, you have to install the package <emphasis>libgnome2-perl</emphasis>."
 msgstr "Za korištenje ove značajke morate instalirati paket <emphasis>libgnome2-perl</emphasis>."
 
 #: ../help/C/synaptic.xml:1596(para)
-msgid "Debian provides a unified method, called <emphasis>debconf</emphasis>, to configure software packages. This feature is not supported by all packages. If a package supports this feature the configuration can be done through an assistant."
+msgid "Debian provides a unified method, called <emphasis>debconf</emphasis>, to configure software packages. This feature is not supported by all packages. If a package supports this feature, the configuration can be done through an assistant."
 msgstr "Debian omogućuje jedinstveni način, koji se zove <emphasis>debconf</emphasis>,  nije podržana u svim paketima. Ako paket podržava ovu značajku podešavanje se može obaviti putem pomoćnika."
 
 #: ../help/C/synaptic.xml:1602(para)
@@ -842,7 +842,7 @@ msgid "Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Configure...</g
 msgstr "Odaberite iz izbornika <menuchoice><guimenu>Paket</guimenu><guimenuitem>Prilagodi...</guimenuitem></menuchoice>."
 
 #: ../help/C/synaptic.xml:1620(para)
-msgid "To get a list of all configurable packages choose the <emphasis>Configurable Packages</emphasis> filter."
+msgid "To get a list of all configurable packages, choose the <emphasis>Configurable Packages</emphasis> filter."
 msgstr "Za dobivanje popisa svih podesivih paketa odaberite filter <emphasis>Prilagodljivi paketi</emphasis>."
 
 #: ../help/C/synaptic.xml:1627(title)
@@ -850,7 +850,7 @@ msgid "To View Documentation for Packages (Debian only)"
 msgstr "Pregledavanje dokumentacije paketa (samo za Debian)"
 
 #: ../help/C/synaptic.xml:1633(para)
-msgid "To use this feature you have to install the package <emphasis>dwww</emphasis>."
+msgid "To use this feature, you have to install the package <emphasis>dwww</emphasis>."
 msgstr "Pregledavanje dokumentacije paketa (samo za Debian) <emphasis>dwww</emphasis>."
 
 #: ../help/C/synaptic.xml:1638(para)
@@ -858,7 +858,7 @@ msgid "Dwww provides access to all the installed documentation related to packag
 msgstr "dwww omogućuje pristup svoj dokumentaciji instalacije paketa putem web preglednika. Sva dokumentacija je dostupna putem lokalnog HTTP poslužitelja."
 
 #: ../help/C/synaptic.xml:1646(para)
-msgid "Select the package about that you wish to read additional documentation in the <xref linkend=\"synaptic-win-list\"/>."
+msgid "Select the package for which you wish to read additional documentation, in the <xref linkend=\"synaptic-win-list\"/>."
 msgstr "Odaberite paket o kojemu želite pročitati dodatnu dokumentaciju u <xref linkend=\"synaptic-win-list\"/>."
 
 #: ../help/C/synaptic.xml:1652(para)
@@ -874,7 +874,7 @@ msgid "The changelog of native Debian packages can be viewed, only."
 msgstr "Mogu se vidjeti samo zapisi promjena izvornih Debianovih paketa."
 
 #: ../help/C/synaptic.xml:1671(para)
-msgid "To view the changelog of a native Debian package perform the following steps:"
+msgid "To view the changelog of a native Debian package, perform the following steps:"
 msgstr "Za pregled zapisa promjena izvornih Debianovih paketa obavite sljedeće korake:"
 
 #: ../help/C/synaptic.xml:1677(para) ../help/C/synaptic.xml:1769(para)
@@ -890,7 +890,7 @@ msgid "To Lock a Package to the Current Version (Debian only)"
 msgstr "Zaključavanje paketa na trenutnu inačicu (samo za Debian)"
 
 #: ../help/C/synaptic.xml:1695(para)
-msgid "To lock a package to the current version follow these steps:"
+msgid "To lock a package to the current version, follow these steps:"
 msgstr "Za zaključavanje paketa na trenutnu inačicu slijedite ove korake:"
 
 #: ../help/C/synaptic.xml:1700(para)
@@ -902,11 +902,11 @@ msgid "Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</g
 msgstr "Odaberite iz glavnog izbornika <menuchoice><guimenu>Paket</guimenu><guimenuitem>Zaključaj inačicu</guimenuitem></menuchoice>."
 
 #: ../help/C/synaptic.xml:1709(para)
-msgid "The <application>Synaptic Package Manager</application> will reload the package information. You should now see, that the menu item <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice> is checked. Furthermore all actions in the menu <guimenu>Package</guimenu> are disabled now."
+msgid "The <application>Synaptic Package Manager</application> will reload the package information. You should now see that the menu item <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice> is checked. Furthermore all actions in the menu <guimenu>Package</guimenu> are disabled now."
 msgstr "<application>Synaptic upravitelj paketima</application> će ponovno učitati informacije paketa. Tada bi trebali vidjeti, da je stavka izbornika <menuchoice><guimenu>Paket</guimenu><guimenuitem>Zaključaj inačicu</guimenuitem></menuchoice> odabrana. Nadalje su sve radnje u izborniku <guimenu>Paket</guimenu> sada su onemogućene."
 
 #: ../help/C/synaptic.xml:1716(para)
-msgid "To unlock the package uncheck <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice>."
+msgid "To unlock the package, uncheck <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice>."
 msgstr "Za otključavanje paketa uklonite odabir <menuchoice><guimenu>Paket</guimenu><guimenuitem>Zaključaj inačicu</guimenuitem></menuchoice>."
 
 #: ../help/C/synaptic.xml:1725(title)
@@ -918,7 +918,7 @@ msgid "The <application>Synaptic Package Manager</application> always selects th
 msgstr "<application>Synaptic upravitelj paketima</application> uvijek odabire najprihvatljivije dostupne inačice. Ako odaberete drugačiju inačicu od zadane, mogu se dogoditi greške u rukovanju sa zavisnostima."
 
 #: ../help/C/synaptic.xml:1737(para)
-msgid "To force the installation of a version of package different to the default one perform the following steps:"
+msgid "To force the installation of a version of a package different to the default one, perform the following steps:"
 msgstr "Za odabir instalacije inačice paketa drugačije od zadane obavite sljedeće korake:"
 
 #: ../help/C/synaptic.xml:1774(para)
@@ -926,7 +926,7 @@ msgid "Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Force Version..
 msgstr "Odaberite u izborniku <menuchoice><guimenu>Paket</guimenu><guimenuitem>Odaberi inačicu...</guimenuitem></menuchoice> za otvaranje dijaloga sa svim dostupnim inačicama paketa."
 
 #: ../help/C/synaptic.xml:1780(para)
-msgid "Select the version that should be marked for installation. To confirm your decision click on the button <guibutton>Force</guibutton>."
+msgid "Select the version that should be marked for installation. To confirm your decision, click on the <guibutton>Force</guibutton> button."
 msgstr "Odaberite određenu inačicu za instalaciju. Za potvrdu vaše odluke kliknite na tipku <guibutton>Odaberi inačicu</guibutton>."
 
 #: ../help/C/synaptic.xml:1786(para)
@@ -934,7 +934,7 @@ msgid "Apply the marked changes to actually install the forced package version: 
 msgstr "Primijenite odabrane promjene za instalaciju odabrane inačice paketa: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:1812(para)
-msgid "You will be asked for confirmation. Check the summarized changes that will be applied. To continue with the actual installation confirm the changes click on <guibutton>Apply</guibutton>"
+msgid "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual installation, confirm the changes by clicking on <guibutton>Apply</guibutton>"
 msgstr "Biti ćete upitani za potvrdu. Provjerite sažetak promjena koji će se primijeniti. Za nastavak trenutne instalacije potvrdite promjene klikom na <guibutton>Primijeni</guibutton>."
 
 #: ../help/C/synaptic.xml:1833(title)
@@ -946,11 +946,11 @@ msgid "<application>Synaptic Package Manager</application> will not allow any fu
 msgstr "<application>Synaptic upravitelj paketima</application> neće dopustiti sve buduće promjene na sustavu prije nego što se svi slomljeni paketi ne poprave."
 
 #: ../help/C/synaptic.xml:1839(para)
-msgid "To show all broken packages choose the <emphasis>Broken</emphasis> filter."
+msgid "To show all broken packages, choose the <emphasis>Broken</emphasis> filter."
 msgstr "Za prikaz svih slomljenih paketa odaberite <emphasis>Broken</emphasis> filter."
 
 #: ../help/C/synaptic.xml:1844(para)
-msgid "To correct the broken packages perform the following steps: choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Fix Broken Packages</guimenuitem></menuchoice> from the menu."
+msgid "To correct the broken packages, perform the following steps: choose <menuchoice><guimenu>Edit</guimenu><guimenuitem>Fix Broken Packages</guimenuitem></menuchoice> from the menu."
 msgstr "Za popravak slomljenih paketa odaberite sljedeće korake: odaberite iz izbornika <menuchoice><guimenu>Uredi</guimenu><guimenuitem>Popravi slomljene pakete</guimenuitem></menuchoice>."
 
 #: ../help/C/synaptic.xml:1852(para)
@@ -966,7 +966,7 @@ msgid "Apply the marked changes to actually fix the packages: <placeholder-1/>"
 msgstr "Primijenite odabrane promjene za trenutni popravak: <placeholder-1/>"
 
 #: ../help/C/synaptic.xml:1884(para)
-msgid "You will be asked for confirmation. Check the summarized changes that will be applied. To continue with the actual repair confirm the changes click on <guibutton>Apply</guibutton>"
+msgid "You will be asked for confirmation. Carefully check the summarised changes that will be applied. To continue with the actual repair, confirm the changes by clicking on <guibutton>Apply</guibutton>"
 msgstr "Biti ćete upitani za potvrdu. Provjerite sažetak promjena koji će se primijeniti. Za nastavak trenutne instalacije potvrdite promjene klikom na <guibutton>Primijeni</guibutton>."
 
 #: ../help/C/synaptic.xml:1909(title)
@@ -978,7 +978,7 @@ msgid "Packages are made available through so called <emphasis>repositories</emp
 msgstr "Paketi su dostupni putem takozvanih <emphasis>repozitorija</emphasis>. Repozitoriji sadrže i kratak opis.pakete i sadržaj koji uključuje neke osnovne informacije o paketima, npr. potrebne zavisnosti "
 
 #: ../help/C/synaptic.xml:1916(para)
-msgid "Repositories can be located on many medias: CD-Rom/DVD, local hard disk, the Web (http,ftp) or remote file system (nfs)."
+msgid "Repositories can be located on multiple media types: CD-Rom/DVD, local hard disk, the Web (http,ftp) or remote file system (nfs)."
 msgstr "Repozitoriji mogu biti smješteni na raznim medijima: CD-Rom/DVD-ima, lokalnim čvrstim diskovima, Internetu (http, ftp) ili udaljenim datotečnim sustavima (nfs)."
 
 #: ../help/C/synaptic.xml:1923(title)
@@ -986,7 +986,7 @@ msgid "To Reload the Package Information"
 msgstr "Osvježavanje informacija paketa"
 
 #: ../help/C/synaptic.xml:1924(para)
-msgid "To collect the list of all available packages from the repositories choose one of the following methods:"
+msgid "To collect the list of all available packages from the repositories, choose one of the following methods:"
 msgstr "Za prikupljanje popisa svih dostupnih paketa iz repozitorija odaberite jedan od sljedećih načina:"
 
 #: ../help/C/synaptic.xml:1944(title)
@@ -1006,7 +1006,7 @@ msgid "Repository Preferences"
 msgstr "Osobitosti repozitorija"
 
 #: ../help/C/synaptic.xml:1962(phrase)
-msgid "Shows the repository preferences"
+msgid "Shows the repository preferences."
 msgstr "Prikazuje osobitosti repozitorija"
 
 #: ../help/C/synaptic.xml:1973(title)
@@ -1058,7 +1058,7 @@ msgid "rpmdir-src"
 msgstr "rpmdir-src"
 
 #: ../help/C/synaptic.xml:2007(entry)
-msgid "The first elements describes the type of the repository. Possible values are <placeholder-1/> (Debian binary packages), <placeholder-2/>(Debian source packages), <placeholder-3/> (RPM binary packages), <placeholder-4/> (Redhat source packages), <placeholder-5/> (folder that contains RPM binary packages) and <placeholder-6/> (folder that contains RPM source packages)."
+msgid "The first element describes the type of the repository. Possible values are <placeholder-1/> (Debian binary packages), <placeholder-2/>(Debian source packages), <placeholder-3/> (RPM binary packages), <placeholder-4/> (Redhat source packages), <placeholder-5/> (folder that contains RPM binary packages) and <placeholder-6/> (folder that contains RPM source packages)."
 msgstr "Prvi element opisuje vrstu repozitorija. Moguće vrijednosti su <placeholder-1/> (Debian binarni paketi), <placeholder-2/>(Debian paketi izvornog kôda), <placeholder-3/> (RPM binarni paketi), <placeholder-4/> (Redhat paketi izvornog kôda), <placeholder-5/> (mape koje sadrže RPM binarne pakete) i <placeholder-6/> (mape koje sadrže RPM pakete izvornog kôda)."
 
 #: ../help/C/synaptic.xml:2017(entry)
@@ -1078,7 +1078,7 @@ msgid "Debian Developer's Reference"
 msgstr "Napomene Debianovih razvijatelja"
 
 #: ../help/C/synaptic.xml:2030(entry)
-msgid "The third element describes the distribution for which the packages are made for, see the <placeholder-1/> for more details on distributions of Debian."
+msgid "The third element describes the distribution for which the packages are made - see the <placeholder-1/> for more details on distributions of Debian."
 msgstr "Treći element opisuje distribuciju za koji je paket napravljen, pogledajte <placeholder-1/> za više pojedinosti o Debianovim distribucijama."
 
 #: ../help/C/synaptic.xml:2038(entry) ../help/C/synaptic.xml:2044(emphasis)
@@ -1094,7 +1094,7 @@ msgid "non-free"
 msgstr "non-free"
 
 #: ../help/C/synaptic.xml:2041(entry)
-msgid "The forth element describes sections of the repository that should be included. By default official Debian repositories are separated into the sections <placeholder-1/>, <placeholder-2/> and <placeholder-3/>, see the <placeholder-4/> for more details on sections of Debian."
+msgid "The forth element describes sections of the repository that should be included. By default, official Debian repositories are separated into the sections <placeholder-1/>, <placeholder-2/> and <placeholder-3/>; see the <placeholder-4/> for more details on sections of Debian."
 msgstr "Četvrti element opisuje odjeljak repozitorija koji bi trebao biti uključen. Prema zadanome službeni Debianovi repozitoriji su odvojeni u odjeljke <placeholder-1/>, <placeholder-2/> i <placeholder-3/>, pogledajte <placeholder-4/> za više pojedinosti o Debianovim odjeljcima."
 
 #: ../help/C/synaptic.xml:2055(para)
@@ -1106,7 +1106,7 @@ msgid "Custom Filters"
 msgstr "Prilagođeni filtri"
 
 #: ../help/C/synaptic.xml:2063(para)
-msgid "Filters enable you to narrow down the list of shown packages by a variety of package attributes."
+msgid "Filters enable you to narrow down the list of shown packages, by a variety of package attributes."
 msgstr "Filtri vam omogućuju sužavanje popisa prikazanih paketa prema raznim svojstvima paketa."
 
 #: ../help/C/synaptic.xml:2066(para)
@@ -1158,7 +1158,7 @@ msgid "Display all packages that can be upgraded to a later upstream version."
 msgstr "Prikazuje sve pakete koji su nadogradivi na najnoviju inačicu."
 
 #: ../help/C/synaptic.xml:2123(para)
-msgid "Because of some interface changes the set of predefined filters changed, too. The old and deprecated filters are not removed automatically by Synaptic."
+msgid "Because of some interface changes, the set of predefined filters changed too. The old and deprecated filters are not removed automatically by Synaptic."
 msgstr "Zbog mogućih promjena u sučelju postavke predodređenih filtera su isto promijenjene. Stari i zastarjeli filtri nisu automatski uklonjeni Synapticom."
 
 #: ../help/C/synaptic.xml:2129(title)
@@ -1170,7 +1170,7 @@ msgid "Install"
 msgstr "Instalirano"
 
 #: ../help/C/synaptic.xml:2146(entry)
-msgid "Display only currently installed packages."
+msgid "Only display currently installed packages."
 msgstr "Prikazuje samo trenutno instalirane pakete."
 
 #: ../help/C/synaptic.xml:2151(entry)
@@ -1178,7 +1178,7 @@ msgid "Not installed"
 msgstr "Nije instalirano"
 
 #: ../help/C/synaptic.xml:2152(entry)
-msgid "Display only currently not installed packages."
+msgid "Only display packages which aren't currently installed."
 msgstr "Prikazuje pakete koji nisu trenutno instalirani."
 
 #: ../help/C/synaptic.xml:2157(entry)
@@ -1186,7 +1186,7 @@ msgid "Upgradable"
 msgstr "Nadogradivo"
 
 #: ../help/C/synaptic.xml:2158(entry)
-msgid "Display only packages with a later version available."
+msgid "Only display packages with a later version available."
 msgstr "Prikazuje samo pakete s najnovijom dostupnom inačicom."
 
 #: ../help/C/synaptic.xml:2169(entry)
@@ -1194,7 +1194,7 @@ msgid "Programmed Changes"
 msgstr "Programirane promjene"
 
 #: ../help/C/synaptic.xml:2170(entry)
-msgid "Display only packages marked to be modified."
+msgid "Only display packages marked to be modified."
 msgstr "Prikazuje samo pakete odabrane za promjenu."
 
 #: ../help/C/synaptic.xml:2175(entry)
@@ -1202,7 +1202,7 @@ msgid "New in archive"
 msgstr "Novo u arhivi"
 
 #: ../help/C/synaptic.xml:2176(entry)
-msgid "Display only new packages since the last repository update."
+msgid "Only display packages which are new since the last repository update."
 msgstr "Prikazuje samo nove pakete od posljednje nadopune repozitorija."
 
 #: ../help/C/synaptic.xml:2182(entry)
@@ -1210,11 +1210,11 @@ msgid "Residual"
 msgstr "Preostalo"
 
 #: ../help/C/synaptic.xml:2183(entry)
-msgid "Display only former installed packages that left data or configuration files on the system."
+msgid "Only display formerly installed packages that left data or configuration files on the system."
 msgstr "Prikazuje samo uklonjene pakete koji su ostavili podatke ili datoteke podešavanja na sustavu."
 
 #: ../help/C/synaptic.xml:2190(entry)
-msgid "Display only packages that can be configured through the debian package configuration system, so called debconf."
+msgid "Only display packages that can be configured through the debian package configuration system, so called debconf."
 msgstr "Prikazuje samo pakete koji se mogu podesiti putem debianovog sustava podešavanja paketa, takozvanog debconfa."
 
 #: ../help/C/synaptic.xml:2196(entry)
@@ -1222,7 +1222,7 @@ msgid "Obsolete or locally installed"
 msgstr "Zastarjeli ili lokalno instalirani"
 
 #: ../help/C/synaptic.xml:2197(entry)
-msgid "Display only packages that are not (for longer) included in one of the specified repositories."
+msgid "Only display packages which are no longer included in one of the specified repositories."
 msgstr "Prikazuje samo pakete koji nisu uključeni (duže vrijeme) ni u jedan određeni repozitorij."
 
 #: ../help/C/synaptic.xml:2203(entry)
@@ -1238,11 +1238,11 @@ msgid "To Apply Filters"
 msgstr "Primjenjivanje filtera"
 
 #: ../help/C/synaptic.xml:2214(para)
-msgid "To apply a filter follow these steps:"
+msgid "To apply a filter, follow these steps:"
 msgstr "Za primjenu filtra slijedite ove korake:"
 
 #: ../help/C/synaptic.xml:2219(para)
-msgid "Choose <guibutton>Custom Filters</guibutton> from the category combobox in the main window."
+msgid "Choose <guibutton>Custom Filters</guibutton> from the category combo box in the main window."
 msgstr "Odaberite <guibutton>Prilagođeni filtri</guibutton> iz polja kategorija u glavnom prozoru."
 
 #: ../help/C/synaptic.xml:2225(para)
@@ -1274,7 +1274,7 @@ msgid "The filter editor contains the following components:"
 msgstr "Uređivač filtra sadrži slijedeće komponente:"
 
 #: ../help/C/synaptic.xml:2267(term)
-msgid "List of Filter"
+msgid "Filter list"
 msgstr "Popis filtra"
 
 #: ../help/C/synaptic.xml:2271(para)
@@ -1286,7 +1286,7 @@ msgid "Rules"
 msgstr "Pravila"
 
 #: ../help/C/synaptic.xml:2281(para)
-msgid "Rules allow you to define which packages should be shown in the list. A package has to fulfill all selected criteria."
+msgid "Rules allow you to define which packages should be shown in the list. A package has to fulfil all selected criteria."
 msgstr "Pravila vam omogućuju definiranje koji će paketi biti prikazani u popisu. Paket mora ispuniti sve odabrane kriterije."
 
 #: ../help/C/synaptic.xml:2291(para)
@@ -1338,19 +1338,19 @@ msgid "Use a locale supported by Xlib."
 msgstr "Koristite lokalizaciju samo podržanu Xlib-om."
 
 #: ../help/C/synaptic.xml:2572(entry)
-msgid "A failed installation blocks further operations in synaptic"
+msgid "A failed installation is blocking further operations in synaptic!"
 msgstr "Neuspjeli instalacijski blokovi budućih radnji u Synapticu"
 
 #: ../help/C/synaptic.xml:2576(para)
-msgid "Under some rare circumstances the actual installation or removal of a package can fail. As a consequence all other marked changes are canceled, too."
+msgid "Under some rare circumstances, the actual installation or removal of a package can fail. As a consequence, all other marked changes are cancelled too."
 msgstr "Pod nekim rijetkim okolnostima trenutna instalacija ili uklanjanje paketa mogu biti neuspješni. Kao posljedica sve odabrane promjene su isto tako prekinute."
 
 #: ../help/C/synaptic.xml:2580(para)
-msgid "<application>Synaptic Package Manager</application> requires a clear environment with no half installed packages to perform additional changes. But at the moment there is no way to continue canceled installations within <application>Synaptic Package Manager</application>."
+msgid "<application>Synaptic Package Manager</application> requires a clear environment with no half-installed packages to perform additional changes. But at the moment, there is no way to continue cancelled installations within <application>Synaptic Package Manager</application>."
 msgstr "<application>Synaptic upravitelj paketima</application> zahtijeva čisto okruženje bez napola instaliranih paketa prekinutih instalacija sa <application>Synaptic upraviteljem paketima</application>.za obavljanje dodatnih promjena. Ali trenutno ne postoji način za nastavak "
 
 #: ../help/C/synaptic.xml:2586(para)
-msgid "To fix this situation type the following command in a terminal, then press <keycap>Return</keycap>:"
+msgid "To fix this situation, type the following command in a terminal, then press <keycap>Return</keycap>:"
 msgstr "Kako bi popravili ovu situaciju upišite sljedeću naredbu u terminal, zatim pritisnite tipku <keycap>Return</keycap>:"
 
 #: ../help/C/synaptic.xml:2590(command)
@@ -1362,7 +1362,7 @@ msgid "Keyboard Shortcuts"
 msgstr "Prečaci tipkovnice"
 
 #: ../help/C/synaptic.xml:2603(para)
-msgid "List of all global short cuts in <application>Synaptic Package Manager</application>:"
+msgid "List of all global shortcuts in <application>Synaptic Package Manager</application>:"
 msgstr "Popis svih općih prečaca u <application>Synaptic upravitelju paketima</application>:"
 
 #: ../help/C/synaptic.xml:2613(entry)
@@ -1455,7 +1455,7 @@ msgid "E"
 msgstr "E"
 
 #: ../help/C/synaptic.xml:2693(entry)
-msgid "Undo the last status change to a package and to the therefor required dependencies"
+msgid "Undo the last status change to a package and any resulting dependency changes"
 msgstr "Vrati posljednje promjene stanja za paket i za potrebne zavisnosti"
 
 #: ../help/C/synaptic.xml:2698(keycap) ../help/C/synaptic.xml:2708(keycap)
@@ -1463,7 +1463,7 @@ msgid "Z"
 msgstr "Z"
 
 #: ../help/C/synaptic.xml:2702(entry)
-msgid "Redo the last reverted status change to a package and to the therefor required dependencies"
+msgid "Redo the last reverted status change to a package and any resulting dependency changes"
 msgstr "Vrati posljednje vraćene promjene stanja za paket i za potrebne zavisnosti"
 
 #: ../help/C/synaptic.xml:2712(entry)
@@ -1503,7 +1503,7 @@ msgid "To report a bug or make a suggestion regarding <application>Synaptic Pack
 msgstr "Za prijavak greške ili prijedloga za <application>Synaptic upravitelja paketima</application> ili ovog priručnika, koristite sustav prijave grešaka na <ulink url=\"https://github.com/mvo5/synaptic/wiki\" type=\"http\">Synaptic web stranici</ulink>, kontaktirajte nas na mailing listi <email>synaptic@nongnu.org</email> ili se pridružite IRC kanalu #synaptic na irc.freenode.org."
 
 #: ../help/C/synaptic.xml:2757(para)
-msgid "This program is distributed under the terms of the GNU Public license as published by the Free Software; either version 2 of the License, or (at your option) later version. A copy of this license can be found in , or in the file included with the source code of this program."
+msgid "This program is distributed under the terms of the GNU Public license as published by the Free Software; either version 2 of the License, or (at your option) a later version. A copy of this licence can be found in , or in the file included with, the source code of this program."
 msgstr "Ovaj program je distribuiran pod uvjetima GNU Opće Javne Licence objavljene od strane Fundacije slobodnog softvera; ili inačice 2 licence, ili (po vašem mišljenju) novije inačice. Kopija ove licence može se pronaći u datoteci uključenoj u izvornom kôdu ovog programa."
 
 #. Put one translator per line, in the form of NAME <EMAIL>, YEAR1, YEAR2.
