@@ -524,7 +524,7 @@
           <tbody>
             <row>
               <entry valign="top">deb</entry>
-              <entry valign="top">The first elements describes the type of the repository. Possible values are <emphasis>deb</emphasis> (Debian binary packages), <emphasis>deb-src</emphasis>(Debian source packages), <emphasis>rpm</emphasis> (RPM binary packages), <emphasis>rpm-src</emphasis> (Redhat source packages), <emphasis>rpmdir</emphasis> (folder that contains RPM binary packages) and <emphasis>rpmdir-src</emphasis> (folder that contains RPM source packages).</entry>
+              <entry valign="top">The first elements describes the type of the repository. Possible values are <emphasis>deb</emphasis> (Debian binary packages), <emphasis>deb-src</emphasis> (Debian source packages), <emphasis>rpm</emphasis> (RPM binary packages), <emphasis>rpm-src</emphasis> (Redhat source packages), <emphasis>rpmdir</emphasis> (folder that contains RPM binary packages) and <emphasis>rpmdir-src</emphasis> (folder that contains RPM source packages).</entry>
             </row>
             <row>
               <entry valign="top">http://ftp.se.debian.org</entry>

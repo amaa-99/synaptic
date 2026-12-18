@@ -581,7 +581,7 @@
           <tbody>
             <row>
               <entry valign="top">deb</entry>
-              <entry valign="top">El primer elemento describe el tipo del repositorio. Los valores posibles son <emphasis>deb</emphasis> (Paquetes binarios de Debian), <emphasis>deb-src</emphasis>(paquetes de fuentes de Debian), <emphasis>rpm</emphasis> (paquetes binarios RPM), <emphasis>rpm-src</emphasis> (paquetes de fuentes de Redhat), <emphasis>rpmdir</emphasis> (carpeta que contiene paquetes binarios RPM) y <emphasis>rpmdir-src</emphasis> (carpeta que contiene paquetes de fuentes RPM).</entry>
+              <entry valign="top">El primer elemento describe el tipo del repositorio. Los valores posibles son <emphasis>deb</emphasis> (Paquetes binarios de Debian), <emphasis>deb-src</emphasis> (paquetes de fuentes de Debian), <emphasis>rpm</emphasis> (paquetes binarios RPM), <emphasis>rpm-src</emphasis> (paquetes de fuentes de Redhat), <emphasis>rpmdir</emphasis> (carpeta que contiene paquetes binarios RPM) y <emphasis>rpmdir-src</emphasis> (carpeta que contiene paquetes de fuentes RPM).</entry>
             </row>
             <row>
               <entry valign="top">http://ftp.debian.org</entry>

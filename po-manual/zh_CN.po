@@ -1058,7 +1058,7 @@ msgid "rpmdir-src"
 msgstr "rpmdir-src"
 
 #: ../help/C/synaptic.xml:2007(entry)
-msgid "The first element describes the type of the repository. Possible values are <placeholder-1/> (Debian binary packages), <placeholder-2/>(Debian source packages), <placeholder-3/> (RPM binary packages), <placeholder-4/> (Redhat source packages), <placeholder-5/> (folder that contains RPM binary packages) and <placeholder-6/> (folder that contains RPM source packages)."
+msgid "The first element describes the type of the repository. Possible values are <placeholder-1/> (Debian binary packages), <placeholder-2/> (Debian source packages), <placeholder-3/> (RPM binary packages), <placeholder-4/> (Redhat source packages), <placeholder-5/> (folder that contains RPM binary packages) and <placeholder-6/> (folder that contains RPM source packages)."
 msgstr ""
 
 #: ../help/C/synaptic.xml:2017(entry)

@@ -555,7 +555,7 @@
           <tbody>
             <row>
               <entry valign="top">deb</entry>
-              <entry valign="top">Prvi element opisuje vrstu repozitorija. Moguće vrijednosti su <emphasis>deb</emphasis> (Debian binarni paketi), <emphasis>deb-src</emphasis>(Debian paketi izvornog kôda), <emphasis>rpm</emphasis> (RPM binarni paketi), <emphasis>rpm-src</emphasis> (Redhat paketi izvornog kôda), <emphasis>rpmdir</emphasis> (mape koje sadrže RPM binarne pakete) i <emphasis>rpmdir-src</emphasis> (mape koje sadrže RPM pakete izvornog kôda).</entry>
+              <entry valign="top">Prvi element opisuje vrstu repozitorija. Moguće vrijednosti su <emphasis>deb</emphasis> (Debian binarni paketi), <emphasis>deb-src</emphasis> (Debian paketi izvornog kôda), <emphasis>rpm</emphasis> (RPM binarni paketi), <emphasis>rpm-src</emphasis> (Redhat paketi izvornog kôda), <emphasis>rpmdir</emphasis> (mape koje sadrže RPM binarne pakete) i <emphasis>rpmdir-src</emphasis> (mape koje sadrže RPM pakete izvornog kôda).</entry>
             </row>
             <row>
               <entry valign="top">http://debian.iskon.hr</entry>

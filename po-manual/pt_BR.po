@@ -1058,8 +1058,8 @@ msgid "rpmdir-src"
 msgstr "rpmdir-src"
 
 #: ../help/C/synaptic.xml:2007(entry)
-msgid "The first element describes the type of the repository. Possible values are <placeholder-1/> (Debian binary packages), <placeholder-2/>(Debian source packages), <placeholder-3/> (RPM binary packages), <placeholder-4/> (Redhat source packages), <placeholder-5/> (folder that contains RPM binary packages) and <placeholder-6/> (folder that contains RPM source packages)."
-msgstr "Os primeiros elementos descreve o tipo de repositório. Valores possíveis são <placeholder-1/> (Pacotes binários Debian), <placeholder-2/>(Pacotes fonte Debian), <placeholder-3/> (Pacotes binários RPM), <placeholder-4/> (Fonte de pacotes de redhat), <placeholder-5/> ((pasta que contém pacotes binários RPM) e <placeholder-6/> (pasta que contém fontes de pacotes RPM)."
+msgid "The first element describes the type of the repository. Possible values are <placeholder-1/> (Debian binary packages), <placeholder-2/> (Debian source packages), <placeholder-3/> (RPM binary packages), <placeholder-4/> (Redhat source packages), <placeholder-5/> (folder that contains RPM binary packages) and <placeholder-6/> (folder that contains RPM source packages)."
+msgstr "Os primeiros elementos descreve o tipo de repositório. Valores possíveis são <placeholder-1/> (Pacotes binários Debian), <placeholder-2/> (Pacotes fonte Debian), <placeholder-3/> (Pacotes binários RPM), <placeholder-4/> (Fonte de pacotes de redhat), <placeholder-5/> ((pasta que contém pacotes binários RPM) e <placeholder-6/> (pasta que contém fontes de pacotes RPM)."
 
 #: ../help/C/synaptic.xml:2017(entry)
 msgid "http://ftp.debian.org"
