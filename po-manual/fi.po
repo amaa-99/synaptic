@@ -121,7 +121,7 @@ msgid "The <application>Synaptic Package Manager</application> enables you to in
 msgstr "<application>Synaptic pakettienhallinta mahdollistaa sovellusten asentamisen tietokoneellesi ja hallita ohjelmistoja jotka olet jo asentanu. Sovellus on paketoitu ns. <emphasis>paketit</emphasis>. Yksittäinen sovellus voi olla olemassa useassa eri paketissa: esim. <application>Mozilla Internet Suite</application> on paketoitu <emphasis>mozilla-browser</emphasis>paketin, joka sisältää varsinaisen selaimen ja <emphasis>mozilla-mail</emphasis>- paketin, joka sisältää sähköpostisovelman (tämä esimerkki viittaa Debian GNU/Linuxiin ja saattaa olla erilainen käyttämässäsi jakeluversiossa."
 
 #: ../help/C/synaptic.xml:89(para)
-msgid "Nearly all applications reuse the functionality of other applications or libraries (libraries only provide functions to other libraries or applications and are no stand alone applications) to avoid doubled efforts. So, most packages depend on other packages. The <application>Synaptic Package Manager</application> resolves the <emphasis> dependencies</emphasis> for you automatically."
+msgid "Nearly all applications reuse the functionality of other applications or libraries (libraries only provide functions to other libraries or applications and are no stand alone applications) to avoid doubled efforts. So, most packages depend on other packages. The <application>Synaptic Package Manager</application> resolves the <emphasis>dependencies</emphasis> for you automatically."
 msgstr ""
 
 #: ../help/C/synaptic.xml:95(para)
