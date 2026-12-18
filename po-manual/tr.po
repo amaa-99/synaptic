@@ -201,8 +201,8 @@ msgid "synaptic"
 msgstr "synaptic"
 
 #: ../help/C/synaptic.xml:156(para)
-msgid "You can start <application>Synaptic Package Manager</application> in the following ways: <placeholder-1/>"
-msgstr "<application>Synaptic Paket Yöneticisi</application>'ni aşağıdaki yöntemlerle çalıştırabilirsiniz: <placeholder-1/>"
+msgid "You can start <application>Synaptic Package Manager</application> in the following ways:"
+msgstr "<application>Synaptic Paket Yöneticisi</application>'ni aşağıdaki yöntemlerle çalıştırabilirsiniz:"
 
 #: ../help/C/synaptic.xml:205(para)
 msgid "You can render your system unusable!"

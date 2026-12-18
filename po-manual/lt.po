@@ -201,7 +201,7 @@ msgid "synaptic"
 msgstr ""
 
 #: ../help/C/synaptic.xml:156(para)
-msgid "You can start <application>Synaptic Package Manager</application> in the following ways: <placeholder-1/>"
+msgid "You can start <application>Synaptic Package Manager</application> in the following ways:"
 msgstr ""
 
 #: ../help/C/synaptic.xml:205(para)

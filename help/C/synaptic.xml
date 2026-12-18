@@ -62,7 +62,7 @@
     <note>
       <para>You need root rights to install or remove software packages on your computer.</para>
     </note>
-    <para>You can start <application>Synaptic Package Manager</application> in the following ways: 
+    <para>You can start <application>Synaptic Package Manager</application> in the following ways:
       <informaltable tabstyle="launch">
         <tgroup cols="2" colsep="0" rowsep="0">
           <tbody>
