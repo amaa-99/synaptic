@@ -3,7 +3,6 @@
 [
   <!ENTITY legal SYSTEM "gpl.xml">
   <!ENTITY appversion "0.53">
-  <!ENTITY app "<application>Synaptic Package Manager</application>">
   <!ENTITY manrevision "0.1.2">
   <!ENTITY date "October 2003">
 ]>
@@ -11,7 +10,7 @@
 <!-- please do not change the id; for translations, change lang to the appropriate code -->
 <article id="index" lang="en">
   <articleinfo>
-    <title>&app; Manual V&manrevision;</title>
+    <title><application>Synaptic Package Manager</application> Manual V&manrevision;</title>
     <copyright>
       <year>2003,2004</year>
       <holder>Sebastian Heinlein</holder>
@@ -29,7 +28,7 @@
     </legalnotice>
     <legalnotice>
       <title>Feedback</title>
-      <para>To report a bug or make a suggestion regarding the &app; or this manual, use the bug report system at <ulink url="https://github.com/mvo5/synaptic/wiki" type="http">Synaptic Web</ulink>, contact the mailing list <email>synaptic-devel@nongnu.org</email> join the IRC channel #synaptic on irc.freenode.org.</para>
+      <para>To report a bug or make a suggestion regarding the <application>Synaptic Package Manager</application> or this manual, use the bug report system at <ulink url="https://github.com/mvo5/synaptic/wiki" type="http">Synaptic Web</ulink>, contact the mailing list <email>synaptic-devel@nongnu.org</email> join the IRC channel #synaptic on irc.freenode.org.</para>
       <!-- Translators may also add here feedback address for translation -->
     </legalnotice>
   </articleinfo>
@@ -44,10 +43,10 @@
   </indexterm>
   <sect1 id="synaptic-introduction">
     <title>Introduction</title>
-    <para>The &app; enables you to install software onto your computer and to manage the software, that is already installed. The software is bundled in so called <emphasis>packages</emphasis>. A single application can even exist of several packages: e.g. the <application>Mozilla Internet Suite</application> is packaged to <emphasis>mozilla-browser</emphasis>, that contains the actual browser, and <emphasis>mozilla-mail</emphasis>, that contains the mail client (this example refers to Debian GNU/Linux and can be different on your distribution).</para>
-    <para>Nearly all applications reuse the functionality of other applications or libraries (libraries only provide functions to other libraries or applications and are no stand alone applications) to avoid doubled efforts. So the most packages depend on other packages. The &app; resolves the <emphasis>dependencies</emphasis> for you automatically.</para>
-    <para>Technically the &app; is based on the package manager <application>APT</application> and provides functions, that are similar to the ones of the command line tool <command>apt-get</command> in a graphical environment.</para>
-    <para>In detail &app; provides the following features: 
+    <para>The <application>Synaptic Package Manager</application> enables you to install software onto your computer and to manage the software, that is already installed. The software is bundled in so called <emphasis>packages</emphasis>. A single application can even exist of several packages: e.g. the <application>Mozilla Internet Suite</application> is packaged to <emphasis>mozilla-browser</emphasis>, that contains the actual browser, and <emphasis>mozilla-mail</emphasis>, that contains the mail client (this example refers to Debian GNU/Linux and can be different on your distribution).</para>
+    <para>Nearly all applications reuse the functionality of other applications or libraries (libraries only provide functions to other libraries or applications and are no stand alone applications) to avoid doubled efforts. So the most packages depend on other packages. The <application>Synaptic Package Manager</application> resolves the <emphasis>dependencies</emphasis> for you automatically.</para>
+    <para>Technically the <application>Synaptic Package Manager</application> is based on the package manager <application>APT</application> and provides functions, that are similar to the ones of the command line tool <command>apt-get</command> in a graphical environment.</para>
+    <para>In detail <application>Synaptic Package Manager</application> provides the following features: 
       <itemizedlist>
         <listitem><para>Install, remove, configure, upgrade and downgrade single and multiple packages.</para></listitem>
         <listitem><para>Upgrade your whole system.</para></listitem>
@@ -63,7 +62,7 @@
     <note>
       <para>You need root rights to install or remove software packages on your computer.</para>
     </note>
-    <para>You can start &app; in the following ways: 
+    <para>You can start <application>Synaptic Package Manager</application> in the following ways: 
       <informaltable tabstyle="launch">
         <tgroup cols="2" colsep="0" rowsep="0">
           <tbody>
@@ -89,7 +88,7 @@
             </row>
             <row>
               <entry valign="top"><phrase role="launch-distro">Command line</phrase></entry>
-              <entry valign="top"><phrase>To start &app; from a command line type <command>synaptic</command>, then press <keycap>Return</keycap>.</phrase></entry>
+              <entry valign="top"><phrase>To start <application>Synaptic Package Manager</application> from a command line type <command>synaptic</command>, then press <keycap>Return</keycap>.</phrase></entry>
             </row>
           </tbody>
         </tgroup>
@@ -98,25 +97,25 @@
     <caution>
       <para>You can render your system unusable.</para>
       <para>Synaptic allows you to perform changes on the core of your system.</para>
-      <para>Always use &app; with care.</para>
+      <para>Always use <application>Synaptic Package Manager</application> with care.</para>
     </caution>
   </sect1>
   <sect1 id="synatpic-win">
     <title>Main Window</title>
     <sect2 id="synaptic-win-overview">
       <title>Overview</title>
-      <para>When you start &app;, the following window is displayed.</para>
+      <para>When you start <application>Synaptic Package Manager</application>, the following window is displayed.</para>
       <figure id="mainwindow-fig">
-        <title>&app; Start Up Window</title>
+        <title><application>Synaptic Package Manager</application> Start Up Window</title>
         <screenshot>
           <mediaobject>
             <imageobject><imagedata fileref="figures/synaptic-start.png" format="PNG"/></imageobject>
-            <textobject><phrase>Shows &app; main window. Contains titlebar, menubar, toolbar, display area, and scrollbars. Menubar contains File, View, Settings, and Help menus.</phrase></textobject>
+            <textobject><phrase>Shows <application>Synaptic Package Manager</application> main window. Contains titlebar, menubar, toolbar, display area, and scrollbars. Menubar contains File, View, Settings, and Help menus.</phrase></textobject>
           </mediaobject>
         </screenshot>
       </figure>
       <table frame="topbot" id="table-synaptic-main">
-        <title>&app; Window Components</title>
+        <title><application>Synaptic Package Manager</application> Window Components</title>
         <tgroup cols="2" colsep="0" rowsep="0">
           <colspec colname="COLSPEC0" colwidth="30*"/>
           <colspec colname="COLSPEC1" colwidth="70*"/>
@@ -129,7 +128,7 @@
           <tbody>
             <row>
               <entry valign="top">Menubar</entry>
-              <entry valign="top">Contains menus that you can use to perform actions in &app;.</entry>
+              <entry valign="top">Contains menus that you can use to perform actions in <application>Synaptic Package Manager</application>.</entry>
             </row>
             <row>
               <entry valign="top">Toolbar</entry>
@@ -149,7 +148,7 @@
             </row>
             <row>
               <entry valign="top">Statusbar</entry>
-              <entry valign="top">Displays global informations about the status of &app;.</entry>
+              <entry valign="top">Displays global informations about the status of <application>Synaptic Package Manager</application>.</entry>
             </row>
           </tbody>
         </tgroup>
@@ -158,11 +157,11 @@
     <sect2 id="synaptic-win-toolbar">
       <title>Toolbar</title>
       <figure>
-        <title>&app; toolbar</title>
+        <title><application>Synaptic Package Manager</application> toolbar</title>
         <screenshot>
           <mediaobject>
             <imageobject><imagedata fileref="figures/synaptic-toolbar.png" format="PNG"/></imageobject>
-            <textobject><phrase>Shows the toolbar of the &app; main window</phrase></textobject>
+            <textobject><phrase>Shows the toolbar of the <application>Synaptic Package Manager</application> main window</phrase></textobject>
           </mediaobject>
         </screenshot>
       </figure>
@@ -184,7 +183,7 @@
         <screenshot>
           <mediaobject>
             <imageobject><imagedata fileref="figures/synaptic-categories.png" format="PNG"/></imageobject>
-            <textobject><phrase>Shows the category selector in the &app; main window.</phrase></textobject>
+            <textobject><phrase>Shows the category selector in the <application>Synaptic Package Manager</application> main window.</phrase></textobject>
           </mediaobject>
         </screenshot>
       </figure>
@@ -198,7 +197,7 @@
         <screenshot>
           <mediaobject>
             <imageobject><imagedata fileref="figures/synaptic-packagelist.png" format="PNG"/></imageobject>
-            <textobject><phrase>Shows the package list in the &app; main window.</phrase></textobject>
+            <textobject><phrase>Shows the package list in the <application>Synaptic Package Manager</application> main window.</phrase></textobject>
           </mediaobject>
         </screenshot>
       </figure>
@@ -223,7 +222,7 @@
         <screenshot>
           <mediaobject>
             <imageobject><imagedata fileref="figures/synaptic-packagedetails.png" format="PNG"/></imageobject>
-            <textobject><phrase>Shows the package details in the &app; main window.</phrase></textobject>
+            <textobject><phrase>Shows the package details in the <application>Synaptic Package Manager</application> main window.</phrase></textobject>
           </mediaobject>
         </screenshot>
       </figure>
@@ -256,7 +255,7 @@
       <title>To Install Packages</title>
       <anchor id="anchor-installing" xreflabel="installing"/>
       <note>
-        <para>If different version of the same package are available &app; will select the most applicable by default. To force the installation of a specific version that is different to the default one, see <xref linkend="synaptic-pkg-force"/>.</para>
+        <para>If different version of the same package are available <application>Synaptic Package Manager</application> will select the most applicable by default. To force the installation of a specific version that is different to the default one, see <xref linkend="synaptic-pkg-force"/>.</para>
       </note>
       <para>If you want to install a package perform the following steps:</para>
       <orderedlist>
@@ -384,7 +383,7 @@
     <sect2 id="synaptic-pkg-upgradesystem">
       <title>To Upgrade the Whole System</title>
       <anchor id="anchor-dist-upgrade" xreflabel="system upgrade"/>
-      <para>&app; provides two methods for marking packages for upgrade: 
+      <para><application>Synaptic Package Manager</application> provides two methods for marking packages for upgrade: 
         <variablelist>
           <varlistentry>
             <term>Default Upgrade</term>
@@ -536,7 +535,7 @@
         <listitem><para>Select the package that you want to lock in the <xref linkend="synaptic-win-list"/>.</para></listitem>
         <listitem>
           <para>Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice>.</para>
-          <para>The &app; will reload the package information. You should now see, that the menu item <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice> is checked. Furthermore all actions in the menu <guimenu>Package</guimenu> are disabled now.</para>
+          <para>The <application>Synaptic Package Manager</application> will reload the package information. You should now see, that the menu item <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice> is checked. Furthermore all actions in the menu <guimenu>Package</guimenu> are disabled now.</para>
         </listitem>
       </orderedlist>
       <para>To unlock the package uncheck <menuchoice><guimenu>Package</guimenu><guimenuitem>Lock Version</guimenuitem></menuchoice>.</para>
@@ -545,7 +544,7 @@
       <title>To Force the Installation of a Specific Version</title>
       <anchor id="anchor-force" xreflabel="forcing"/>
       <warning>
-        <para>The &app; always selects the most applicable version available. If you force a different version from the default one, errors in the dependency handling can occur.</para>
+        <para>The <application>Synaptic Package Manager</application> always selects the most applicable version available. If you force a different version from the default one, errors in the dependency handling can occur.</para>
       </warning>
       <para>To force the installation of a version of package different to the default one perform the following steps:</para>
       <orderedlist>
@@ -581,7 +580,7 @@
     </sect2>
     <sect2 id="synaptic-pkg-fix">
       <title>To Fix Broken Packages</title>
-      <para>&app; will not allow any further changes to the system before all broken packages are fixed.</para>
+      <para><application>Synaptic Package Manager</application> will not allow any further changes to the system before all broken packages are fixed.</para>
       <tip>
         <para>To show all broken packages choose the <emphasis>Broken</emphasis> filter.</para>
       </tip>
@@ -679,7 +678,7 @@
   <sect1 id="synaptic-filter">
     <title>Custom Filters</title>
     <para>Filters enable you to narrow down the list of shown packages by a variety of package attributes.</para>
-    <para>&app; comes with a set of predefined filters.</para>
+    <para><application>Synaptic Package Manager</application> comes with a set of predefined filters.</para>
     <table frame="topbot" id="table-synaptic-filters">
       <title>Predefined Filters</title>
       <tgroup cols="2" colsep="0" rowsep="0">
@@ -841,11 +840,11 @@
   </sect1>
   <sect1 id="synaptic-bugs">
     <title>Known Bugs and Limitations</title>
-    <para><table frame="topbot" id="synaptic-bugs-table"><title>Known issues and workarounds</title><tgroup cols="2" colsep="0" rowsep="0"><colspec colname="COLSPEC0" colwidth="30*"/><colspec colname="COLSPEC1" colwidth="70*"/><thead><row rowsep="1"><entry valign="top" align="left">Problem</entry><entry valign="top" align="left">Workaround</entry></row></thead><tbody><row><entry valign="top">Unsupported locale</entry><entry valign="top">Use a locale supported by Xlib.</entry></row><row><entry valign="top">A failed installation blocks further operations in synaptic</entry><entry valign="top"><para>Under some rare circumstances the actual installation or removal of a package can fail. As a consequence all other marked changes are canceled, too.</para> <para>&app; requires a clear environment with no half installed packages to perform additional changes. But at the moment there is no way to continue canceled installations within &app;.</para> <para>To fix this situation type the following command in a terminal, then press <keycap>Return</keycap>:</para> <command>apt-get install -f</command></entry></row></tbody></tgroup></table></para>
+    <para><table frame="topbot" id="synaptic-bugs-table"><title>Known issues and workarounds</title><tgroup cols="2" colsep="0" rowsep="0"><colspec colname="COLSPEC0" colwidth="30*"/><colspec colname="COLSPEC1" colwidth="70*"/><thead><row rowsep="1"><entry valign="top" align="left">Problem</entry><entry valign="top" align="left">Workaround</entry></row></thead><tbody><row><entry valign="top">Unsupported locale</entry><entry valign="top">Use a locale supported by Xlib.</entry></row><row><entry valign="top">A failed installation blocks further operations in synaptic</entry><entry valign="top"><para>Under some rare circumstances the actual installation or removal of a package can fail. As a consequence all other marked changes are canceled, too.</para> <para><application>Synaptic Package Manager</application> requires a clear environment with no half installed packages to perform additional changes. But at the moment there is no way to continue canceled installations within <application>Synaptic Package Manager</application>.</para> <para>To fix this situation type the following command in a terminal, then press <keycap>Return</keycap>:</para> <command>apt-get install -f</command></entry></row></tbody></tgroup></table></para>
   </sect1>
   <sect1 id="synaptic-shortcuts">
     <title>Keyboard Shortcuts</title>
-    <para>List of all global short cuts in &app;:</para>
+    <para>List of all global short cuts in <application>Synaptic Package Manager</application>:</para>
     <informaltable frame="none" id="synaptic-shortcuts-table">
       <tgroup cols="2" colsep="0" rowsep="0">
         <colspec colname="COLSPEC0" colwidth="30*"/>
@@ -904,11 +903,11 @@
             <entry valign="top"><keycombo><keycap>Ctrl</keycap><keycap>P</keycap></keycombo></entry>
           </row>
           <row>
-            <entry valign="top">Quit &app;</entry>
+            <entry valign="top">Quit <application>Synaptic Package Manager</application></entry>
             <entry valign="top"><keycombo><keycap>Ctrl</keycap><keycap>Q</keycap></keycombo></entry>
           </row>
           <row>
-            <entry valign="top">Show the manual of &app;</entry>
+            <entry valign="top">Show the manual of <application>Synaptic Package Manager</application></entry>
             <entry valign="top"><keycap>F1</keycap></entry>
           </row>
         </tbody>
@@ -916,9 +915,9 @@
     </informaltable>
   </sect1>
   <sect1 id="myapp-about">
-    <title>About &app;</title>
-    <para>&app; was originally written by Alfredo K. Kojima (<email>kojima@windowmaker.org</email>) and is now maintained by Michael Vogt (<email>mvo@debian.org</email>) and Gustavo Niemeyer (<email>niemeyer@conectiva.com</email>). To get more information about &app;, please visit the <ulink url="https://github.com/mvo5/synaptic/wiki" type="http">Synaptic Web Page</ulink>.</para>
-    <para>To report a bug or make a suggestion regarding &app; or this manual, use the bug report system on the <ulink url="https://github.com/mvo5/synaptic/wiki" type="http">Synaptic Web Site</ulink>, contact the mailing list <email>synaptic@nongnu.org</email> or join the IRC channel #synaptic on irc.freenode.org.</para>
+    <title>About <application>Synaptic Package Manager</application></title>
+    <para><application>Synaptic Package Manager</application> was originally written by Alfredo K. Kojima (<email>kojima@windowmaker.org</email>) and is now maintained by Michael Vogt (<email>mvo@debian.org</email>) and Gustavo Niemeyer (<email>niemeyer@conectiva.com</email>). To get more information about <application>Synaptic Package Manager</application>, please visit the <ulink url="https://github.com/mvo5/synaptic/wiki" type="http">Synaptic Web Page</ulink>.</para>
+    <para>To report a bug or make a suggestion regarding <application>Synaptic Package Manager</application> or this manual, use the bug report system on the <ulink url="https://github.com/mvo5/synaptic/wiki" type="http">Synaptic Web Site</ulink>, contact the mailing list <email>synaptic@nongnu.org</email> or join the IRC channel #synaptic on irc.freenode.org.</para>
     <para>This program is distributed under the terms of the GNU Public license as published by the Free Software; either version 2 of the License, or (at your option) later version. A copy of this license can be found in , or in the file included with the source code of this program.</para>
   </sect1>
   <!-- Appendix with GPL -->

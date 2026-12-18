@@ -11,7 +11,7 @@
 <!-- please do not change the id; for translations, change lang to the appropriate code -->
 <article id="index" lang="es">
   <articleinfo>
-    <title>Manual del &app; V&manrevision;</title>
+    <title>Manual del <application>Synaptic Package Manager</application> V&manrevision;</title>
     <copyright>
       <year>2003,2004</year>
       <holder>Sebastian Heinlein</holder>
@@ -33,7 +33,7 @@
     </legalnotice>
     <legalnotice>
       <title>Retroalimentación</title>
-      <para>Para informar de un fallo o hacer cualquier sugerencia concerniente al &app; o este manual, use el sistema de informe de fallos en <ulink url="https://github.com/mvo5/synaptic/wiki" type="http">la web de Synaptic</ulink>, contacte a través de la lista de correo <email>synaptic-devel@nongnu.org</email> o únase al canal IRC #synaptic en irc.freenode.org.</para>
+      <para>Para informar de un fallo o hacer cualquier sugerencia concerniente al <application>Synaptic Package Manager</application> o este manual, use el sistema de informe de fallos en <ulink url="https://github.com/mvo5/synaptic/wiki" type="http">la web de Synaptic</ulink>, contacte a través de la lista de correo <email>synaptic-devel@nongnu.org</email> o únase al canal IRC #synaptic en irc.freenode.org.</para>
       <!--
         Translators may also add here feedback address for
         translation
@@ -52,36 +52,36 @@
   </indexterm>
   <sect1 id="synaptic-introduction">
     <title>Introducción</title>
-    <para>La aplicación &app; le permite instalar software en su equipo y gestionar el software que está ya instalado. El software se entrega en lo que se conocen como <emphasis>paquetes</emphasis>. Una aplicación individual puede incluso tener varios paquetes: ej: la aplicación <application>Mozilla Internet Suite</application> se empaqueta en <emphasis>mozilla-browser</emphasis> que contiene el navegador y <emphasis>mozilla-mail</emphasis> que contiene el cliente de correo (este ejemplo se refiere a Debian GNU/Linux y puede ser diferente a su distribución).</para>
-    <para>Para evitar duplicidades, la mayoría de las aplicaciones reutiliza la funcionalidad de otras aplicaciones o bibliotecas. Las bibliotecas sólo proporcionan funciones a otras bibliotecas o aplicaciones y no son aplicaciones por sí mismas. De esta manera, la mayoría de los paquetes dependen de otros paquetes. El &app; resuelve las <emphasis>dependencias</emphasis> por usted automáticamente.</para>
-    <para>Técnicamente el &app; se basa en el gestor de paquetes <application>APT</application> y proporciona funciones que son similares a las de la herramienta de línea de comandos <command>apt-get</command> en un entorno gráfico.</para>
-    <para>En detalle el &app; proporciona las características siguientes: <itemizedlist><listitem><para>Instalar, eliminar, configurar, actualizar y desactualizar uno o varios paquetes.</para></listitem><listitem><para>Actualizar el sistema completo.</para></listitem><listitem><para>Administrar repositorios de paquetes.</para></listitem><listitem><para>Buscar paquetes por nombre, descripción y varios otros atributos.</para></listitem><listitem><para>Seleccionar paquetes por estado, sección, nombre o un filtro personalizado.</para></listitem><listitem><para>Ordenar paquetes por nombre, estado, tamaño, o versión.</para></listitem><listitem><para>Examinar toda la documentación disponible en línea relacionada con un paquete.</para></listitem><listitem><para>Bloquear paquetes a la versión actual.</para></listitem><listitem><para>Forzar la instalación de una versión de paquete específica.</para></listitem></itemizedlist></para>
+    <para>La aplicación <application>Synaptic Package Manager</application> le permite instalar software en su equipo y gestionar el software que está ya instalado. El software se entrega en lo que se conocen como <emphasis>paquetes</emphasis>. Una aplicación individual puede incluso tener varios paquetes: ej: la aplicación <application>Mozilla Internet Suite</application> se empaqueta en <emphasis>mozilla-browser</emphasis> que contiene el navegador y <emphasis>mozilla-mail</emphasis> que contiene el cliente de correo (este ejemplo se refiere a Debian GNU/Linux y puede ser diferente a su distribución).</para>
+    <para>Para evitar duplicidades, la mayoría de las aplicaciones reutiliza la funcionalidad de otras aplicaciones o bibliotecas. Las bibliotecas sólo proporcionan funciones a otras bibliotecas o aplicaciones y no son aplicaciones por sí mismas. De esta manera, la mayoría de los paquetes dependen de otros paquetes. El <application>Synaptic Package Manager</application> resuelve las <emphasis>dependencias</emphasis> por usted automáticamente.</para>
+    <para>Técnicamente el <application>Synaptic Package Manager</application> se basa en el gestor de paquetes <application>APT</application> y proporciona funciones que son similares a las de la herramienta de línea de comandos <command>apt-get</command> en un entorno gráfico.</para>
+    <para>En detalle el <application>Synaptic Package Manager</application> proporciona las características siguientes: <itemizedlist><listitem><para>Instalar, eliminar, configurar, actualizar y desactualizar uno o varios paquetes.</para></listitem><listitem><para>Actualizar el sistema completo.</para></listitem><listitem><para>Administrar repositorios de paquetes.</para></listitem><listitem><para>Buscar paquetes por nombre, descripción y varios otros atributos.</para></listitem><listitem><para>Seleccionar paquetes por estado, sección, nombre o un filtro personalizado.</para></listitem><listitem><para>Ordenar paquetes por nombre, estado, tamaño, o versión.</para></listitem><listitem><para>Examinar toda la documentación disponible en línea relacionada con un paquete.</para></listitem><listitem><para>Bloquear paquetes a la versión actual.</para></listitem><listitem><para>Forzar la instalación de una versión de paquete específica.</para></listitem></itemizedlist></para>
     <note>
       <para>Necesita derechos de administrador (root) para instalar o modificar los paquetes de software en su equipo.</para>
     </note>
-    <para>Puede iniciar <application>&app;</application> de las siguientes maneras: <variablelist><varlistentry><term>Menú de <guimenu>Aplicaciones</guimenu> de Gnome</term><listitem><para>Elija <menuchoice><guisubmenu>Herramientas de sistema</guisubmenu><guimenuitem>Gestor de paquetes Synaptic</guimenuitem></menuchoice>.</para></listitem></varlistentry><varlistentry><term>Menú KDE</term><listitem><para>Elija <menuchoice><guisubmenu>Configuración</guisubmenu><guisubmenu>Extra</guisubmenu><guimenuitem>Gestor de paquetes Synaptic</guimenuitem></menuchoice>.</para></listitem></varlistentry><varlistentry><term>Línea de comandos</term><listitem><para>Para iniciar <application>&app;</application> desde la línea de comandos teclee lo siguiente y pulse <keycap>Retorno</keycap>:</para><para><command>synaptic</command></para></listitem></varlistentry></variablelist></para>
+    <para>Puede iniciar <application><application>Synaptic Package Manager</application></application> de las siguientes maneras: <variablelist><varlistentry><term>Menú de <guimenu>Aplicaciones</guimenu> de Gnome</term><listitem><para>Elija <menuchoice><guisubmenu>Herramientas de sistema</guisubmenu><guimenuitem>Gestor de paquetes Synaptic</guimenuitem></menuchoice>.</para></listitem></varlistentry><varlistentry><term>Menú KDE</term><listitem><para>Elija <menuchoice><guisubmenu>Configuración</guisubmenu><guisubmenu>Extra</guisubmenu><guimenuitem>Gestor de paquetes Synaptic</guimenuitem></menuchoice>.</para></listitem></varlistentry><varlistentry><term>Línea de comandos</term><listitem><para>Para iniciar <application><application>Synaptic Package Manager</application></application> desde la línea de comandos teclee lo siguiente y pulse <keycap>Retorno</keycap>:</para><para><command>synaptic</command></para></listitem></varlistentry></variablelist></para>
     <caution>
       <para>Puede inutilizar su sistema.</para>
       <para>Synaptic permite realizar cambios en el corazón de su sistema.</para>
-      <para>Siempre use el &app; con cuidado.</para>
+      <para>Siempre use el <application>Synaptic Package Manager</application> con cuidado.</para>
     </caution>
   </sect1>
   <sect1 id="synatpic-win">
     <title>Ventana principal</title>
     <sect2 id="synaptic-win-overview">
       <title>Vistazo general</title>
-      <para>Cuando inicie <application>&app;</application>, se mostrará la siguiente ventana.</para>
+      <para>Cuando inicie <application><application>Synaptic Package Manager</application></application>, se mostrará la siguiente ventana.</para>
       <figure id="mainwindow-fig">
-        <title>Ventana de inicio de &app;</title>
+        <title>Ventana de inicio de <application>Synaptic Package Manager</application></title>
         <screenshot>
           <mediaobject>
             <imageobject><imagedata fileref="figures/synaptic-start.png" format="PNG"/></imageobject>
-            <textobject><phrase>Muestra la ventana principal de &app;. Contiene la barra de título, la barra de menú, la barra de herramientas, el área de visualización, y las barras de desplazamiento. La barra de menú contiene los menús de Archivo, Editar, Paquete, Preferencias y Ayuda.</phrase></textobject>
+            <textobject><phrase>Muestra la ventana principal de <application>Synaptic Package Manager</application>. Contiene la barra de título, la barra de menú, la barra de herramientas, el área de visualización, y las barras de desplazamiento. La barra de menú contiene los menús de Archivo, Editar, Paquete, Preferencias y Ayuda.</phrase></textobject>
           </mediaobject>
         </screenshot>
       </figure>
       <table frame="topbot" id="table-synaptic-main">
-        <title>Componentes de la ventana de &app;</title>
+        <title>Componentes de la ventana de <application>Synaptic Package Manager</application></title>
         <tgroup cols="2" colsep="0" rowsep="0">
           <colspec colname="COLSPEC0" colwidth="30*"/>
           <colspec colname="COLSPEC1" colwidth="70*"/>
@@ -94,7 +94,7 @@
           <tbody>
             <row>
               <entry valign="top">Barra de menú</entry>
-              <entry valign="top">Contiene menús que puede usar para realizar acciones en el &app;.</entry>
+              <entry valign="top">Contiene menús que puede usar para realizar acciones en el <application>Synaptic Package Manager</application>.</entry>
             </row>
             <row>
               <entry valign="top">Barra de herramientas</entry>
@@ -114,7 +114,7 @@
             </row>
             <row>
               <entry valign="top">Barra de estado</entry>
-              <entry valign="top">Muestra la información global acerca del estado del &app;.</entry>
+              <entry valign="top">Muestra la información global acerca del estado del <application>Synaptic Package Manager</application>.</entry>
             </row>
           </tbody>
         </tgroup>
@@ -123,11 +123,11 @@
     <sect2 id="synaptic-win-toolbar">
       <title>Barra de herramientas</title>
       <figure>
-        <title>Barra de herramientas de &app;</title>
+        <title>Barra de herramientas de <application>Synaptic Package Manager</application></title>
         <screenshot>
           <mediaobject>
             <imageobject><imagedata fileref="figures/synaptic-toolbar.png" format="PNG"/></imageobject>
-            <textobject><phrase>Muestra la barra de herramientas de ventana principal de &app;</phrase></textobject>
+            <textobject><phrase>Muestra la barra de herramientas de ventana principal de <application>Synaptic Package Manager</application></phrase></textobject>
           </mediaobject>
         </screenshot>
       </figure>
@@ -141,7 +141,7 @@
         <screenshot>
           <mediaobject>
             <imageobject><imagedata fileref="figures/synaptic-categories.png" format="PNG"/></imageobject>
-            <textobject><phrase>Muestra el selector de categorías en la ventana principal de &app;.</phrase></textobject>
+            <textobject><phrase>Muestra el selector de categorías en la ventana principal de <application>Synaptic Package Manager</application>.</phrase></textobject>
           </mediaobject>
         </screenshot>
       </figure>
@@ -155,7 +155,7 @@
         <screenshot>
           <mediaobject>
             <imageobject><imagedata fileref="figures/synaptic-packagelist.png" format="PNG"/></imageobject>
-            <textobject><phrase>Muestra la lista de paquetes en la ventana principal de &app;.</phrase></textobject>
+            <textobject><phrase>Muestra la lista de paquetes en la ventana principal de <application>Synaptic Package Manager</application>.</phrase></textobject>
           </mediaobject>
         </screenshot>
       </figure>
@@ -174,7 +174,7 @@
         <screenshot>
           <mediaobject>
             <imageobject><imagedata fileref="figures/synaptic-packagedetails.png" format="PNG"/></imageobject>
-            <textobject><phrase>Muestra los detalles del paquete en la ventana principal del &app;.</phrase></textobject>
+            <textobject><phrase>Muestra los detalles del paquete en la ventana principal del <application>Synaptic Package Manager</application>.</phrase></textobject>
           </mediaobject>
         </screenshot>
       </figure>
@@ -185,7 +185,7 @@
     <title>Examinar y buscar paquetes</title>
     <sect2 id="synaptic-browse">
       <title>Para examinar la lista de paquetes conocidos (ARRÉGLAME)</title>
-      <para>&app; le proporciona una lista central de todos los paquetes conocidos. Esto incluye los paquetes que están disponibles, instalados o incluso rotos. Debido a que la mayoría de las distribuciones contienen muchos miles de paquetes, puede reducir la lista de paquetes mostrados. Los métodos siguientes permiten examinar la lista de paquetes conocidos:</para>
+      <para><application>Synaptic Package Manager</application> le proporciona una lista central de todos los paquetes conocidos. Esto incluye los paquetes que están disponibles, instalados o incluso rotos. Debido a que la mayoría de las distribuciones contienen muchos miles de paquetes, puede reducir la lista de paquetes mostrados. Los métodos siguientes permiten examinar la lista de paquetes conocidos:</para>
       <variablelist>
         <varlistentry>
           <term>La lista del examinados</term>
@@ -237,7 +237,7 @@
       <title>Para instalar paquetes</title>
       <anchor id="anchor-installing" xreflabel="installing"/>
       <note>
-        <para>Si está disponible una versión diferente del mismo paquete &app; seleccionará la más idónea por omisión. Para forzar una versión específica que sea diferente de la predeterminada, vea <xref linkend="synaptic-pkg-force"/>.</para>
+        <para>Si está disponible una versión diferente del mismo paquete <application>Synaptic Package Manager</application> seleccionará la más idónea por omisión. Para forzar una versión específica que sea diferente de la predeterminada, vea <xref linkend="synaptic-pkg-force"/>.</para>
       </note>
       <para>Si tiene <xref linkend="anchor-find"/> un paquete que quiere instalar efectúe los pasos siguientes:</para>
       <orderedlist>
@@ -330,7 +330,7 @@
       <title>Para actualizar todo el sistema</title>
       <anchor id="anchor-dist-upgrade" xreflabel="system upgrade"/>
       <para>La actualización global le permite actualizar su sistema a la última versión sin tener que ir marcando y validando cada actualización de cada paquete manualmente.</para>
-      <para>&app; proporciona dos métodos de actualización global: <variablelist><varlistentry><term>Actualización</term><listitem><para>El método de actualización predeterminado marca las actualizaciones de paquetes instalados únicamente. Si en una versión posterior de un paquete depende de paquetes no instalados o entra en conflicto con un paquete ya instalado, la actualización no será marcada.</para></listitem></varlistentry><varlistentry><term>Actualización inteligente (Dist-Upgrade)</term><listitem><para>El método de actualización inteligente intenta resolver los conflictos entre paquetes de forma inteligente. Esto incluye la instalación de paquetes adicionales requeridos y preferidos con mayor prioridad.</para><para>La actualización inteligente también se conoce como <emphasis>dist-upgrade</emphasis> en la herramienta de consola apt-get.</para></listitem></varlistentry></variablelist> <note><para>La actualización a una publicación mayor del sistema operativo tienen que hacerse con el método de actualización inteligente. Ej: De Conectiva 9 a Conectiva 10 o de Debian Woody a Debian Sarge.</para></note></para>
+      <para><application>Synaptic Package Manager</application> proporciona dos métodos de actualización global: <variablelist><varlistentry><term>Actualización</term><listitem><para>El método de actualización predeterminado marca las actualizaciones de paquetes instalados únicamente. Si en una versión posterior de un paquete depende de paquetes no instalados o entra en conflicto con un paquete ya instalado, la actualización no será marcada.</para></listitem></varlistentry><varlistentry><term>Actualización inteligente (Dist-Upgrade)</term><listitem><para>El método de actualización inteligente intenta resolver los conflictos entre paquetes de forma inteligente. Esto incluye la instalación de paquetes adicionales requeridos y preferidos con mayor prioridad.</para><para>La actualización inteligente también se conoce como <emphasis>dist-upgrade</emphasis> en la herramienta de consola apt-get.</para></listitem></varlistentry></variablelist> <note><para>La actualización a una publicación mayor del sistema operativo tienen que hacerse con el método de actualización inteligente. Ej: De Conectiva 9 a Conectiva 10 o de Debian Woody a Debian Sarge.</para></note></para>
       <para>Para actualizar su sistema a la última versión siga los siguientes pasos:</para>
       <orderedlist>
         <listitem>
@@ -465,7 +465,7 @@
         </listitem>
         <listitem>
           <para>Elija <menuchoice><guimenu>Paquete</guimenu><guimenuitem>Bloquear</guimenuitem></menuchoice>.</para>
-          <para>El &app; recargará la lista de paquetes. Debería ver que el elemento del menú <menuchoice><guimenu>Paquete</guimenu><guimenuitem>Bloquear versión</guimenuitem></menuchoice> está marcado. Además todas las acciones en el menú <guimenu>Paquete</guimenu> ahora están desactivadas.</para>
+          <para>El <application>Synaptic Package Manager</application> recargará la lista de paquetes. Debería ver que el elemento del menú <menuchoice><guimenu>Paquete</guimenu><guimenuitem>Bloquear versión</guimenuitem></menuchoice> está marcado. Además todas las acciones en el menú <guimenu>Paquete</guimenu> ahora están desactivadas.</para>
         </listitem>
       </orderedlist>
       <para>Para desbloquear el paquete, desmarque <menuchoice><guimenu>Paquete</guimenu><guimenuitem>Bloquear versión</guimenuitem></menuchoice>.</para>
@@ -474,7 +474,7 @@
       <title>Para forzar la instalación de una versión específica</title>
       <anchor id="anchor-force" xreflabel="forcing"/>
       <warning>
-        <para>EL &app; siempre selecciona la versión más nueva disponible. Si fuerza una versión diferente de la predeterminada, pueden ocurrir errores en la manipulación de las dependencias.</para>
+        <para>EL <application>Synaptic Package Manager</application> siempre selecciona la versión más nueva disponible. Si fuerza una versión diferente de la predeterminada, pueden ocurrir errores en la manipulación de las dependencias.</para>
       </warning>
       <para>Para forzar la instalación de una versión de un paquete diferente a la predeterminada efectúe los pasos siguientes:</para>
       <orderedlist>
@@ -506,7 +506,7 @@
     </sect2>
     <sect2 id="synaptic-pkg-fix">
       <title>Para reparar paquetes rotos</title>
-      <para>El &app; no permitirá ningún cambio más al sistema antes de que todos los paquetes rotos sean reparados.</para>
+      <para>El <application>Synaptic Package Manager</application> no permitirá ningún cambio más al sistema antes de que todos los paquetes rotos sean reparados.</para>
       <tip>
         <para>Para mostrar todos los paquetes rotos elija el filtro <emphasis>Rotos</emphasis>.</para>
       </tip>
@@ -604,7 +604,7 @@
   <sect1 id="synaptic-filter">
     <title>Filtros</title>
     <para>Los filtros le permiten reducir la lista de paquetes mostrados.</para>
-    <para>El &app; viene con un conjunto de filtros predefinidos.</para>
+    <para>El <application>Synaptic Package Manager</application> viene con un conjunto de filtros predefinidos.</para>
     <table frame="topbot" id="table-synaptic-filters">
       <title>Filtros predefinidos</title>
       <tgroup cols="2" colsep="0" rowsep="0">
@@ -864,11 +864,11 @@
   </sect1>
   <sect1 id="synaptic-bugs">
     <title>Fallos conocidos y limitaciones</title>
-    <para><table frame="topbot" id="synaptic-bugs-table"><title>Problemas conocidoas y formas de evitarlos</title><tgroup cols="2" colsep="0" rowsep="0"><colspec colname="COLSPEC0" colwidth="30*"/><colspec colname="COLSPEC1" colwidth="70*"/><thead><row rowsep="1"><entry valign="top" align="left">Problema</entry><entry valign="top" align="left">Arreglo</entry></row></thead><tbody><row><entry valign="top">Localización no soportada</entry><entry valign="top">Use una localización soportada por Xlib.</entry></row><row><entry valign="top">Una installación fallída bloquea las siguientes operaciones en synaptic</entry><entry valign="top"><para>Bajo algunas raras circunstancias la instalación o eliminación de un paquete puede fallar. Como consecuencia todas las demás cambios marcados se cancelan también.</para> <para>El &app; requiere un entorno limpio sin paquetes a medio instalar para efectuar cambios adicionales. Pero en este momento no hay forma de continuar las instalaciones canceladas desde dentro del &app;.</para> <para>Para reparar esta situación teclee el siguiente comando en un terminal, como root, y luego pulse <keycap>Retorno</keycap>:</para> <command>apt-get install -f</command></entry></row></tbody></tgroup></table></para>
+    <para><table frame="topbot" id="synaptic-bugs-table"><title>Problemas conocidoas y formas de evitarlos</title><tgroup cols="2" colsep="0" rowsep="0"><colspec colname="COLSPEC0" colwidth="30*"/><colspec colname="COLSPEC1" colwidth="70*"/><thead><row rowsep="1"><entry valign="top" align="left">Problema</entry><entry valign="top" align="left">Arreglo</entry></row></thead><tbody><row><entry valign="top">Localización no soportada</entry><entry valign="top">Use una localización soportada por Xlib.</entry></row><row><entry valign="top">Una installación fallída bloquea las siguientes operaciones en synaptic</entry><entry valign="top"><para>Bajo algunas raras circunstancias la instalación o eliminación de un paquete puede fallar. Como consecuencia todas las demás cambios marcados se cancelan también.</para> <para>El <application>Synaptic Package Manager</application> requiere un entorno limpio sin paquetes a medio instalar para efectuar cambios adicionales. Pero en este momento no hay forma de continuar las instalaciones canceladas desde dentro del <application>Synaptic Package Manager</application>.</para> <para>Para reparar esta situación teclee el siguiente comando en un terminal, como root, y luego pulse <keycap>Retorno</keycap>:</para> <command>apt-get install -f</command></entry></row></tbody></tgroup></table></para>
   </sect1>
   <sect1 id="synaptic-shortcuts">
     <title>Combinaciones de teclas</title>
-    <para>Lista de todas las combinaciones de teclas globales en &app;:</para>
+    <para>Lista de todas las combinaciones de teclas globales en <application>Synaptic Package Manager</application>:</para>
     <informaltable frame="none" id="synaptic-shortcuts-table">
       <tgroup cols="2" colsep="0" rowsep="0">
         <colspec colname="COLSPEC0" colwidth="30*"/>
@@ -904,7 +904,7 @@
           </row>
           <row>
             <entry valign="top"><keycombo><keycap>Ctrl</keycap><keycap>Q</keycap></keycombo></entry>
-            <entry valign="top">Salir de &app;</entry>
+            <entry valign="top">Salir de <application>Synaptic Package Manager</application></entry>
           </row>
           <row>
             <entry valign="top"><keycombo><keycap>Ctrl</keycap><keycap>R</keycap></keycombo></entry>
@@ -919,9 +919,9 @@
     </informaltable>
   </sect1>
   <sect1 id="myapp-about">
-    <title>Acerca de &app;</title>
-    <para>El &app; fue escrito originalmente por Alfredo K. Kojima (<email>kojima@windowmaker.org</email>) y ahora lo mantienen Michael Vogt (<email>mvo@debian.org</email>) y Gustavo Niemeyer (<email>niemeyer@conectiva.com</email>). Para obtener más información acerca de &app;, visite la <ulink url="https://github.com/mvo5/synaptic/wiki" type="http">página web de Synaptic</ulink>.</para>
-    <para>Para informar de un fallo o hacer una sugerencia concerniente al &app; o este manual, use el sistema de información de errores en <ulink url="https://github.com/mvo5/synaptic/wiki" type="http">el sitio web de Synaptic</ulink>, contacte a través de la lista de correo <email>synaptic@nongnu.org</email> o únase al canal IRC #synaptic en irc.freenode.org.</para>
+    <title>Acerca de <application>Synaptic Package Manager</application></title>
+    <para>El <application>Synaptic Package Manager</application> fue escrito originalmente por Alfredo K. Kojima (<email>kojima@windowmaker.org</email>) y ahora lo mantienen Michael Vogt (<email>mvo@debian.org</email>) y Gustavo Niemeyer (<email>niemeyer@conectiva.com</email>). Para obtener más información acerca de <application>Synaptic Package Manager</application>, visite la <ulink url="https://github.com/mvo5/synaptic/wiki" type="http">página web de Synaptic</ulink>.</para>
+    <para>Para informar de un fallo o hacer una sugerencia concerniente al <application>Synaptic Package Manager</application> o este manual, use el sistema de información de errores en <ulink url="https://github.com/mvo5/synaptic/wiki" type="http">el sitio web de Synaptic</ulink>, contacte a través de la lista de correo <email>synaptic@nongnu.org</email> o únase al canal IRC #synaptic en irc.freenode.org.</para>
     <para>Este programa se distribuye bajo los términaos de la Licencia Pública General GNU; ya sea en la versión 2 de la licencia, o a su criterio, cualquier versión posterior. Puede encontrar una copia de esta licencia en este manual o en un archivo incluido en el código fuente de este programa.</para>
   </sect1>
   <!-- Appendix with GPL -->
