@@ -165,8 +165,8 @@ msgid "Force the installation of a specific package version."
 msgstr "Paksa pemasangan versi pakej khusus."
 
 #: ../help/C/synaptic.xml:99(para)
-msgid "In detail, <application>Synaptic Package Manager</application> provides the following features: <placeholder-1/>"
-msgstr "Secara terperinci <application>Pengurus Pakej Synaptic </application> menyediakan fitur berikut: <placeholder-1/>"
+msgid "In detail, <application>Synaptic Package Manager</application> provides the following features:"
+msgstr "Secara terperinci <application>Pengurus Pakej Synaptic </application> menyediakan fitur berikut:"
 
 #: ../help/C/synaptic.xml:151(para)
 msgid "You need root rights to install or remove software packages on your computer."

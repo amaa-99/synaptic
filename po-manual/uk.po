@@ -165,8 +165,8 @@ msgid "Force the installation of a specific package version."
 msgstr "Примусове встановлення певної версії пакунка."
 
 #: ../help/C/synaptic.xml:99(para)
-msgid "In detail, <application>Synaptic Package Manager</application> provides the following features: <placeholder-1/>"
-msgstr "Докладний список можливостей, що надаються <application>менеджером пакунків Synaptic</application>: <placeholder-1/>"
+msgid "In detail, <application>Synaptic Package Manager</application> provides the following features:"
+msgstr "Докладний список можливостей, що надаються <application>менеджером пакунків Synaptic</application>:"
 
 #: ../help/C/synaptic.xml:151(para)
 msgid "You need root rights to install or remove software packages on your computer."

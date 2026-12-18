@@ -165,8 +165,8 @@ msgid "Force the installation of a specific package version."
 msgstr "Forțează instalarea unei versiuni specifice a unui pachet."
 
 #: ../help/C/synaptic.xml:99(para)
-msgid "In detail, <application>Synaptic Package Manager</application> provides the following features: <placeholder-1/>"
-msgstr "Mai exact <application>Administratorul de pachete Synaptic</application> asigură următoarele funcții : <placeholder-1/>"
+msgid "In detail, <application>Synaptic Package Manager</application> provides the following features:"
+msgstr "Mai exact <application>Administratorul de pachete Synaptic</application> asigură următoarele funcții:"
 
 #: ../help/C/synaptic.xml:151(para)
 msgid "You need root rights to install or remove software packages on your computer."
