@@ -193,7 +193,7 @@ msgid "Command line"
 msgstr "Komut satırı"
 
 #: ../help/C/synaptic.xml:191(para)
-msgid "To start <application>Synaptic Package Manager</application>from a command line type <command>synaptic</command>, then press <keycap>Return</keycap>."
+msgid "To start <application>Synaptic Package Manager</application> from a command line type <command>synaptic</command>, then press <keycap>Return</keycap>."
 msgstr "<application>Synaptic Paket Yöneticisi</application>'ni komut satırından çalıştırmak <command>synaptic</command> yazın ve ardından <keycap>Enter</keycap>'a basın."
 
 #: ../help/C/synaptic.xml:197(command)

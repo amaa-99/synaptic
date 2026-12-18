@@ -193,7 +193,7 @@ msgid "Command line"
 msgstr "U naredbenom redku"
 
 #: ../help/C/synaptic.xml:191(para)
-msgid "To start <application>Synaptic Package Manager</application>from a command line type <command>synaptic</command>, then press <keycap>Return</keycap>."
+msgid "To start <application>Synaptic Package Manager</application> from a command line type <command>synaptic</command>, then press <keycap>Return</keycap>."
 msgstr "Za pokretanje <application>Synaptic upravitelj paketima</application>iz naredbenog redka upišite <command>synaptic</command>, zatim pritisnite <keycap>Return</keycap>."
 
 #: ../help/C/synaptic.xml:197(command)

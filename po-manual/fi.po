@@ -193,7 +193,7 @@ msgid "Command line"
 msgstr "Komentorivi"
 
 #: ../help/C/synaptic.xml:191(para)
-msgid "To start <application>Synaptic Package Manager</application>from a command line type <command>synaptic</command>, then press <keycap>Return</keycap>."
+msgid "To start <application>Synaptic Package Manager</application> from a command line type <command>synaptic</command>, then press <keycap>Return</keycap>."
 msgstr ""
 
 #: ../help/C/synaptic.xml:197(command)
