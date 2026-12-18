@@ -606,7 +606,7 @@ msgstr "<emphasis>Само за Дебиан:</emphasis> Да уклоните �
 #. </note>
 #. </para
 #: ../help/C/synaptic.xml:977(para)
-msgid "To remove a packages follow these steps:"
+msgid "To remove a package follow these steps:"
 msgstr "Да уклоните пакете извршите следеће:"
 
 #: ../help/C/synaptic.xml:986(para)

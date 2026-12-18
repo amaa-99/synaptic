@@ -302,7 +302,7 @@
       <title>To Remove Packages</title>
       <anchor id="anchor-removing" xreflabel="removing"/>
       <para><note><para>Configuration files and user created data (e.g. a website in "/var/www") are not removed from the system by default.</para><para><emphasis>Debian only:</emphasis> You can change the default behavior in the preferences.</para><para><emphasis>Debian only:</emphasis> To remove all files related to the package choose <menuchoice><guimenuitem>Mark for Complete Removal</guimenuitem></menuchoice> instead of <menuchoice><guimenuitem>Mark for Removal</guimenuitem></menuchoice>.</para></note></para>
-      <para>To remove a packages follow these steps:</para>
+      <para>To remove a package follow these steps:</para>
       <orderedlist>
         <listitem>
           <para>Mark the package for removal: 

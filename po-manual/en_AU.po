@@ -605,8 +605,8 @@ msgstr "<emphasis>Debian only:</emphasis> To remove all files related to the pac
 #. </note>
 #. </para
 #: ../help/C/synaptic.xml:977(para)
-msgid "To remove a packages follow these steps:"
-msgstr "To remove a packages follow these steps:"
+msgid "To remove a package follow these steps:"
+msgstr "To remove a package follow these steps:"
 
 #: ../help/C/synaptic.xml:986(para)
 msgid "Double click on the name of the installed package in the <xref linkend=\"synaptic-win-list\"/>."

@@ -606,7 +606,7 @@ msgstr "<emphasis>Samo za Debian:</emphasis> kako bi uklonili sve datoteke povez
 #. </note>
 #. </para
 #: ../help/C/synaptic.xml:977(para)
-msgid "To remove a packages follow these steps:"
+msgid "To remove a package follow these steps:"
 msgstr "Kako bi uklonili pakete slijedite ove korake:"
 
 #: ../help/C/synaptic.xml:986(para)

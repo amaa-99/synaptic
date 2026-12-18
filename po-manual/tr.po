@@ -605,7 +605,7 @@ msgstr "<emphasis>Sadece Debian:</emphasis> Pakete ait tüm dosyaları kaldırma
 #. </note>
 #. </para
 #: ../help/C/synaptic.xml:977(para)
-msgid "To remove a packages follow these steps:"
+msgid "To remove a package follow these steps:"
 msgstr "Kaldırmak için aşağıdaki adımları izleyin:"
 
 #: ../help/C/synaptic.xml:986(para)

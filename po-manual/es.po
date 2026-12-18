@@ -605,7 +605,7 @@ msgstr "<emphasis>Solo para Debian:</emphasis> Para eliminar todos los archivos 
 #. </note>
 #. </para
 #: ../help/C/synaptic.xml:977(para)
-msgid "To remove a packages follow these steps:"
+msgid "To remove a package follow these steps:"
 msgstr "Para eliminar paquetes siga estos pasos:"
 
 #: ../help/C/synaptic.xml:986(para)
