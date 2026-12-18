@@ -24,7 +24,7 @@
     <releaseinfo>This manual describes version &appversion; of Synaptic Package Manager.</releaseinfo>
     <legalnotice>
       <title>Legal Notice</title>
-      <para>This document is distributed under the terms of the GNU Public license as published by the Free Software; either version 2 of the License, or (at your option) later version. A copy of this license can be found in , or in the file included with the source code of this program.</para>
+      <para>This document is distributed under the terms of the GNU Public license as published by the Free Software; either version 2 of the License, or (at your option) later version. A copy of this license can be found in <link linkend="synaptic-gpl">GPL appendix</link>, or in the file included with the source code of this program.</para>
     </legalnotice>
     <legalnotice>
       <title>Feedback</title>

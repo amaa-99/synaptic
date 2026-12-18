@@ -88,8 +88,8 @@ msgid "Legal Notice"
 msgstr "Mention légale"
 
 #: ../help/C/synaptic.xml:45(para)
-msgid "This document is distributed under the terms of the GNU Public license as published by the Free Software; either version 2 of the License, or (at your option) later version. A copy of this license can be found in , or in the file included with the source code of this program."
-msgstr "Ce document est distribué selon les termes de la Licence Publique Générale GNU publiée par la « Free Software Foundation », soit la version 2 de cette licence ou (à votre choix) toute version ultérieure. Une copie de cette licence peut être retrouvée dans ce document ou dans un fichier inclus dans le code source de ce programme."
+msgid "This document is distributed under the terms of the GNU Public license as published by the Free Software; either version 2 of the License, or (at your option) later version. A copy of this license can be found in <link linkend=\"synaptic-gpl\">GPL appendix</link>, or in the file included with the source code of this program."
+msgstr "Ce document est distribué selon les termes de la Licence Publique Générale GNU publiée par la « Free Software Foundation », soit la version 2 de cette licence ou (à votre choix) toute version ultérieure. Une copie de cette licence peut être retrouvée dans <link linkend=\"synaptic-gpl\">GPL appendix</link> ou dans un fichier inclus dans le code source de ce programme."
 
 #: ../help/C/synaptic.xml:55(title)
 msgid "Feedback"
