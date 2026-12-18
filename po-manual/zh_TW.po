@@ -81,8 +81,8 @@ msgid "Heinlein"
 msgstr "作者：Heinlein"
 
 #: ../help/C/synaptic.xml:38(releaseinfo)
-msgid "This manual describes version 0.53 of Synaptic Package Manager."
-msgstr "本手冊適用於Synaptic 套件管理程式 V0.53。"
+msgid "This manual describes version &appversion; of Synaptic Package Manager."
+msgstr "本手冊適用於Synaptic 套件管理程式 V&appversion;。"
 
 #: ../help/C/synaptic.xml:44(title)
 msgid "Legal Notice"

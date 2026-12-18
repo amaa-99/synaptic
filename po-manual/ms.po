@@ -81,8 +81,8 @@ msgid "Heinlein"
 msgstr "Heinlein"
 
 #: ../help/C/synaptic.xml:38(releaseinfo)
-msgid "This manual describes version 0.53 of Synaptic Package Manager."
-msgstr "Panduan ini nyatakan versi 0.53 bagi Pengurus Pakej Sypnatic."
+msgid "This manual describes version &appversion; of Synaptic Package Manager."
+msgstr "Panduan ini nyatakan versi &appversion; bagi Pengurus Pakej Sypnatic."
 
 #: ../help/C/synaptic.xml:44(title)
 msgid "Legal Notice"

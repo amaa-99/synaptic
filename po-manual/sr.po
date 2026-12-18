@@ -81,8 +81,8 @@ msgid "Heinlein"
 msgstr "Хајнлајн"
 
 #: ../help/C/synaptic.xml:38(releaseinfo)
-msgid "This manual describes version 0.53 of Synaptic Package Manager."
-msgstr "Ово упутство описује издање 0.53 Синаптика управника пакета."
+msgid "This manual describes version &appversion; of Synaptic Package Manager."
+msgstr "Ово упутство описује издање &appversion; Синаптика управника пакета."
 
 #: ../help/C/synaptic.xml:44(title)
 msgid "Legal Notice"

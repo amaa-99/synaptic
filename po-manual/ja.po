@@ -81,7 +81,7 @@ msgid "Heinlein"
 msgstr ""
 
 #: ../help/C/synaptic.xml:38(releaseinfo)
-msgid "This manual describes version 0.53 of Synaptic Package Manager."
+msgid "This manual describes version &appversion; of Synaptic Package Manager."
 msgstr ""
 
 #: ../help/C/synaptic.xml:44(title)
