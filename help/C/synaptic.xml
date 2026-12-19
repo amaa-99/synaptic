@@ -209,7 +209,8 @@
         </screenshot>
       </figure>
       <tip>
-        <para>The used status icons are explained in the icon legend. To open the legend, choose <menuchoice><guimenu>Help</guimenu><guimenuitem>Icon Legend</guimenuitem></menuchoice> from the menu.</para>
+        <para>The used status icons are explained in the icon legend.</para>
+        <para>To open the legend, choose <menuchoice><guimenu>Help</guimenu><guimenuitem>Icon Legend</guimenuitem></menuchoice> from the menu.</para>
       </tip>
       <tip>
         <para>The column order and the colors used can be changed in the preferences.</para>

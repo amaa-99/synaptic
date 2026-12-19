@@ -421,8 +421,12 @@ msgid "Shows the package list in the <application>Synaptic Package Manager</appl
 msgstr "Muestra la lista de paquetes en la ventana principal del <application>Gestor de paquetes Synaptic</application>."
 
 #: ../help/C/synaptic.xml:505(para)
-msgid "The used status icons are explained in the icon legend. To open the legend, choose <menuchoice><guimenu>Help</guimenu><guimenuitem>Icon Legend</guimenuitem></menuchoice> from the menu."
-msgstr "Los iconos de estado utilizados se explican en la leyenda de iconos. Para abrir la leyenda seleccione <menuchoice><guimenu>Ayuda</guimenu><guimenuitem>Leyenda de iconos</guimenuitem></menuchoice> desde el menú."
+msgid "The used status icons are explained in the icon legend."
+msgstr "Los iconos de estado utilizados se explican en la leyenda de iconos."
+
+#: ../help/C/synaptic.xml:505(para)
+msgid "To open the legend, choose <menuchoice><guimenu>Help</guimenu><guimenuitem>Icon Legend</guimenuitem></menuchoice> from the menu."
+msgstr "Para abrir la leyenda seleccione <menuchoice><guimenu>Ayuda</guimenu><guimenuitem>Leyenda de iconos</guimenuitem></menuchoice> desde el menú."
 
 #: ../help/C/synaptic.xml:514(para)
 msgid "The column order and the colors used can be changed in the preferences."
