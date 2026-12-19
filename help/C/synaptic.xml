@@ -218,13 +218,12 @@
     </sect2>
     <sect2 id="synaptic-win-properties" xreflabel="properties">
       <title>Package Properties</title>
-      <para>To open the properties dialog of a selected package: 
-        <itemizedlist>
-          <listitem><para>Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Properties</guimenuitem></menuchoice> from the menu.</para></listitem>
-          <listitem><para>Click on <guibutton>Properties</guibutton> in the toolbar.</para></listitem>
-          <listitem><para>Press the key combination <keycombo><keycap>Ctrl</keycap><keycap>O</keycap></keycombo>.</para></listitem>
-        </itemizedlist>
-      </para>
+      <para>To open the properties dialog of a selected package:</para>
+      <itemizedlist>
+        <listitem><para>Choose <menuchoice><guimenu>Package</guimenu><guimenuitem>Properties</guimenuitem></menuchoice> from the menu.</para></listitem>
+        <listitem><para>Click on <guibutton>Properties</guibutton> in the toolbar.</para></listitem>
+        <listitem><para>Press the key combination <keycombo><keycap>Ctrl</keycap><keycap>O</keycap></keycombo>.</para></listitem>
+      </itemizedlist>
       <figure>
         <title>Package Properties Dialog</title>
         <screenshot>

@@ -449,8 +449,8 @@ msgid "Press the key combination <keycombo><keycap>Ctrl</keycap><keycap>O</keyca
 msgstr "Press the key combination <keycombo><keycap>Ctrl</keycap><keycap>O</keycap></keycombo>."
 
 #: ../help/C/synaptic.xml:524(para)
-msgid "To open the properties dialog of a selected package: <placeholder-1/>"
-msgstr "To open the properties dialogue of a selected package: <placeholder-1/>"
+msgid "To open the properties dialog of a selected package:"
+msgstr "To open the properties dialogue of a selected package:"
 
 #: ../help/C/synaptic.xml:549(title)
 msgid "Package Properties Dialog"
