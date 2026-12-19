@@ -165,15 +165,14 @@
           </mediaobject>
         </screenshot>
       </figure>
-      <para>The toolbar provides the following actions: 
-        <variablelist>
-          <varlistentry><term>Reload</term><listitem><para>Reload the list of known packages.</para></listitem></varlistentry>
-          <varlistentry><term>Mark all Upgrades</term><listitem><para>Mark all possible and available upgrades.</para></listitem></varlistentry>
-          <varlistentry><term>Apply</term><listitem><para>Apply all marked changes.</para></listitem></varlistentry>
-          <varlistentry><term>Properties</term><listitem><para>Open the <xref linkend="synaptic-win-properties"/> dialog of the selected package.</para></listitem></varlistentry>
-          <varlistentry><term>Search</term><listitem><para>Open the package search dialog.</para></listitem></varlistentry>
-        </variablelist>
-      </para>
+      <para>The toolbar provides the following actions:</para>
+      <variablelist>
+        <varlistentry><term>Reload</term><listitem><para>Reload the list of known packages.</para></listitem></varlistentry>
+        <varlistentry><term>Mark all Upgrades</term><listitem><para>Mark all possible and available upgrades.</para></listitem></varlistentry>
+        <varlistentry><term>Apply</term><listitem><para>Apply all marked changes.</para></listitem></varlistentry>
+        <varlistentry><term>Properties</term><listitem><para>Open the <xref linkend="synaptic-win-properties"/> dialog of the selected package.</para></listitem></varlistentry>
+        <varlistentry><term>Search</term><listitem><para>Open the package search dialog.</para></listitem></varlistentry>
+      </variablelist>
     </sect2>
     <sect2 id="synaptic-win-selector" xreflabel="category selector">
       <title>Category Selector</title>

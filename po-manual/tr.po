@@ -260,8 +260,8 @@ msgid "Contains menus that you can use to perform actions in <application>Synapt
 msgstr "<application>Synaptic Paket Yöneticisi</application>'nin yapabileceği işlevlerle ilgili seçkeler."
 
 #: ../help/C/synaptic.xml:274(entry) ../help/C/synaptic.xml:314(title)
-msgid "Toolbar"
-msgstr "Araç Çubuğu"
+msgid "<title>Toolbar</title>"
+msgstr "<title>Araç Çubuğu</title>"
 
 #: ../help/C/synaptic.xml:277(entry)
 msgid "Provides main actions."
@@ -348,8 +348,8 @@ msgid "Open the package search dialog."
 msgstr "Paket arama penceresini aç."
 
 #: ../help/C/synaptic.xml:333(para)
-msgid "The toolbar provides the following actions: <placeholder-1/>"
-msgstr "Araç çubuğu aşağıdaki işlemler bulunmaktadır: <placeholder-1/>"
+msgid "The toolbar provides the following actions:"
+msgstr "Araç çubuğu aşağıdaki işlemler bulunmaktadır:"
 
 #: ../help/C/synaptic.xml:392(title) ../help/C/synaptic.xml:400(title)
 msgid "Category Selector"

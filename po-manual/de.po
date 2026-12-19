@@ -260,8 +260,8 @@ msgid "Contains menus that you can use to perform actions in <application>Synapt
 msgstr "Enthält Menüs, die Sie verwenden können, um Operationen mit der <application>Synaptic Paketverwaltung</application> durchzuführen."
 
 #: ../help/C/synaptic.xml:274(entry) ../help/C/synaptic.xml:314(title)
-msgid "Toolbar"
-msgstr "Werkzeugleiste"
+msgid "<title>Toolbar</title>"
+msgstr "<title>Werkzeugleiste</title>"
 
 #: ../help/C/synaptic.xml:277(entry)
 msgid "Provides main actions."
@@ -348,8 +348,8 @@ msgid "Open the package search dialog."
 msgstr "Öffnet den Dialog zur Paketsuche."
 
 #: ../help/C/synaptic.xml:333(para)
-msgid "The toolbar provides the following actions: <placeholder-1/>"
-msgstr "Die Werkzeugleiste stellt die folgenden Aktionen bereit: <placeholder-1/>"
+msgid "The toolbar provides the following actions:"
+msgstr "Die Werkzeugleiste stellt die folgenden Aktionen bereit:"
 
 #: ../help/C/synaptic.xml:392(title) ../help/C/synaptic.xml:400(title)
 msgid "Category Selector"

@@ -260,8 +260,8 @@ msgid "Contains menus that you can use to perform actions in <application>Synapt
 msgstr "Містить меню, які ви можете використовувати для виконання дій у <application>менеджері пакунків Synaptic</application>"
 
 #: ../help/C/synaptic.xml:274(entry) ../help/C/synaptic.xml:314(title)
-msgid "Toolbar"
-msgstr "Панель інструментів"
+msgid "<title>Toolbar</title>"
+msgstr "<title>Панель інструментів</title>"
 
 #: ../help/C/synaptic.xml:277(entry)
 msgid "Provides main actions."
@@ -348,7 +348,7 @@ msgid "Open the package search dialog."
 msgstr ""
 
 #: ../help/C/synaptic.xml:333(para)
-msgid "The toolbar provides the following actions: <placeholder-1/>"
+msgid "The toolbar provides the following actions:"
 msgstr ""
 
 #: ../help/C/synaptic.xml:392(title) ../help/C/synaptic.xml:400(title)

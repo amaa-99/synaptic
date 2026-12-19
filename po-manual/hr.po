@@ -260,8 +260,8 @@ msgid "Contains menus that you can use to perform actions in <application>Synapt
 msgstr "Sadrži izbornike koje možete koristiti za obavljanje radnji u <application>Synaptic upravitelju paketima</application>."
 
 #: ../help/C/synaptic.xml:274(entry) ../help/C/synaptic.xml:314(title)
-msgid "Toolbar"
-msgstr "Alatna traka"
+msgid "<title>Toolbar</title>"
+msgstr "<title>Alatna traka</title>"
 
 #: ../help/C/synaptic.xml:277(entry)
 msgid "Provides main actions."
@@ -348,8 +348,8 @@ msgid "Open the package search dialog."
 msgstr "Otvara dijalog pretraživanja paketa."
 
 #: ../help/C/synaptic.xml:333(para)
-msgid "The toolbar provides the following actions: <placeholder-1/>"
-msgstr "Alatna traka omogućuje sljedeće radnje: <placeholder-1/>"
+msgid "The toolbar provides the following actions:"
+msgstr "Alatna traka omogućuje sljedeće radnje:"
 
 #: ../help/C/synaptic.xml:392(title) ../help/C/synaptic.xml:400(title)
 msgid "Category Selector"

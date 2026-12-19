@@ -248,7 +248,7 @@ msgid "Contains menus that you can use to perform actions in <application>Synapt
 msgstr ""
 
 #: ../help/C/synaptic.xml:274(entry) ../help/C/synaptic.xml:314(title) 
-msgid "Toolbar"
+msgid "<title>Toolbar</title>"
 msgstr ""
 
 #: ../help/C/synaptic.xml:277(entry) 
@@ -336,7 +336,7 @@ msgid "Open the package search dialog."
 msgstr ""
 
 #: ../help/C/synaptic.xml:333(para) 
-msgid "The toolbar provides the following actions: <placeholder-1/>"
+msgid "The toolbar provides the following actions:"
 msgstr ""
 
 #: ../help/C/synaptic.xml:392(title) ../help/C/synaptic.xml:400(title) 
