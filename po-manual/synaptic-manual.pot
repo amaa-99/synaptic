@@ -392,7 +392,7 @@ msgid "Show the results of the selected search, only."
 msgstr ""
 
 #: ../help/C/synaptic.xml:416(para) 
-msgid "The following categories are available: <placeholder-1/>"
+msgid "The following categories are available:"
 msgstr ""
 
 #: ../help/C/synaptic.xml:481(title) ../help/C/synaptic.xml:488(title) 

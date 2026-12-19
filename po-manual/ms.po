@@ -405,8 +405,8 @@ msgid "Show the results of the selected search, only."
 msgstr "Papar keputusan bagi gelintar pilihan sahaja."
 
 #: ../help/C/synaptic.xml:416(para)
-msgid "The following categories are available: <placeholder-1/>"
-msgstr "kategori berikut tersedia: <placeholder-1/>"
+msgid "The following categories are available:"
+msgstr "kategori berikut tersedia:"
 
 #: ../help/C/synaptic.xml:481(title) ../help/C/synaptic.xml:488(title)
 msgid "Package List"

@@ -186,7 +186,15 @@
           </mediaobject>
         </screenshot>
       </figure>
-      <para>The following categories are available: <variablelist><varlistentry><term>Sections</term><listitem><para>Show packages belonging to the selected section, only.</para></listitem></varlistentry><varlistentry><term>Status</term><listitem><para>Show packages of the selected status, only.</para></listitem></varlistentry><varlistentry><term>Origin</term><listitem><para>Show only enabled repositories.</para></listitem></varlistentry><varlistentry><term>Custom Filters</term><listitem><para>Show packages that fit to the selected custom criteria, only.</para></listitem></varlistentry><varlistentry><term>Search Results</term><listitem><para>Show the results of the selected search, only.</para></listitem></varlistentry><varlistentry><term>Architecture</term><listitem><para>Show all available computer architecture.</para></listitem></varlistentry></variablelist></para>
+      <para>The following categories are available:</para>
+      <variablelist>
+        <varlistentry><term>Sections</term><listitem><para>Show packages belonging to the selected section, only.</para></listitem></varlistentry>
+        <varlistentry><term>Status</term><listitem><para>Show packages of the selected status, only.</para></listitem></varlistentry>
+        <varlistentry><term>Origin</term><listitem><para>Show only enabled repositories.</para></listitem></varlistentry>
+        <varlistentry><term>Custom Filters</term><listitem><para>Show packages that fit to the selected custom criteria, only.</para></listitem></varlistentry>
+        <varlistentry><term>Search Results</term><listitem><para>Show the results of the selected search, only.</para></listitem></varlistentry>
+        <varlistentry><term>Architecture</term><listitem><para>Show all available computer architectures.</para></listitem></varlistentry>
+      </variablelist>
     </sect2>
     <sect2 id="synaptic-win-list" xreflabel="package list">
       <title>Package List</title>

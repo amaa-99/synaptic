@@ -405,8 +405,8 @@ msgid "Show the results of the selected search, only."
 msgstr "Yalnızca seçili arama sonuçlarını göster."
 
 #: ../help/C/synaptic.xml:416(para)
-msgid "The following categories are available: <placeholder-1/>"
-msgstr "Şu kategoriler mevcut: <placeholder-1/>"
+msgid "The following categories are available:"
+msgstr "Şu kategoriler mevcut:"
 
 #: ../help/C/synaptic.xml:481(title) ../help/C/synaptic.xml:488(title)
 msgid "Package List"
