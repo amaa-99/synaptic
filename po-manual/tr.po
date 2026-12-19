@@ -177,7 +177,8 @@ msgid "<guimenu>GNOME Applications</guimenu> menu"
 msgstr "<guimenu>GNOME Uygulamaları</guimenu> seçkesi"
 
 #: ../help/C/synaptic.xml:166(para)
-msgid "Choose <menuchoice><guisubmenu>System Tools</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>."
+#, fuzzy
+msgid "In the <guimenu>Applications</guimenu> menu choose <menuchoice><guisubmenu>System Tools</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>."
 msgstr "<menuchoice><guisubmenu>Sistem Araçları</guisubmenu><guimenuitem>Synaptic Paket Yöneticisi</guimenuitem></menuchoice> seçin."
 
 #: ../help/C/synaptic.xml:176(term)
@@ -185,7 +186,8 @@ msgid "KDE menu"
 msgstr "KDE seçkesi"
 
 #: ../help/C/synaptic.xml:178(para)
-msgid "Choose <menuchoice><guisubmenu>Settings</guisubmenu><guisubmenu>Extra</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>."
+#, fuzzy
+msgid "In the <guimenu>Application Launcher</guimenu> choose <menuchoice><guisubmenu>Settings</guisubmenu><guisubmenu>Extra</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>."
 msgstr "<menuchoice><guisubmenu>Ayarlar</guisubmenu><guisubmenu>İlave</guisubmenu><guimenuitem>Synaptic Paket Yöneticisi</guimenuitem></menuchoice> seçin."
 
 #: ../help/C/synaptic.xml:189(term)

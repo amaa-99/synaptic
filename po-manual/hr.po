@@ -177,7 +177,8 @@ msgid "<guimenu>GNOME Applications</guimenu> menu"
 msgstr "U izborniku <guimenu>GNOME aplikacija</guimenu>"
 
 #: ../help/C/synaptic.xml:166(para)
-msgid "Choose <menuchoice><guisubmenu>System Tools</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>."
+#, fuzzy
+msgid "In the <guimenu>Applications</guimenu> menu choose <menuchoice><guisubmenu>System Tools</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>."
 msgstr "Odaberite <menuchoice><guisubmenu>Alati sustava</guisubmenu><guimenuitem>Synaptic upravitelj paketima</guimenuitem></menuchoice>."
 
 #: ../help/C/synaptic.xml:176(term)
@@ -185,7 +186,8 @@ msgid "KDE menu"
 msgstr "U KDE izborniku"
 
 #: ../help/C/synaptic.xml:178(para)
-msgid "Choose <menuchoice><guisubmenu>Settings</guisubmenu><guisubmenu>Extra</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>."
+#, fuzzy
+msgid "In the <guimenu>Application Launcher</guimenu> choose <menuchoice><guisubmenu>Settings</guisubmenu><guisubmenu>Extra</guisubmenu><guimenuitem>Synaptic Package Manager</guimenuitem></menuchoice>."
 msgstr "Odaberite <menuchoice><guisubmenu>Postavke</guisubmenu><guisubmenu>Dodatno</guisubmenu><guimenuitem>Synaptic upravitelj paketima</guimenuitem></menuchoice>."
 
 #: ../help/C/synaptic.xml:189(term)
